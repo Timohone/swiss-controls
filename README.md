@@ -11,9 +11,9 @@ Next: Maester packages.
 | `ch-dsg` | Federal Act on Data Protection (DSG) | 235.1 | 2025-07-07 | [OSCAL](dist/oscal/ch-dsg.json), [Maester](dist/maester/ch-dsg.json) |
 | `ch-dsv` | Data Protection Ordinance (DSV) | 235.11 | 2025-12-01 | [OSCAL](dist/oscal/ch-dsv.json), [Maester](dist/maester/ch-dsv.json) |
 | `ch-finma-rs-2023-1` | FINMA Circular 2023/1 "Operational risks and resilience – banks" (in force 2024-01-01) | – | 2022-12-07 | [OSCAL](dist/oscal/ch-finma-rs-2023-1.json), [Maester](dist/maester/ch-finma-rs-2023-1.json) |
-| `ch-ikt-ms` | ICT minimum standard (IKT-Minimalstandard) of the BWL, Part 2 (in force: –) | – | 2023-05-15 | [OSCAL](dist/oscal/ch-ikt-ms.json), [Maester](dist/maester/ch-ikt-ms.json) |
+| `ch-ikt-ms` | ICT minimum standard (IKT-Minimalstandard) of the BWL, Part 2 | – | 2023-05-15 | [OSCAL](dist/oscal/ch-ikt-ms.json), [Maester](dist/maester/ch-ikt-ms.json) |
 
-Each article becomes a control. Paragraphs and letters become nested controls. Annexes of the acts are not imported, because they amend other acts. The OSCAL files are validated against the official OSCAL JSON schema. `schemas/oscal_catalog_schema.json` is the unmodified NIST OSCAL v1.2.3 schema (public domain, US government work). The Maester files are frameworks that link back to the OSCAL catalog. Each requirement carries a `Section` (the title of its group, for IKT prefixed with the category id, e.g. `PR.AC Zugriffsmanagement und -steuerung (Access Control)`) so Maester can group the framework page.
+Each article becomes a control. Paragraphs and letters become nested controls. Annexes of the acts are not imported, because they amend other acts. The OSCAL files are validated against the official OSCAL JSON schema. `schemas/oscal_catalog_schema.json` is the unmodified NIST OSCAL v1.2.3 schema (public domain, US government work). The Maester files are frameworks that link back to the OSCAL catalog. Each requirement carries a `Section` (the nearest group's number and title, e.g. `2.1 …` for DSG, `IV.B …` for FINMA or `PR.AC Zugriffsmanagement und -steuerung (Access Control)` for IKT) so Maester can group the framework page.
 
 ### FINMA circular
 
@@ -41,14 +41,14 @@ npm run import:fedlex -- all && npm run import:finma && npm run import:ikt && np
 npm test
 ```
 
-The imports merge new versions into `sources/` and report added, removed and changed articles or margin numbers. `npm run import:finma -- --hyphens` and `npm run import:ikt -- --hyphens` also lists every resolved line-end hyphenation.
+The imports merge new versions into `sources/` and report added, removed and changed articles or margin numbers. `npm run import:finma -- --hyphens` and `npm run import:ikt -- --hyphens` lists every resolved line-end hyphenation.
 
 ## Legal
 
 - Official texts of federal acts are not protected by copyright (Art. 5 URG). The legal wording in this repository comes from Fedlex.
 - FINMA circulars are official texts, not protected by copyright (Art. 5 URG). The catalogs do not use the FINMA logo; the test fixture is the unmodified PDF published by FINMA.
-- The IKT minimum standard is not an official work. Its text is licensed by the BWL under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) and carries this notice (also in the catalog as `rights`): "Text: Bundesamt für wirtschaftliche Landesversorgung BWL; «Minimalstandard zur Verbesserung der IKT-Resilienz», Bern, 2018, Revision Mai 2023, NIST SP 800-53 Rev. 5 und ISO 27001:2022. Licensed under CC BY 4.0. Changes: converted to OSCAL, line breaks and hyphenation removed, only Part 2 included. No endorsement by BWL or BACS is implied."
-- Own content (structure, IDs, mappings) is licensed under [CC BY 4.0](LICENSE-CONTENT).
+- The IKT minimum standard is not an official work. Its text is licensed by the BWL under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) and carries this notice (also in the catalog as `rights`): "Text: Bundesamt für wirtschaftliche Landesversorgung BWL; «Minimalstandard zur Verbesserung der IKT-Resilienz», Bern, 2018, Revision Mai 2023, NIST SP 800-53 Rev. 5 und ISO 27001:2022. Licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: converted to OSCAL, line breaks and hyphenation removed, only Part 2 included. No endorsement by BWL or BACS is implied."
+- Own content (structure, mappings, and the IDs of DSG, DSV and FINMA; the IKT identifiers come from the source document) is licensed under [CC BY 4.0](LICENSE-CONTENT).
 - Code is licensed under [MIT](LICENSE).
 
 ## Disclaimer
