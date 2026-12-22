@@ -8,7 +8,7 @@ function labelFor(id: string): string {
   const seg = id.split('.').pop() ?? id;
   const m = /^([a-z]+)-(.+)$/.exec(seg);
   if (!m) return id;
-  const prefix = { art: 'Art.', abs: 'Abs.', lit: 'lit.', ziff: 'Ziff.' }[m[1]];
+  const prefix = { art: 'Art.', abs: 'Abs.', lit: 'lit.', ziff: 'Ziff.', rz: 'Rz' }[m[1]];
   return prefix ? `${prefix} ${m[2]}` : id;
 }
 

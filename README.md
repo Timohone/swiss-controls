@@ -41,7 +41,7 @@ The imports merge new versions into `sources/` and report added, removed and cha
 ## Legal
 
 - Official texts of federal acts are not protected by copyright (Art. 5 URG). The legal wording in this repository comes from Fedlex.
-- FINMA circulars are treated as unprotected official works (Art. 5 URG). The FINMA logo is not used.
+- FINMA circulars are official texts, not protected by copyright (Art. 5 URG). The catalogs do not use the FINMA logo; the test fixture is the unmodified PDF published by FINMA.
 - Own content (structure, IDs, mappings) is licensed under [CC BY 4.0](LICENSE-CONTENT).
 - Code is licensed under [MIT](LICENSE).
 

@@ -67,6 +67,11 @@ test('title fallback from id', () => {
   expect(findOscalControl(doc, 'art-3.abs-1.lit-a').title).toBe('lit. a');
 });
 
+test('title fallback for FINMA margin numbers', () => {
+  const doc = toOscal(readSource('sources/ch-finma-rs-2023-1'));
+  expect(findOscalControl(doc, 'rz-1').title).toBe('Rz 1');
+});
+
 test('catalog uuid is UUIDv5 of key and version', () => {
   expect((toOscal(dsv) as any).catalog.uuid).toBe(uuidv5('catalog:ch-dsv:2025-12-01', NS));
 });

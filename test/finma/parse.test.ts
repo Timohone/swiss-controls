@@ -109,3 +109,7 @@ test('no page footers, bullets on own lines', () => {
   expect(all).not.toMatch(/ [.,;:)]/);
   expect(all).not.toMatch(/Anhang 1|Erläuternde Graphik/);
 });
+
+test('throws when the PDF has no margin-number anchors', () => {
+  expect(() => parseFinma({ lines: [], anchors: [] } as any, META)).toThrow(/no margin-number anchors/);
+});

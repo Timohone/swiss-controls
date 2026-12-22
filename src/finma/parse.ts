@@ -40,6 +40,7 @@ interface Draft {
 }
 
 export function parseFinma(raw: RawPdf, meta: ActMeta, onJoin?: (where: string, left: string, right: string) => void): ParsedAct {
+  if (raw.anchors.length === 0) throw new Error('no margin-number anchors found in PDF');
   const anchorPages = raw.anchors.map((a) => a.page);
   const first = Math.min(...anchorPages);
   const last = Math.max(...anchorPages);
