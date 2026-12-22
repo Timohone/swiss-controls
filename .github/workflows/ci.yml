@@ -4,6 +4,9 @@ on:
   push:
   pull_request:
 
+permissions:
+  contents: read
+
 jobs:
   test:
     runs-on: ubuntu-latest
@@ -14,7 +17,12 @@ jobs:
           node-version: 24
           cache: npm
       - run: npm ci
+      - run: npm run typecheck
       - run: npm test
       - run: npm run build
       - name: Check dist is up to date
-        run: git diff --exit-code -- dist sources
+        run: |
+          if [ -n "$(git status --porcelain -- dist sources)" ]; then
+            git status --porcelain -- dist sources
+            exit 1
+          fi
