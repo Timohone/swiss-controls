@@ -23,10 +23,14 @@ for (const key of keys) {
   let act = parseAkn(await res.text(), key, sr);
   const dir = `sources/${key}`;
   if (existsSync(dir)) {
-    const merged = mergeReimport(readSource(dir), act);
+    const previous = readSource(dir);
+    const merged = mergeReimport(previous, act);
     act = merged.act;
     const r = merged.report;
     const lines = [
+      ...(['version', 'sourceUrl'] as const)
+        .filter((f) => previous.meta[f] !== act.meta[f])
+        .map((f) => `${f} ${previous.meta[f]} -> ${act.meta[f]}`),
       ...r.added.map((x) => `added ${x}`),
       ...r.removed.map((x) => `removed ${x}`),
       ...r.textChanged.map((x) => `text changed ${x}`),
