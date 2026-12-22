@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { beforeAll, expect, test } from 'vitest';
 import { extractPdf } from '../../src/finma/extract.js';
-import { parseFinma } from '../../src/finma/parse.js';
+import { joinLines, parseFinma } from '../../src/finma/parse.js';
 import type { ActMeta, Control, Group, ParsedAct } from '../../src/model.js';
 
 const META: ActMeta = {
@@ -112,4 +112,8 @@ test('no page footers, bullets on own lines', () => {
 
 test('throws when the PDF has no margin-number anchors', () => {
   expect(() => parseFinma({ lines: [], anchors: [] } as any, META)).toThrow(/no margin-number anchors/);
+});
+
+test('hyphen before digit joins without space', () => {
+  expect(joinLines(['PE-9, SC-7, SC-', '10, SC-20, PS-3'])).toBe('PE-9, SC-7, SC-10, SC-20, PS-3');
 });

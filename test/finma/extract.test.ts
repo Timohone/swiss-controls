@@ -38,3 +38,10 @@ test('body superscript numbers match footnote line numbers', () => {
   expect([...sups].sort((a, b) => a - b)).toEqual(all);
   expect([...notes].sort((a, b) => a - b)).toEqual(all);
 });
+
+test('lines keep their items', () => {
+  for (const l of raw.lines) {
+    expect(l.items.length).toBeGreaterThanOrEqual(1);
+    expect(l.items.map((i) => i.text).join('').replace(/\s/g, '')).toBe(l.text.replace(/\s/g, ''));
+  }
+});

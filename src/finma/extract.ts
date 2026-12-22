@@ -7,6 +7,7 @@ export interface PdfLine {
   height: number;
   bold: boolean;
   text: string;
+  items: { x: number; text: string }[];
   superscripts: { x: number; text: string }[];
 }
 export interface RzAnchor {
@@ -109,6 +110,7 @@ export async function extractPdf(data: Uint8Array): Promise<RawPdf> {
         height: Math.max(...g.map((i) => i.height)),
         bold: g.filter((i) => i.str.trim()).every((i) => i.bold),
         text: text.trim(),
+        items: g.filter((i) => i.str.trim()).map((i) => ({ x: i.x, text: i.str })),
         superscripts: [],
       });
     }

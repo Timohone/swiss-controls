@@ -9,6 +9,7 @@ export function joinLines(lines: string[], onJoin?: (left: string, right: string
   for (const line of lines) {
     if (!out) out = line;
     else if (line.startsWith('•')) out += `\n${line}`;
+    else if (out.endsWith('-') && /^\d/.test(line)) out += line;
     else if (out.endsWith('-') && !KEEP_HYPHEN_WORDS.has(line.split(' ')[0]!)) {
       const left = out.split(/\s/).at(-1)!;
       const right = line.split(' ')[0]!;

@@ -134,6 +134,31 @@ describe('mergeReimport', () => {
     expect(mergeReimport(a, b).report.textChanged).toEqual(['art-3']);
   });
 
+  test('group text and refs round trip, stay out of catalog.yaml', () => {
+    const act = clone(dsv);
+    act.groups[0]!.text = 'Beschreibung';
+    act.groups[0]!.refs = [{ standard: 'ISO 27001:2022', text: 'A.5.2' }];
+    writeSource(tmp, act);
+    expect(readSource(tmp)).toEqual(act);
+    expect(readFileSync(join(tmp, 'catalog.yaml'), 'utf8')).not.toMatch(/Beschreibung|A\.5\.2/);
+  });
+
+  test('changed group refs are reported', () => {
+    const a = clone(dsv);
+    const b = clone(dsv);
+    a.groups[0]!.refs = [{ standard: 'X', text: '1' }];
+    b.groups[0]!.refs = [{ standard: 'X', text: '2' }];
+    expect(mergeReimport(a, b).report.textChanged).toEqual([a.groups[0]!.id]);
+  });
+
+  test('act without entryIntoForce and with rights round trips', () => {
+    const act = clone(dsv);
+    delete act.meta.entryIntoForce;
+    act.meta.rights = 'Text: X. Licensed under CC BY 4.0.';
+    writeSource(tmp, act);
+    expect(readSource(tmp)).toEqual(act);
+  });
+
   test('act without sr round trips', () => {
     const act = clone(dsv);
     delete act.meta.sr;

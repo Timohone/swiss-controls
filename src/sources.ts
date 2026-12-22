@@ -1,11 +1,11 @@
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { parse, stringify } from 'yaml';
-import type { ActMeta, Control, Group, Note, ParsedAct } from './model.js';
+import type { ActMeta, Control, Group, Note, ParsedAct, Reference } from './model.js';
 
 export interface ChangeReport { added: string[]; removed: string[]; textChanged: string[]; newlyWithdrawn: string[]; moved: string[] }
 
-type TextMap = Record<string, { title?: string; text?: string; notes?: Note[] }>;
+type TextMap = Record<string, { title?: string; text?: string; notes?: Note[]; refs?: Reference[] }>;
 interface CatControl { id: string; status: Control['status']; controls: CatControl[] }
 interface CatGroup { id: string; groups: CatGroup[]; controls: CatControl[] }
 interface Catalog { meta: ActMeta; groups: CatGroup[]; controls: CatControl[] }
@@ -24,6 +24,8 @@ function splitControl(c: Control, texts: TextMap): CatControl {
 
 function splitGroup(g: Group, texts: TextMap): CatGroup {
   texts[g.id] = { title: g.title };
+  if (g.text !== undefined) texts[g.id].text = g.text;
+  if (g.refs?.length) texts[g.id].refs = g.refs;
   return { id: g.id, groups: g.groups.map((x) => splitGroup(x, texts)), controls: g.controls.map((x) => splitControl(x, texts)) };
 }
 
@@ -37,14 +39,19 @@ function joinControl(c: CatControl, texts: TextMap): Control {
 }
 
 function joinGroup(g: CatGroup, texts: TextMap): Group {
-  return { id: g.id, title: texts[g.id]?.title ?? '', groups: g.groups.map((x) => joinGroup(x, texts)), controls: g.controls.map((x) => joinControl(x, texts)) };
+  const t = texts[g.id];
+  const out: Group = { id: g.id, title: t?.title ?? '', groups: g.groups.map((x) => joinGroup(x, texts)), controls: g.controls.map((x) => joinControl(x, texts)) };
+  if (t?.text !== undefined) out.text = t.text;
+  if (t?.refs) out.refs = t.refs;
+  return out;
 }
 
 export function writeSource(dir: string, act: ParsedAct, lang: 'de' = 'de'): void {
   const texts: TextMap = {};
   const catalog: Catalog = {
     meta: { key: act.meta.key, name: act.meta.name, shortName: act.meta.shortName, version: act.meta.version,
-      entryIntoForce: act.meta.entryIntoForce, sourceUrl: act.meta.sourceUrl, ...(act.meta.sr !== undefined && { sr: act.meta.sr }) },
+      ...(act.meta.entryIntoForce !== undefined && { entryIntoForce: act.meta.entryIntoForce }), sourceUrl: act.meta.sourceUrl,
+      ...(act.meta.sr !== undefined && { sr: act.meta.sr }), ...(act.meta.rights !== undefined && { rights: act.meta.rights }) },
     groups: act.groups.map((g) => splitGroup(g, texts)),
     controls: act.controls.map((c) => splitControl(c, texts)),
   };
@@ -139,7 +146,7 @@ export function mergeReimport(previous: ParsedAct, next: ParsedAct): { act: Pars
     if (prevParent.get(id) !== nextParent.get(id)) report.moved.push(id);
     const changed = isControl(n) && isControl(p)
       ? n.title !== p.title || n.text !== p.text || JSON.stringify(n.notes ?? []) !== JSON.stringify(p.notes ?? [])
-      : !isControl(n) && !isControl(p) && n.title !== p.title;
+      : !isControl(n) && !isControl(p) && (n.title !== p.title || n.text !== p.text || JSON.stringify(n.refs ?? []) !== JSON.stringify(p.refs ?? []));
     if (changed) report.textChanged.push(id);
     if (isControl(n) && isControl(p) && n.status === 'withdrawn' && p.status === 'active') report.newlyWithdrawn.push(id);
   }

@@ -31,6 +31,29 @@ test('validator rejects an invalid catalog', () => {
   expect(validateOscalCatalog({ catalog: {} }).length).toBeGreaterThan(0);
 });
 
+test('rights replace the Art. 5 remark', () => {
+  const doc = toOscal({ ...dsv, meta: { ...dsv.meta, rights: 'Text: X. Licensed under CC BY 4.0.' } }) as any;
+  expect(doc.catalog.metadata.remarks).toContain('Text: X. Licensed under CC BY 4.0.');
+  expect(doc.catalog.metadata.remarks).not.toContain('Art. 5 URG');
+});
+
+test('group overview and references parts validate', () => {
+  const act = structuredClone(dsv);
+  const g = act.groups[0]!;
+  g.text = 'Beschreibung';
+  g.refs = [{ standard: 'ISO 27001:2022', text: 'A.5.2' }, { standard: 'NIST CSF', text: 'GV.RR' }];
+  delete act.meta.entryIntoForce;
+  const doc = toOscal(act) as any;
+  expect(doc.catalog.groups[0].parts).toEqual([
+    { id: `${g.id}_ovw`, name: 'overview', prose: 'Beschreibung' },
+    { id: `${g.id}_refs`, name: 'references', parts: [
+      { id: `${g.id}_ref-1`, name: 'reference', title: 'ISO 27001:2022', prose: 'A.5.2' },
+      { id: `${g.id}_ref-2`, name: 'reference', title: 'NIST CSF', prose: 'GV.RR' },
+    ] },
+  ]);
+  expect(validateOscalCatalog(doc)).toEqual([]);
+});
+
 test('deterministic', () => {
   expect(JSON.stringify(toOscal(dsv))).toBe(JSON.stringify(toOscal(dsv)));
 });
