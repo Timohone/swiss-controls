@@ -1,0 +1,1519 @@
+meta:
+  key: ch-dsg
+  name: Bundesgesetz vom 25. September 2020 über den Datenschutz (Datenschutzgesetz, DSG)
+  shortName: DSG
+  version: 2025-07-07
+  entryIntoForce: 2023-09-01
+  sourceUrl: https://fedlex.data.admin.ch/eli/cc/2022/491/20250707/de
+  sr: "235.1"
+groups:
+  - id: kap-1
+    groups: []
+    controls:
+      - id: art-1
+        status: active
+        controls: []
+      - id: art-2
+        status: active
+        controls:
+          - id: art-2.abs-1
+            status: active
+            controls:
+              - id: art-2.abs-1.lit-a
+                status: active
+                controls: []
+              - id: art-2.abs-1.lit-b
+                status: active
+                controls: []
+          - id: art-2.abs-2
+            status: active
+            controls:
+              - id: art-2.abs-2.lit-a
+                status: active
+                controls: []
+              - id: art-2.abs-2.lit-b
+                status: active
+                controls: []
+              - id: art-2.abs-2.lit-c
+                status: active
+                controls: []
+          - id: art-2.abs-3
+            status: active
+            controls: []
+          - id: art-2.abs-4
+            status: active
+            controls: []
+      - id: art-3
+        status: active
+        controls:
+          - id: art-3.abs-1
+            status: active
+            controls: []
+          - id: art-3.abs-2
+            status: active
+            controls: []
+      - id: art-4
+        status: active
+        controls:
+          - id: art-4.abs-1
+            status: active
+            controls: []
+          - id: art-4.abs-2
+            status: active
+            controls:
+              - id: art-4.abs-2.lit-a
+                status: active
+                controls: []
+              - id: art-4.abs-2.lit-b
+                status: active
+                controls: []
+              - id: art-4.abs-2.lit-c
+                status: active
+                controls: []
+              - id: art-4.abs-2.lit-d
+                status: active
+                controls: []
+              - id: art-4.abs-2.lit-e
+                status: active
+                controls: []
+  - id: kap-2
+    groups:
+      - id: kap-2.abschn-1
+        groups: []
+        controls:
+          - id: art-5
+            status: active
+            controls:
+              - id: art-5.lit-a
+                status: active
+                controls: []
+              - id: art-5.lit-b
+                status: active
+                controls: []
+              - id: art-5.lit-c
+                status: active
+                controls:
+                  - id: art-5.lit-c.ziff-1
+                    status: active
+                    controls: []
+                  - id: art-5.lit-c.ziff-2
+                    status: active
+                    controls: []
+                  - id: art-5.lit-c.ziff-3
+                    status: active
+                    controls: []
+                  - id: art-5.lit-c.ziff-4
+                    status: active
+                    controls: []
+                  - id: art-5.lit-c.ziff-5
+                    status: active
+                    controls: []
+                  - id: art-5.lit-c.ziff-6
+                    status: active
+                    controls: []
+              - id: art-5.lit-d
+                status: active
+                controls: []
+              - id: art-5.lit-e
+                status: active
+                controls: []
+              - id: art-5.lit-f
+                status: active
+                controls: []
+              - id: art-5.lit-g
+                status: active
+                controls: []
+              - id: art-5.lit-h
+                status: active
+                controls: []
+              - id: art-5.lit-i
+                status: active
+                controls: []
+              - id: art-5.lit-j
+                status: active
+                controls: []
+              - id: art-5.lit-k
+                status: active
+                controls: []
+          - id: art-6
+            status: active
+            controls:
+              - id: art-6.abs-1
+                status: active
+                controls: []
+              - id: art-6.abs-2
+                status: active
+                controls: []
+              - id: art-6.abs-3
+                status: active
+                controls: []
+              - id: art-6.abs-4
+                status: active
+                controls: []
+              - id: art-6.abs-5
+                status: active
+                controls: []
+              - id: art-6.abs-6
+                status: active
+                controls: []
+              - id: art-6.abs-7
+                status: active
+                controls:
+                  - id: art-6.abs-7.lit-a
+                    status: active
+                    controls: []
+                  - id: art-6.abs-7.lit-b
+                    status: active
+                    controls: []
+                  - id: art-6.abs-7.lit-c
+                    status: active
+                    controls: []
+          - id: art-7
+            status: active
+            controls:
+              - id: art-7.abs-1
+                status: active
+                controls: []
+              - id: art-7.abs-2
+                status: active
+                controls: []
+              - id: art-7.abs-3
+                status: active
+                controls: []
+          - id: art-8
+            status: active
+            controls:
+              - id: art-8.abs-1
+                status: active
+                controls: []
+              - id: art-8.abs-2
+                status: active
+                controls: []
+              - id: art-8.abs-3
+                status: active
+                controls: []
+          - id: art-9
+            status: active
+            controls:
+              - id: art-9.abs-1
+                status: active
+                controls:
+                  - id: art-9.abs-1.lit-a
+                    status: active
+                    controls: []
+                  - id: art-9.abs-1.lit-b
+                    status: active
+                    controls: []
+              - id: art-9.abs-2
+                status: active
+                controls: []
+              - id: art-9.abs-3
+                status: active
+                controls: []
+              - id: art-9.abs-4
+                status: active
+                controls: []
+          - id: art-10
+            status: active
+            controls:
+              - id: art-10.abs-1
+                status: active
+                controls: []
+              - id: art-10.abs-2
+                status: active
+                controls:
+                  - id: art-10.abs-2.lit-a
+                    status: active
+                    controls: []
+                  - id: art-10.abs-2.lit-b
+                    status: active
+                    controls: []
+              - id: art-10.abs-3
+                status: active
+                controls:
+                  - id: art-10.abs-3.lit-a
+                    status: active
+                    controls: []
+                  - id: art-10.abs-3.lit-b
+                    status: active
+                    controls: []
+                  - id: art-10.abs-3.lit-c
+                    status: active
+                    controls: []
+                  - id: art-10.abs-3.lit-d
+                    status: active
+                    controls: []
+              - id: art-10.abs-4
+                status: active
+                controls: []
+          - id: art-11
+            status: active
+            controls:
+              - id: art-11.abs-1
+                status: active
+                controls: []
+              - id: art-11.abs-2
+                status: active
+                controls: []
+          - id: art-12
+            status: active
+            controls:
+              - id: art-12.abs-1
+                status: active
+                controls: []
+              - id: art-12.abs-2
+                status: active
+                controls:
+                  - id: art-12.abs-2.lit-a
+                    status: active
+                    controls: []
+                  - id: art-12.abs-2.lit-b
+                    status: active
+                    controls: []
+                  - id: art-12.abs-2.lit-c
+                    status: active
+                    controls: []
+                  - id: art-12.abs-2.lit-d
+                    status: active
+                    controls: []
+                  - id: art-12.abs-2.lit-e
+                    status: active
+                    controls: []
+                  - id: art-12.abs-2.lit-f
+                    status: active
+                    controls: []
+                  - id: art-12.abs-2.lit-g
+                    status: active
+                    controls: []
+              - id: art-12.abs-3
+                status: active
+                controls: []
+              - id: art-12.abs-4
+                status: active
+                controls: []
+              - id: art-12.abs-5
+                status: active
+                controls: []
+          - id: art-13
+            status: active
+            controls:
+              - id: art-13.abs-1
+                status: active
+                controls: []
+              - id: art-13.abs-2
+                status: active
+                controls: []
+      - id: kap-2.abschn-2
+        groups: []
+        controls:
+          - id: art-14
+            status: active
+            controls:
+              - id: art-14.abs-1
+                status: active
+                controls:
+                  - id: art-14.abs-1.lit-a
+                    status: active
+                    controls: []
+                  - id: art-14.abs-1.lit-b
+                    status: active
+                    controls: []
+                  - id: art-14.abs-1.lit-c
+                    status: active
+                    controls: []
+                  - id: art-14.abs-1.lit-d
+                    status: active
+                    controls: []
+              - id: art-14.abs-2
+                status: active
+                controls: []
+              - id: art-14.abs-3
+                status: active
+                controls: []
+          - id: art-15
+            status: active
+            controls:
+              - id: art-15.abs-1
+                status: active
+                controls: []
+              - id: art-15.abs-2
+                status: active
+                controls: []
+              - id: art-15.abs-3
+                status: active
+                controls: []
+      - id: kap-2.abschn-3
+        groups: []
+        controls:
+          - id: art-16
+            status: active
+            controls:
+              - id: art-16.abs-1
+                status: active
+                controls: []
+              - id: art-16.abs-2
+                status: active
+                controls:
+                  - id: art-16.abs-2.lit-a
+                    status: active
+                    controls: []
+                  - id: art-16.abs-2.lit-b
+                    status: active
+                    controls: []
+                  - id: art-16.abs-2.lit-c
+                    status: active
+                    controls: []
+                  - id: art-16.abs-2.lit-d
+                    status: active
+                    controls: []
+                  - id: art-16.abs-2.lit-e
+                    status: active
+                    controls: []
+              - id: art-16.abs-3
+                status: active
+                controls: []
+          - id: art-17
+            status: active
+            controls:
+              - id: art-17.abs-1
+                status: active
+                controls:
+                  - id: art-17.abs-1.lit-a
+                    status: active
+                    controls: []
+                  - id: art-17.abs-1.lit-b
+                    status: active
+                    controls:
+                      - id: art-17.abs-1.lit-b.ziff-1
+                        status: active
+                        controls: []
+                      - id: art-17.abs-1.lit-b.ziff-2
+                        status: active
+                        controls: []
+                  - id: art-17.abs-1.lit-c
+                    status: active
+                    controls:
+                      - id: art-17.abs-1.lit-c.ziff-1
+                        status: active
+                        controls: []
+                      - id: art-17.abs-1.lit-c.ziff-2
+                        status: active
+                        controls: []
+                  - id: art-17.abs-1.lit-d
+                    status: active
+                    controls: []
+                  - id: art-17.abs-1.lit-e
+                    status: active
+                    controls: []
+                  - id: art-17.abs-1.lit-f
+                    status: active
+                    controls: []
+              - id: art-17.abs-2
+                status: active
+                controls: []
+          - id: art-18
+            status: active
+            controls: []
+    controls: []
+  - id: kap-3
+    groups: []
+    controls:
+      - id: art-19
+        status: active
+        controls:
+          - id: art-19.abs-1
+            status: active
+            controls: []
+          - id: art-19.abs-2
+            status: active
+            controls:
+              - id: art-19.abs-2.lit-a
+                status: active
+                controls: []
+              - id: art-19.abs-2.lit-b
+                status: active
+                controls: []
+              - id: art-19.abs-2.lit-c
+                status: active
+                controls: []
+          - id: art-19.abs-3
+            status: active
+            controls: []
+          - id: art-19.abs-4
+            status: active
+            controls: []
+          - id: art-19.abs-5
+            status: active
+            controls: []
+      - id: art-20
+        status: active
+        controls:
+          - id: art-20.abs-1
+            status: active
+            controls:
+              - id: art-20.abs-1.lit-a
+                status: active
+                controls: []
+              - id: art-20.abs-1.lit-b
+                status: active
+                controls: []
+              - id: art-20.abs-1.lit-c
+                status: active
+                controls: []
+              - id: art-20.abs-1.lit-d
+                status: active
+                controls: []
+          - id: art-20.abs-2
+            status: active
+            controls:
+              - id: art-20.abs-2.lit-a
+                status: active
+                controls: []
+              - id: art-20.abs-2.lit-b
+                status: active
+                controls: []
+          - id: art-20.abs-3
+            status: active
+            controls:
+              - id: art-20.abs-3.lit-a
+                status: active
+                controls: []
+              - id: art-20.abs-3.lit-b
+                status: active
+                controls: []
+              - id: art-20.abs-3.lit-c
+                status: active
+                controls:
+                  - id: art-20.abs-3.lit-c.ziff-1
+                    status: active
+                    controls: []
+                  - id: art-20.abs-3.lit-c.ziff-2
+                    status: active
+                    controls: []
+              - id: art-20.abs-3.lit-d
+                status: active
+                controls:
+                  - id: art-20.abs-3.lit-d.ziff-1
+                    status: active
+                    controls: []
+                  - id: art-20.abs-3.lit-d.ziff-2
+                    status: active
+                    controls: []
+          - id: art-20.abs-4
+            status: active
+            controls: []
+      - id: art-21
+        status: active
+        controls:
+          - id: art-21.abs-1
+            status: active
+            controls: []
+          - id: art-21.abs-2
+            status: active
+            controls: []
+          - id: art-21.abs-3
+            status: active
+            controls:
+              - id: art-21.abs-3.lit-a
+                status: active
+                controls: []
+              - id: art-21.abs-3.lit-b
+                status: active
+                controls: []
+          - id: art-21.abs-4
+            status: active
+            controls: []
+      - id: art-22
+        status: active
+        controls:
+          - id: art-22.abs-1
+            status: active
+            controls: []
+          - id: art-22.abs-2
+            status: active
+            controls:
+              - id: art-22.abs-2.lit-a
+                status: active
+                controls: []
+              - id: art-22.abs-2.lit-b
+                status: active
+                controls: []
+          - id: art-22.abs-3
+            status: active
+            controls: []
+          - id: art-22.abs-4
+            status: active
+            controls: []
+          - id: art-22.abs-5
+            status: active
+            controls:
+              - id: art-22.abs-5.lit-a
+                status: active
+                controls: []
+              - id: art-22.abs-5.lit-b
+                status: active
+                controls: []
+              - id: art-22.abs-5.lit-c
+                status: active
+                controls: []
+      - id: art-23
+        status: active
+        controls:
+          - id: art-23.abs-1
+            status: active
+            controls: []
+          - id: art-23.abs-2
+            status: active
+            controls: []
+          - id: art-23.abs-3
+            status: active
+            controls: []
+          - id: art-23.abs-4
+            status: active
+            controls: []
+      - id: art-24
+        status: active
+        controls:
+          - id: art-24.abs-1
+            status: active
+            controls: []
+          - id: art-24.abs-2
+            status: active
+            controls: []
+          - id: art-24.abs-3
+            status: active
+            controls: []
+          - id: art-24.abs-4
+            status: active
+            controls: []
+          - id: art-24.abs-5
+            status: active
+            controls:
+              - id: art-24.abs-5.lit-a
+                status: active
+                controls: []
+              - id: art-24.abs-5.lit-b
+                status: active
+                controls: []
+              - id: art-24.abs-5.lit-c
+                status: active
+                controls: []
+          - id: art-24.abs-5bis
+            status: active
+            controls: []
+          - id: art-24.abs-6
+            status: active
+            controls: []
+  - id: kap-4
+    groups: []
+    controls:
+      - id: art-25
+        status: active
+        controls:
+          - id: art-25.abs-1
+            status: active
+            controls: []
+          - id: art-25.abs-2
+            status: active
+            controls:
+              - id: art-25.abs-2.lit-a
+                status: active
+                controls: []
+              - id: art-25.abs-2.lit-b
+                status: active
+                controls: []
+              - id: art-25.abs-2.lit-c
+                status: active
+                controls: []
+              - id: art-25.abs-2.lit-d
+                status: active
+                controls: []
+              - id: art-25.abs-2.lit-e
+                status: active
+                controls: []
+              - id: art-25.abs-2.lit-f
+                status: active
+                controls: []
+              - id: art-25.abs-2.lit-g
+                status: active
+                controls: []
+          - id: art-25.abs-3
+            status: active
+            controls: []
+          - id: art-25.abs-4
+            status: active
+            controls: []
+          - id: art-25.abs-5
+            status: active
+            controls: []
+          - id: art-25.abs-6
+            status: active
+            controls: []
+          - id: art-25.abs-7
+            status: active
+            controls: []
+      - id: art-26
+        status: active
+        controls:
+          - id: art-26.abs-1
+            status: active
+            controls:
+              - id: art-26.abs-1.lit-a
+                status: active
+                controls: []
+              - id: art-26.abs-1.lit-b
+                status: active
+                controls: []
+              - id: art-26.abs-1.lit-c
+                status: active
+                controls: []
+          - id: art-26.abs-2
+            status: active
+            controls:
+              - id: art-26.abs-2.lit-a
+                status: active
+                controls:
+                  - id: art-26.abs-2.lit-a.ziff-1
+                    status: active
+                    controls: []
+                  - id: art-26.abs-2.lit-a.ziff-2
+                    status: active
+                    controls: []
+              - id: art-26.abs-2.lit-b
+                status: active
+                controls:
+                  - id: art-26.abs-2.lit-b.ziff-1
+                    status: active
+                    controls: []
+                  - id: art-26.abs-2.lit-b.ziff-2
+                    status: active
+                    controls: []
+          - id: art-26.abs-3
+            status: active
+            controls: []
+          - id: art-26.abs-4
+            status: active
+            controls: []
+      - id: art-27
+        status: active
+        controls:
+          - id: art-27.abs-1
+            status: active
+            controls:
+              - id: art-27.abs-1.lit-a
+                status: active
+                controls: []
+              - id: art-27.abs-1.lit-b
+                status: active
+                controls: []
+              - id: art-27.abs-1.lit-c
+                status: active
+                controls: []
+          - id: art-27.abs-2
+            status: active
+            controls: []
+      - id: art-28
+        status: active
+        controls:
+          - id: art-28.abs-1
+            status: active
+            controls:
+              - id: art-28.abs-1.lit-a
+                status: active
+                controls: []
+              - id: art-28.abs-1.lit-b
+                status: active
+                controls: []
+          - id: art-28.abs-2
+            status: active
+            controls: []
+          - id: art-28.abs-3
+            status: active
+            controls: []
+      - id: art-29
+        status: active
+        controls:
+          - id: art-29.abs-1
+            status: active
+            controls: []
+          - id: art-29.abs-2
+            status: active
+            controls: []
+  - id: kap-5
+    groups: []
+    controls:
+      - id: art-30
+        status: active
+        controls:
+          - id: art-30.abs-1
+            status: active
+            controls: []
+          - id: art-30.abs-2
+            status: active
+            controls:
+              - id: art-30.abs-2.lit-a
+                status: active
+                controls: []
+              - id: art-30.abs-2.lit-b
+                status: active
+                controls: []
+              - id: art-30.abs-2.lit-c
+                status: active
+                controls: []
+          - id: art-30.abs-3
+            status: active
+            controls: []
+      - id: art-31
+        status: active
+        controls:
+          - id: art-31.abs-1
+            status: active
+            controls: []
+          - id: art-31.abs-2
+            status: active
+            controls:
+              - id: art-31.abs-2.lit-a
+                status: active
+                controls: []
+              - id: art-31.abs-2.lit-b
+                status: active
+                controls: []
+              - id: art-31.abs-2.lit-c
+                status: active
+                controls:
+                  - id: art-31.abs-2.lit-c.ziff-1
+                    status: active
+                    controls: []
+                  - id: art-31.abs-2.lit-c.ziff-2
+                    status: active
+                    controls: []
+                  - id: art-31.abs-2.lit-c.ziff-3
+                    status: active
+                    controls: []
+                  - id: art-31.abs-2.lit-c.ziff-4
+                    status: active
+                    controls: []
+              - id: art-31.abs-2.lit-d
+                status: active
+                controls: []
+              - id: art-31.abs-2.lit-e
+                status: active
+                controls:
+                  - id: art-31.abs-2.lit-e.ziff-1
+                    status: active
+                    controls: []
+                  - id: art-31.abs-2.lit-e.ziff-2
+                    status: active
+                    controls: []
+                  - id: art-31.abs-2.lit-e.ziff-3
+                    status: active
+                    controls: []
+              - id: art-31.abs-2.lit-f
+                status: active
+                controls: []
+      - id: art-32
+        status: active
+        controls:
+          - id: art-32.abs-1
+            status: active
+            controls:
+              - id: art-32.abs-1.lit-a
+                status: active
+                controls: []
+              - id: art-32.abs-1.lit-b
+                status: active
+                controls: []
+          - id: art-32.abs-2
+            status: active
+            controls:
+              - id: art-32.abs-2.lit-a
+                status: active
+                controls: []
+              - id: art-32.abs-2.lit-b
+                status: active
+                controls: []
+              - id: art-32.abs-2.lit-c
+                status: active
+                controls: []
+          - id: art-32.abs-3
+            status: active
+            controls: []
+          - id: art-32.abs-4
+            status: active
+            controls: []
+  - id: kap-6
+    groups: []
+    controls:
+      - id: art-33
+        status: active
+        controls: []
+      - id: art-34
+        status: active
+        controls:
+          - id: art-34.abs-1
+            status: active
+            controls: []
+          - id: art-34.abs-2
+            status: active
+            controls:
+              - id: art-34.abs-2.lit-a
+                status: active
+                controls: []
+              - id: art-34.abs-2.lit-b
+                status: active
+                controls: []
+              - id: art-34.abs-2.lit-c
+                status: active
+                controls: []
+          - id: art-34.abs-3
+            status: active
+            controls:
+              - id: art-34.abs-3.lit-a
+                status: active
+                controls: []
+              - id: art-34.abs-3.lit-b
+                status: active
+                controls: []
+          - id: art-34.abs-4
+            status: active
+            controls:
+              - id: art-34.abs-4.lit-a
+                status: active
+                controls: []
+              - id: art-34.abs-4.lit-b
+                status: active
+                controls: []
+              - id: art-34.abs-4.lit-c
+                status: active
+                controls: []
+      - id: art-35
+        status: active
+        controls:
+          - id: art-35.abs-1
+            status: active
+            controls:
+              - id: art-35.abs-1.lit-a
+                status: active
+                controls: []
+              - id: art-35.abs-1.lit-b
+                status: active
+                controls: []
+              - id: art-35.abs-1.lit-c
+                status: active
+                controls: []
+          - id: art-35.abs-2
+            status: active
+            controls: []
+          - id: art-35.abs-3
+            status: active
+            controls: []
+          - id: art-35.abs-4
+            status: active
+            controls: []
+      - id: art-36
+        status: active
+        controls:
+          - id: art-36.abs-1
+            status: active
+            controls: []
+          - id: art-36.abs-2
+            status: active
+            controls:
+              - id: art-36.abs-2.lit-a
+                status: active
+                controls: []
+              - id: art-36.abs-2.lit-b
+                status: active
+                controls: []
+              - id: art-36.abs-2.lit-c
+                status: active
+                controls: []
+              - id: art-36.abs-2.lit-d
+                status: active
+                controls: []
+              - id: art-36.abs-2.lit-e
+                status: active
+                controls: []
+          - id: art-36.abs-3
+            status: active
+            controls:
+              - id: art-36.abs-3.lit-a
+                status: active
+                controls: []
+              - id: art-36.abs-3.lit-b
+                status: active
+                controls: []
+          - id: art-36.abs-4
+            status: active
+            controls: []
+          - id: art-36.abs-5
+            status: active
+            controls: []
+          - id: art-36.abs-6
+            status: active
+            controls:
+              - id: art-36.abs-6.lit-a
+                status: active
+                controls: []
+              - id: art-36.abs-6.lit-b
+                status: active
+                controls: []
+      - id: art-37
+        status: active
+        controls:
+          - id: art-37.abs-1
+            status: active
+            controls: []
+          - id: art-37.abs-2
+            status: active
+            controls:
+              - id: art-37.abs-2.lit-a
+                status: active
+                controls: []
+              - id: art-37.abs-2.lit-b
+                status: active
+                controls: []
+          - id: art-37.abs-3
+            status: active
+            controls: []
+      - id: art-38
+        status: active
+        controls:
+          - id: art-38.abs-1
+            status: active
+            controls: []
+          - id: art-38.abs-2
+            status: active
+            controls:
+              - id: art-38.abs-2.lit-a
+                status: active
+                controls: []
+              - id: art-38.abs-2.lit-b
+                status: active
+                controls: []
+      - id: art-39
+        status: active
+        controls:
+          - id: art-39.abs-1
+            status: active
+            controls:
+              - id: art-39.abs-1.lit-a
+                status: active
+                controls: []
+              - id: art-39.abs-1.lit-b
+                status: active
+                controls: []
+              - id: art-39.abs-1.lit-c
+                status: active
+                controls: []
+              - id: art-39.abs-1.lit-d
+                status: active
+                controls: []
+          - id: art-39.abs-2
+            status: active
+            controls: []
+      - id: art-40
+        status: active
+        controls: []
+      - id: art-41
+        status: active
+        controls:
+          - id: art-41.abs-1
+            status: active
+            controls:
+              - id: art-41.abs-1.lit-a
+                status: active
+                controls: []
+              - id: art-41.abs-1.lit-b
+                status: active
+                controls: []
+              - id: art-41.abs-1.lit-c
+                status: active
+                controls: []
+          - id: art-41.abs-2
+            status: active
+            controls:
+              - id: art-41.abs-2.lit-a
+                status: active
+                controls: []
+              - id: art-41.abs-2.lit-b
+                status: active
+                controls: []
+          - id: art-41.abs-3
+            status: active
+            controls:
+              - id: art-41.abs-3.lit-a
+                status: active
+                controls: []
+              - id: art-41.abs-3.lit-b
+                status: active
+                controls: []
+              - id: art-41.abs-3.lit-c
+                status: active
+                controls: []
+              - id: art-41.abs-3.lit-d
+                status: active
+                controls: []
+          - id: art-41.abs-4
+            status: active
+            controls: []
+          - id: art-41.abs-5
+            status: active
+            controls: []
+          - id: art-41.abs-6
+            status: active
+            controls: []
+      - id: art-42
+        status: active
+        controls: []
+  - id: kap-7
+    groups:
+      - id: kap-7.abschn-1
+        groups: []
+        controls:
+          - id: art-43
+            status: active
+            controls:
+              - id: art-43.abs-1
+                status: active
+                controls: []
+              - id: art-43.abs-2
+                status: active
+                controls: []
+              - id: art-43.abs-3
+                status: active
+                controls: []
+              - id: art-43.abs-3bis
+                status: active
+                controls: []
+              - id: art-43.abs-4
+                status: active
+                controls: []
+              - id: art-43.abs-5
+                status: active
+                controls: []
+              - id: art-43.abs-6
+                status: active
+                controls: []
+          - id: art-44
+            status: active
+            controls:
+              - id: art-44.abs-1
+                status: active
+                controls: []
+              - id: art-44.abs-2
+                status: active
+                controls: []
+              - id: art-44.abs-3
+                status: active
+                controls:
+                  - id: art-44.abs-3.lit-a
+                    status: active
+                    controls: []
+                  - id: art-44.abs-3.lit-b
+                    status: active
+                    controls: []
+          - id: art-44a
+            status: active
+            controls: []
+          - id: art-45
+            status: active
+            controls: []
+          - id: art-46
+            status: active
+            controls: []
+          - id: art-47
+            status: active
+            controls:
+              - id: art-47.abs-1
+                status: active
+                controls: []
+              - id: art-47.abs-2
+                status: active
+                controls: []
+          - id: art-47a
+            status: active
+            controls: []
+          - id: art-48
+            status: active
+            controls: []
+      - id: kap-7.abschn-2
+        groups: []
+        controls:
+          - id: art-49
+            status: active
+            controls:
+              - id: art-49.abs-1
+                status: active
+                controls: []
+              - id: art-49.abs-2
+                status: active
+                controls: []
+              - id: art-49.abs-3
+                status: active
+                controls: []
+              - id: art-49.abs-4
+                status: active
+                controls: []
+          - id: art-50
+            status: active
+            controls:
+              - id: art-50.abs-1
+                status: active
+                controls:
+                  - id: art-50.abs-1.lit-a
+                    status: active
+                    controls: []
+                  - id: art-50.abs-1.lit-b
+                    status: active
+                    controls: []
+                  - id: art-50.abs-1.lit-c
+                    status: active
+                    controls: []
+                  - id: art-50.abs-1.lit-d
+                    status: active
+                    controls: []
+              - id: art-50.abs-2
+                status: active
+                controls: []
+              - id: art-50.abs-3
+                status: active
+                controls: []
+          - id: art-51
+            status: active
+            controls:
+              - id: art-51.abs-1
+                status: active
+                controls: []
+              - id: art-51.abs-2
+                status: active
+                controls: []
+              - id: art-51.abs-3
+                status: active
+                controls:
+                  - id: art-51.abs-3.lit-a
+                    status: active
+                    controls: []
+                  - id: art-51.abs-3.lit-b
+                    status: active
+                    controls: []
+                  - id: art-51.abs-3.lit-c
+                    status: active
+                    controls: []
+                  - id: art-51.abs-3.lit-d
+                    status: active
+                    controls: []
+                  - id: art-51.abs-3.lit-e
+                    status: active
+                    controls: []
+                  - id: art-51.abs-3.lit-f
+                    status: active
+                    controls: []
+                  - id: art-51.abs-3.lit-g
+                    status: active
+                    controls: []
+              - id: art-51.abs-4
+                status: active
+                controls: []
+              - id: art-51.abs-5
+                status: active
+                controls: []
+          - id: art-52
+            status: active
+            controls:
+              - id: art-52.abs-1
+                status: active
+                controls: []
+              - id: art-52.abs-2
+                status: active
+                controls: []
+              - id: art-52.abs-3
+                status: active
+                controls: []
+          - id: art-53
+            status: active
+            controls:
+              - id: art-53.abs-1
+                status: active
+                controls: []
+              - id: art-53.abs-2
+                status: active
+                controls: []
+      - id: kap-7.abschn-3
+        groups: []
+        controls:
+          - id: art-54
+            status: active
+            controls:
+              - id: art-54.abs-1
+                status: active
+                controls: []
+              - id: art-54.abs-2
+                status: active
+                controls:
+                  - id: art-54.abs-2.lit-a
+                    status: active
+                    controls: []
+                  - id: art-54.abs-2.lit-b
+                    status: active
+                    controls: []
+                  - id: art-54.abs-2.lit-c
+                    status: active
+                    controls: []
+          - id: art-55
+            status: active
+            controls:
+              - id: art-55.abs-1
+                status: active
+                controls:
+                  - id: art-55.abs-1.lit-a
+                    status: active
+                    controls: []
+                  - id: art-55.abs-1.lit-b
+                    status: active
+                    controls: []
+                  - id: art-55.abs-1.lit-c
+                    status: active
+                    controls: []
+                  - id: art-55.abs-1.lit-d
+                    status: active
+                    controls: []
+                  - id: art-55.abs-1.lit-e
+                    status: active
+                    controls: []
+              - id: art-55.abs-2
+                status: active
+                controls:
+                  - id: art-55.abs-2.lit-a
+                    status: active
+                    controls: []
+                  - id: art-55.abs-2.lit-b
+                    status: active
+                    controls: []
+                  - id: art-55.abs-2.lit-c
+                    status: active
+                    controls:
+                      - id: art-55.abs-2.lit-c.ziff-1
+                        status: active
+                        controls: []
+                      - id: art-55.abs-2.lit-c.ziff-2
+                        status: active
+                        controls: []
+                  - id: art-55.abs-2.lit-d
+                    status: active
+                    controls: []
+                  - id: art-55.abs-2.lit-e
+                    status: active
+                    controls: []
+                  - id: art-55.abs-2.lit-f
+                    status: active
+                    controls: []
+                  - id: art-55.abs-2.lit-g
+                    status: active
+                    controls: []
+              - id: art-55.abs-3
+                status: active
+                controls: []
+      - id: kap-7.abschn-4
+        groups: []
+        controls:
+          - id: art-56
+            status: active
+            controls: []
+          - id: art-57
+            status: active
+            controls:
+              - id: art-57.abs-1
+                status: active
+                controls: []
+              - id: art-57.abs-2
+                status: active
+                controls: []
+          - id: art-58
+            status: active
+            controls:
+              - id: art-58.abs-1
+                status: active
+                controls:
+                  - id: art-58.abs-1.lit-a
+                    status: active
+                    controls: []
+                  - id: art-58.abs-1.lit-b
+                    status: active
+                    controls: []
+                  - id: art-58.abs-1.lit-c
+                    status: active
+                    controls: []
+                  - id: art-58.abs-1.lit-d
+                    status: active
+                    controls: []
+                  - id: art-58.abs-1.lit-e
+                    status: active
+                    controls: []
+                  - id: art-58.abs-1.lit-f
+                    status: active
+                    controls: []
+                  - id: art-58.abs-1.lit-g
+                    status: active
+                    controls: []
+              - id: art-58.abs-2
+                status: active
+                controls: []
+              - id: art-58.abs-3
+                status: active
+                controls: []
+      - id: kap-7.abschn-5
+        groups: []
+        controls:
+          - id: art-59
+            status: active
+            controls:
+              - id: art-59.abs-1
+                status: active
+                controls:
+                  - id: art-59.abs-1.lit-a
+                    status: active
+                    controls: []
+                  - id: art-59.abs-1.lit-b
+                    status: active
+                    controls: []
+                  - id: art-59.abs-1.lit-c
+                    status: active
+                    controls: []
+                  - id: art-59.abs-1.lit-d
+                    status: active
+                    controls: []
+                  - id: art-59.abs-1.lit-e
+                    status: active
+                    controls: []
+              - id: art-59.abs-2
+                status: active
+                controls: []
+              - id: art-59.abs-3
+                status: active
+                controls: []
+    controls: []
+  - id: kap-8
+    groups: []
+    controls:
+      - id: art-60
+        status: active
+        controls:
+          - id: art-60.abs-1
+            status: active
+            controls:
+              - id: art-60.abs-1.lit-a
+                status: active
+                controls: []
+              - id: art-60.abs-1.lit-b
+                status: active
+                controls:
+                  - id: art-60.abs-1.lit-b.ziff-1
+                    status: active
+                    controls: []
+                  - id: art-60.abs-1.lit-b.ziff-2
+                    status: active
+                    controls: []
+          - id: art-60.abs-2
+            status: active
+            controls: []
+      - id: art-61
+        status: active
+        controls:
+          - id: art-61.lit-a
+            status: active
+            controls: []
+          - id: art-61.lit-b
+            status: active
+            controls: []
+          - id: art-61.lit-c
+            status: active
+            controls: []
+      - id: art-62
+        status: active
+        controls:
+          - id: art-62.abs-1
+            status: active
+            controls: []
+          - id: art-62.abs-2
+            status: active
+            controls: []
+          - id: art-62.abs-3
+            status: active
+            controls: []
+      - id: art-63
+        status: active
+        controls: []
+      - id: art-64
+        status: active
+        controls:
+          - id: art-64.abs-1
+            status: active
+            controls: []
+          - id: art-64.abs-2
+            status: active
+            controls: []
+      - id: art-65
+        status: active
+        controls:
+          - id: art-65.abs-1
+            status: active
+            controls: []
+          - id: art-65.abs-2
+            status: active
+            controls: []
+      - id: art-66
+        status: active
+        controls: []
+  - id: kap-9
+    groups: []
+    controls:
+      - id: art-67
+        status: active
+        controls:
+          - id: art-67.lit-a
+            status: active
+            controls: []
+          - id: art-67.lit-b
+            status: active
+            controls: []
+  - id: kap-10
+    groups: []
+    controls:
+      - id: art-68
+        status: active
+        controls: []
+      - id: art-69
+        status: active
+        controls: []
+      - id: art-70
+        status: active
+        controls: []
+      - id: art-71
+        status: active
+        controls: []
+      - id: art-72
+        status: active
+        controls:
+          - id: art-72.abs-1
+            status: active
+            controls: []
+          - id: art-72.abs-2
+            status: active
+            controls: []
+      - id: art-72a
+        status: active
+        controls: []
+      - id: art-73
+        status: active
+        controls: []
+      - id: art-74
+        status: active
+        controls:
+          - id: art-74.abs-1
+            status: active
+            controls: []
+          - id: art-74.abs-2
+            status: active
+            controls: []
+controls: []

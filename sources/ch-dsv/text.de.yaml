@@ -1,0 +1,525 @@
+kap-1:
+  title: Allgemeine Bestimmungen
+kap-1.abschn-1:
+  title: Datensicherheit
+art-1:
+  title: Grundsätze
+art-1.abs-1:
+  text: Zur Gewährleistung einer angemessenen Datensicherheit müssen der Verantwortliche und der Auftragsbearbeiter den Schutzbedarf der Personendaten bestimmen und die im Hinblick auf das Risiko geeigneten technischen und organisatorischen Massnahmen festlegen.
+art-1.abs-2:
+  text: "Der Schutzbedarf der Personendaten wird nach den folgenden Kriterien beurteilt:"
+art-1.abs-2.lit-a:
+  text: Art der bearbeiteten Daten;
+art-1.abs-2.lit-b:
+  text: Zweck, Art, Umfang und Umstände der Bearbeitung.
+art-1.abs-3:
+  text: "Das Risiko für die Persönlichkeit oder die Grundrechte der betroffenen Person wird nach den folgenden Kriterien beurteilt:"
+art-1.abs-3.lit-a:
+  text: Ursachen des Risikos;
+art-1.abs-3.lit-b:
+  text: hauptsächliche Gefahren;
+art-1.abs-3.lit-c:
+  text: ergriffene oder vorgesehene Massnahmen, um das Risiko zu verringern;
+art-1.abs-3.lit-d:
+  text: Wahrscheinlichkeit und Schwere einer Verletzung der Datensicherheit trotz der ergriffenen oder vorgesehenen Massnahmen.
+art-1.abs-4:
+  text: "Bei der Festlegung der technischen und organisatorischen Massnahmen werden zudem die folgenden Kriterien berücksichtigt:"
+art-1.abs-4.lit-a:
+  text: Stand der Technik;
+art-1.abs-4.lit-b:
+  text: Implementierungskosten.
+art-1.abs-5:
+  text: Der Schutzbedarf der Personendaten, das Risiko und die technischen und organisatorischen Massnahmen sind über die gesamte Bearbeitungsdauer hinweg zu überprüfen. Die Massnahmen sind nötigenfalls anzupassen.
+art-2:
+  title: Ziele
+  text: "Der Verantwortliche und der Auftragsbearbeiter müssen technische und organisatorische Massnahmen treffen, damit die bearbeiteten Daten ihrem Schutzbedarf entsprechend:"
+art-2.lit-a:
+  text: nur Berechtigten zugänglich sind (Vertraulichkeit);
+art-2.lit-b:
+  text: verfügbar sind, wenn sie benötigt werden (Verfügbarkeit);
+art-2.lit-c:
+  text: nicht unberechtigt oder unbeabsichtigt verändert werden (Integrität);
+art-2.lit-d:
+  text: nachvollziehbar bearbeitet werden (Nachvollziehbarkeit).
+art-3:
+  title: Technische und organisatorische Massnahmen
+art-3.abs-1:
+  text: "Um die Vertraulichkeit zu gewährleisten, müssen der Verantwortliche und der Auftragsbearbeiter geeignete Massnahmen treffen, damit:"
+art-3.abs-1.lit-a:
+  text: berechtigte Personen nur auf diejenigen Personendaten Zugriff haben, die sie zur Erfüllung ihrer Aufgaben benötigen (Zugriffskontrolle);
+art-3.abs-1.lit-b:
+  text: nur berechtigte Personen Zugang zu den Räumlichkeiten und Anlagen haben, in denen Personendaten bearbeitet werden (Zugangskontrolle);
+art-3.abs-1.lit-c:
+  text: unbefugte Personen automatisierte Datenbearbeitungssysteme nicht mittels Einrichtungen zur Datenübertragung benutzen können (Benutzerkontrolle).
+art-3.abs-2:
+  text: "Um die Verfügbarkeit und Integrität zu gewährleisten, müssen der Verantwortliche und der Auftragsbearbeiter geeignete Massnahmen treffen, damit:"
+art-3.abs-2.lit-a:
+  text: unbefugte Personen Datenträger nicht lesen, kopieren, verändern, verschieben, löschen oder vernichten können (Datenträgerkontrolle);
+art-3.abs-2.lit-b:
+  text: unbefugte Personen Personendaten im Speicher nicht speichern, lesen, ändern, löschen oder vernichten können (Speicherkontrolle);
+art-3.abs-2.lit-c:
+  text: unbefugte Personen bei der Bekanntgabe von Personendaten oder beim Transport von Datenträgern Personendaten nicht lesen, kopieren, verändern, löschen oder vernichten können (Transportkontrolle);
+art-3.abs-2.lit-d:
+  text: die Verfügbarkeit der Personendaten und der Zugang zu ihnen bei einem physischen oder technischen Zwischenfall rasch wiederhergestellt werden können (Wiederherstellung);
+art-3.abs-2.lit-e:
+  text: alle Funktionen des automatisierten Datenbearbeitungssystems zur Verfügung stehen (Verfügbarkeit), Fehlfunktionen gemeldet werden (Zuverlässigkeit) und gespeicherte Personendaten nicht durch Fehlfunktionen des Systems beschädigt werden können (Datenintegrität);
+art-3.abs-2.lit-f:
+  text: Betriebssysteme und Anwendungssoftware stets auf dem neusten Sicherheitsstand gehalten und bekannte kritische Lücken geschlossen werden (Systemsicherheit).
+art-3.abs-3:
+  text: "Um die Nachvollziehbarkeit zu gewährleisten, müssen der Verantwortliche und der Auftragsbearbeiter geeignete Massnahmen treffen, damit:"
+art-3.abs-3.lit-a:
+  text: überprüft werden kann, welche Personendaten zu welcher Zeit und von welcher Person im automatisierten Datenbearbeitungssystem eingegeben oder verändert werden (Eingabekontrolle);
+art-3.abs-3.lit-b:
+  text: überprüft werden kann, wem Personendaten mit Hilfe von Einrichtungen zur Datenübertragung bekanntgegeben werden (Bekanntgabekontrolle);
+art-3.abs-3.lit-c:
+  text: Verletzungen der Datensicherheit rasch erkannt (Erkennung) und Massnahmen zur Minderung oder Beseitigung der Folgen ergriffen werden können (Beseitigung).
+art-4:
+  title: Protokollierung
+art-4.abs-1:
+  text: Werden besonders schützenswerte Personendaten in grossem Umfang automatisiert bearbeitet oder wird ein Profiling mit hohem Risiko durchgeführt und können die präventiven Massnahmen den Datenschutz nicht gewährleisten, so müssen der private Verantwortliche und sein privater Auftragsbearbeiter zumindest das Speichern, Verändern, Bekanntgeben, Löschen und Vernichten der Daten sowie das Zugreifen auf die Daten protokollieren. Eine Protokollierung muss insbesondere dann erfolgen, wenn sonst nachträglich nicht festgestellt werden kann, ob die Daten für diejenigen Zwecke bearbeitet wurden, für die sie beschafft oder bekanntgegeben wurden.
+art-4.abs-2:
+  text: Das verantwortliche Bundesorgan und sein Auftragsbearbeiter protokollieren bei der automatisierten Bearbeitung von besonders schützenswerten Personendaten, bei der Durchführung von Profilings und bei automatisierten Datenbearbeitungen, die in den Anwendungsbereich der Richtlinie (EU) 2016/680 fallen, zumindest das Speichern, Verändern, Bekanntgeben, Löschen und Vernichten der Daten sowie das Zugreifen auf die Daten. Bei den übrigen automatisierten Datenbearbeitungen beurteilen sie vorgängig das Risiko für die Grundrechte der betroffenen Personen. Sie legen gestützt darauf sowie unter Berücksichtigung des Stands der Technik und der Implementierungskosten fest, ob und in welchem Umfang sie die genannten Vorgänge protokollieren. Bei der Risikobeurteilung berücksichtigen sie insbesondere die Art der bearbeiteten Daten sowie den Zweck, die Art, den Umfang und die Umstände der Bearbeitung.
+art-4.abs-2bis:
+  text: Die Prüfung der Protokollierung nach Absatz 2 erfolgt schriftlich. Resultat und Inhalt der Prüfung werden dem Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten (EDÖB) auf Anfrage mitgeteilt.
+art-4.abs-3:
+  text: Bei Personendaten, die allgemein zugänglich sind, sind in den Fällen der Absätze 1 und 2 erster Satz zumindest das Speichern, Verändern, Löschen und Vernichten der Daten zu protokollieren.
+art-4.abs-4:
+  text: Die Protokollierung muss Aufschluss geben über die Identität der Person, die die Bearbeitung vorgenommen hat, die Art, das Datum und die Uhrzeit der Bearbeitung sowie gegebenenfalls die Identität der Empfängerin oder des Empfängers der Daten.
+art-4.abs-5:
+  text: Die Protokolle müssen während mindestens einem Jahr getrennt vom System, in welchem die Personendaten bearbeitet werden, aufbewahrt werden. Sie dürfen ausschliesslich den Organen und Personen zugänglich sein, denen die Überprüfung der Anwendung der Datenschutzvorschriften oder die Wahrung oder Wiederherstellung der Vertraulichkeit, Integrität, Verfügbarkeit und Nachvollziehbarkeit der Daten obliegt, und dürfen nur für diesen Zweck verwendet werden.
+art-5:
+  title: Bearbeitungsreglement von privaten Personen
+art-5.abs-1:
+  text: "Der private Verantwortliche und sein privater Auftragsbearbeiter müssen ein Reglement für automatisierte Bearbeitungen erstellen, wenn sie:"
+art-5.abs-1.lit-a:
+  text: besonders schützenswerte Personendaten in grossem Umfang bearbeiten; oder
+art-5.abs-1.lit-b:
+  text: ein Profiling mit hohem Risiko durchführen.
+art-5.abs-2:
+  text: Das Reglement muss insbesondere Angaben zur internen Organisation, zum Datenbearbeitungs- und Kontrollverfahren sowie zu den Massnahmen zur Gewährleistung der Datensicherheit enthalten.
+art-5.abs-3:
+  text: Der private Verantwortliche und sein privater Auftragsbearbeiter müssen das Reglement regelmässig aktualisieren. Wurde eine Datenschutzberaterin oder ein Datenschutzberater ernannt, so muss dieser oder diesem das Reglement zur Verfügung gestellt werden.
+art-6:
+  title: Bearbeitungsreglement von Bundesorganen
+art-6.abs-1:
+  text: "Das verantwortliche Bundesorgan und sein Auftragsbearbeiter erstellen ein Bearbeitungsreglement für automatisierte Bearbeitungen, wenn sie:"
+art-6.abs-1.lit-a:
+  text: besonders schützenswerte Personendaten bearbeiten;
+art-6.abs-1.lit-b:
+  text: ein Profiling durchführen;
+art-6.abs-1.lit-c:
+  text: nach Artikel 34 Absatz 2 Buchstabe c DSG Personendaten bearbeiten;
+art-6.abs-1.lit-d:
+  text: Kantonen, ausländischen Behörden, internationalen Organisationen oder privaten Personen Personendaten zugänglich machen;
+art-6.abs-1.lit-e:
+  text: Datenbestände miteinander verknüpfen; oder
+art-6.abs-1.lit-f:
+  text: mit anderen Bundesorganen zusammen ein Informationssystem betreiben oder Datenbestände bewirtschaften.
+art-6.abs-2:
+  text: Das Reglement muss insbesondere Angaben zur internen Organisation, zum Datenbearbeitungs- und Kontrollverfahren sowie zu den Massnahmen zur Gewährleistung der Datensicherheit enthalten.
+art-6.abs-3:
+  text: Das verantwortliche Bundesorgan und sein Auftragsbearbeiter müssen das Reglement regelmässig aktualisieren und der Datenschutzberaterin oder dem Datenschutzberater zur Verfügung stellen.
+kap-1.abschn-2:
+  title: Bearbeitung durch Auftragsbearbeiter
+art-7.abs-1:
+  text: Die vorgängige Genehmigung des Verantwortlichen, die dem Auftragsbearbeiter erlaubt, die Datenbearbeitung einem Dritten zu übertragen, kann spezifischer oder allgemeiner Art sein.
+art-7.abs-2:
+  text: Bei einer allgemeinen Genehmigung informiert der Auftragsbearbeiter den Verantwortlichen über jede beabsichtigte Änderung in Bezug auf die Hinzuziehung oder die Ersetzung anderer Dritter. Der Verantwortliche kann Widerspruch gegen diese Änderung erheben.
+kap-1.abschn-3:
+  title: Bekanntgabe von Personendaten ins Ausland
+art-8:
+  title: Beurteilung der Angemessenheit des Datenschutzes eines Staates, eines Gebiets, eines spezifischen Sektors in einem Staat oder eines internationalen Organs
+art-8.abs-1:
+  text: Die Staaten, Gebiete, spezifischen Sektoren in einem Staat und internationalen Organe mit einem angemessenen Datenschutz werden in Anhang 1 aufgeführt.
+art-8.abs-2:
+  text: "Bei der Beurteilung, ob ein Staat, ein Gebiet, ein spezifischer Sektor in einem Staat oder ein internationales Organ einen angemessenen Datenschutz gewährleistet, werden insbesondere die folgenden Kriterien berücksichtigt:"
+art-8.abs-2.lit-a:
+  text: die internationalen Verpflichtungen des Staates oder internationalen Organs, insbesondere im Bereich des Datenschutzes;
+art-8.abs-2.lit-b:
+  text: die Rechtsstaatlichkeit und die Achtung der Menschenrechte;
+art-8.abs-2.lit-c:
+  text: die geltende Gesetzgebung insbesondere zum Datenschutz sowie deren Umsetzung und die einschlägige Rechtsprechung;
+art-8.abs-2.lit-d:
+  text: die wirksame Gewährleistung der Rechte der betroffenen Personen und des Rechtsschutzes;
+art-8.abs-2.lit-e:
+  text: das wirksame Funktionieren einer oder mehrerer unabhängiger Behörden, die im betreffenden Staat für den Datenschutz zuständig sind oder denen ein internationales Organ untersteht und die über ausreichende Befugnisse und Kompetenzen verfügen.
+art-8.abs-3:
+  text: Der EDÖB wird bei jeder Beurteilung konsultiert. Die Einschätzungen von internationalen Organen oder ausländischen Behörden, die für den Datenschutz zuständig sind, können berücksichtigt werden.
+art-8.abs-4:
+  text: Die Angemessenheit des Datenschutzes wird periodisch neu beurteilt.
+art-8.abs-5:
+  text: Die Beurteilungen werden veröffentlicht.
+art-8.abs-6:
+  text: Wenn die Beurteilung nach Absatz 4 oder andere Informationen zeigen, dass kein angemessener Datenschutz mehr gewährleistet ist, wird Anhang 1 geändert; dies hat keine Auswirkungen auf die bereits erfolgten Datenbekanntgaben.
+art-9:
+  title: Datenschutzklauseln und spezifische Garantien
+art-9.abs-1:
+  text: "Die Datenschutzklauseln in einem Vertrag nach Artikel 16 Absatz 2 Buchstabe b DSG und die spezifischen Garantien nach Artikel 16 Absatz 2 Buchstabe c DSG müssen mindestens die folgenden Punkte enthalten:"
+art-9.abs-1.lit-a:
+  text: die Anwendung der Grundsätze der Rechtmässigkeit, von Treu und Glauben, der Verhältnismässigkeit, der Transparenz, der Zweckbindung und der Richtigkeit;
+art-9.abs-1.lit-b:
+  text: die Kategorien der bekanntgegebenen Personendaten sowie der betroffenen Personen;
+art-9.abs-1.lit-c:
+  text: die Art und den Zweck der Bekanntgabe von Personendaten;
+art-9.abs-1.lit-d:
+  text: gegebenenfalls die Namen der Staaten oder internationalen Organe, in die oder denen Personendaten bekanntgegeben werden, sowie die Anforderungen an die Bekanntgabe;
+art-9.abs-1.lit-e:
+  text: die Anforderungen an die Aufbewahrung, die Löschung und die Vernichtung von Personendaten;
+art-9.abs-1.lit-f:
+  text: die Empfängerinnen und Empfänger oder die Kategorien der Empfängerinnen und Empfänger;
+art-9.abs-1.lit-g:
+  text: die Massnahmen zur Gewährleistung der Datensicherheit;
+art-9.abs-1.lit-h:
+  text: die Pflicht, Verletzungen der Datensicherheit zu melden;
+art-9.abs-1.lit-i:
+  text: "falls die Empfängerinnen und Empfänger Verantwortliche sind: die Pflicht, die betroffenen Personen über die Bearbeitung zu informieren;"
+art-9.abs-1.lit-j:
+  text: "die Rechte der betroffenen Person, insbesondere:"
+art-9.abs-1.lit-j.ziff-1:
+  text: das Auskunftsrecht und das Recht auf Datenherausgabe oder -übertragung,
+art-9.abs-1.lit-j.ziff-2:
+  text: das Recht, der Datenbekanntgabe zu widersprechen,
+art-9.abs-1.lit-j.ziff-3:
+  text: das Recht auf Berichtigung, Löschung oder Vernichtung ihrer Daten,
+art-9.abs-1.lit-j.ziff-4:
+  text: das Recht, eine unabhängige Behörde um Rechtsschutz zu ersuchen.
+art-9.abs-2:
+  text: Der Verantwortliche und im Fall von Datenschutzklauseln in einem Vertrag der Auftragsbearbeiter müssen angemessene Massnahmen treffen, um sicherzustellen, dass die Empfängerin oder der Empfänger diese Klauseln oder die spezifischen Garantien einhält.
+art-9.abs-3:
+  text: "Wurde der EDÖB über die Datenschutzklauseln in einem Vertrag oder die spezifischen Garantien informiert, so gilt die Informationspflicht für alle weiteren Bekanntgaben als erfüllt, die:"
+art-9.abs-3.lit-a:
+  text: unter denselben Datenschutzklauseln oder Garantien erfolgen, sofern die Kategorien der Empfängerinnen und Empfänger, der Zweck der Bearbeitung und die Datenkategorien im Wesentlichen unverändert bleiben; oder
+art-9.abs-3.lit-b:
+  text: innerhalb derselben juristischen Person oder Gesellschaft oder zwischen Unternehmen, die zum selben Konzern gehören, stattfinden.
+art-10:
+  title: Standarddatenschutzklauseln
+art-10.abs-1:
+  text: Gibt der Verantwortliche oder der Auftragsbearbeiter Personendaten mittels Standarddatenschutzklauseln nach Artikel 16 Absatz 2 Buchstabe d DSG ins Ausland bekannt, so trifft er angemessene Massnahmen, um sicherzustellen, dass die Empfängerin oder der Empfänger diese beachtet.
+art-10.abs-2:
+  text: Der EDÖB veröffentlicht eine Liste von Standarddatenschutzklauseln, die er genehmigt, ausgestellt oder anerkannt hat. Er teilt das Ergebnis der Prüfung der Standarddatenschutzklauseln, die ihm unterbreitet werden, innerhalb von 90 Tagen mit.
+art-11:
+  title: Verbindliche unternehmensinterne Datenschutzvorschriften
+art-11.abs-1:
+  text: Verbindliche unternehmensinterne Datenschutzvorschriften nach Artikel 16 Absatz 2 Buchstabe e DSG gelten für alle Unternehmen, die zum selben Konzern gehören.
+art-11.abs-2:
+  text: "Sie umfassen mindestens die in Artikel 9 Absatz 1 genannten Punkte sowie die folgenden Angaben:"
+art-11.abs-2.lit-a:
+  text: die Organisation und die Kontaktdaten des Konzerns und seiner Unternehmen;
+art-11.abs-2.lit-b:
+  text: die innerhalb des Konzerns getroffenen Massnahmen zur Einhaltung der verbindlichen unternehmensinternen Datenschutzvorschriften.
+art-11.abs-3:
+  text: Der EDÖB teilt das Ergebnis der Prüfung der verbindlichen unternehmensinternen Datenschutzvorschriften, die ihm unterbreitet werden, innerhalb von 90 Tagen mit.
+art-12:
+  title: Verhaltenskodizes und Zertifizierungen
+art-12.abs-1:
+  text: Personendaten dürfen ins Ausland bekanntgegeben werden, wenn ein Verhaltenskodex oder eine Zertifizierung einen geeigneten Datenschutz gewährleistet.
+art-12.abs-2:
+  text: Der Verhaltenskodex muss vorgängig dem EDÖB zur Genehmigung unterbreitet werden.
+art-12.abs-3:
+  text: Der Verhaltenskodex oder die Zertifizierung muss mit einer verbindlichen und durchsetzbaren Verpflichtung des Verantwortlichen oder des Auftragsbearbeiters im Drittstaat verbunden werden, die darin enthaltenen Massnahmen anzuwenden.
+kap-2:
+  title: Pflichten des Verantwortlichen
+art-13:
+  title: Modalitäten der Informationspflicht
+  text: Der Verantwortliche muss der betroffenen Person die Information über die Beschaffung von Personendaten in präziser, transparenter, verständlicher und leicht zugänglicher Form mitteilen.
+art-14:
+  title: Aufbewahrung der Datenschutz-Folgenabschätzung
+  text: Der Verantwortliche muss die Datenschutz-Folgenabschätzung nach Beendigung der Datenbearbeitung mindestens zwei Jahren aufbewahren.
+art-15:
+  title: Meldung von Verletzungen der Datensicherheit
+art-15.abs-1:
+  text: "Die Meldung einer Verletzung der Datensicherheit an den EDÖB muss folgende Angaben enthalten:"
+art-15.abs-1.lit-a:
+  text: die Art der Verletzung;
+art-15.abs-1.lit-b:
+  text: soweit möglich den Zeitpunkt und die Dauer;
+art-15.abs-1.lit-c:
+  text: soweit möglich die Kategorien und die ungefähre Anzahl der betroffenen Personendaten;
+art-15.abs-1.lit-d:
+  text: soweit möglich die Kategorien und die ungefähre Anzahl der betroffenen Personen;
+art-15.abs-1.lit-e:
+  text: die Folgen, einschliesslich der allfälligen Risiken, für die betroffenen Personen;
+art-15.abs-1.lit-f:
+  text: welche Massnahmen getroffen wurden oder vorgesehen sind, um den Mangel zu beheben und die Folgen, einschliesslich der allfälligen Risiken, zu mindern;
+art-15.abs-1.lit-g:
+  text: den Namen und die Kontaktdaten einer Ansprechperson.
+art-15.abs-2:
+  text: Ist es dem Verantwortlichen nicht möglich, alle Angaben gleichzeitig zu melden, so liefert er die fehlenden Angaben so rasch als möglich nach.
+art-15.abs-3:
+  text: Ist der Verantwortliche verpflichtet, die betroffene Person zu informieren, so teilt er ihr in einfacher und verständlicher Sprache mindestens die Angaben nach Absatz 1 Buchstaben a und e–g mit.
+art-15.abs-4:
+  text: Der Verantwortliche muss die Verletzungen dokumentieren. Die Dokumentation muss die mit den Vorfällen zusammenhängenden Tatsachen, deren Auswirkungen und die ergriffenen Massnahmen enthalten. Sie ist ab dem Zeitpunkt der Meldung nach Absatz 1 mindestens zwei Jahre aufzubewahren.
+kap-3:
+  title: Rechte der betroffenen Person
+kap-3.abschn-1:
+  title: Auskunftsrecht
+art-16:
+  title: Modalitäten
+art-16.abs-1:
+  text: Wer vom Verantwortlichen Auskunft darüber verlangt, ob Personendaten über sie oder ihn bearbeitet werden, muss dies schriftlich tun. Ist der Verantwortliche einverstanden, so kann das Begehren auch mündlich mitgeteilt werden.
+art-16.abs-2:
+  text: Die Auskunftserteilung erfolgt schriftlich oder in der Form, in der die Daten vorliegen. Im Einvernehmen mit dem Verantwortlichen kann die betroffene Person ihre Daten an Ort und Stelle einsehen. Die Auskunft kann mündlich erteilt werden, wenn die betroffene Person einverstanden ist.
+art-16.abs-3:
+  text: Das Auskunftsbegehren und die Auskunftserteilung können auf elektronischem Weg erfolgen.
+art-16.abs-4:
+  text: Die Auskunft muss der betroffenen Person in einer verständlichen Form erteilt werden.
+art-16.abs-5:
+  text: Der Verantwortliche muss angemessene Massnahmen treffen, um die betroffene Person zu identifizieren. Diese ist zur Mitwirkung verpflichtet.
+art-17:
+  title: Zuständigkeit
+art-17.abs-1:
+  text: Bearbeiten mehrere Verantwortliche Personendaten gemeinsam, so kann die betroffene Person ihr Auskunftsrecht bei jedem Verantwortlichen geltend machen.
+art-17.abs-2:
+  text: Betrifft das Begehren Daten, die von einem Auftragsbearbeiter bearbeitet werden, so unterstützt der Auftragsbearbeiter den Verantwortlichen bei der Erteilung der Auskunft, sofern er das Begehren nicht im Auftrag des Verantwortlichen beantwortet.
+art-18:
+  title: Frist
+art-18.abs-1:
+  text: Die Auskunft muss innerhalb von 30 Tagen seit dem Eingang des Begehrens erteilt werden.
+art-18.abs-2:
+  text: Kann die Auskunft nicht innerhalb von 30 Tagen erteilt werden, so muss der Verantwortliche die betroffene Person darüber informieren und ihr mitteilen, innerhalb welcher Frist die Auskunft erfolgt.
+art-18.abs-3:
+  text: Verweigert der Verantwortliche die Auskunft, schränkt er sie ein oder schiebt er sie auf, so muss er dies innerhalb derselben Frist mitteilen.
+art-19:
+  title: Ausnahme von der Kostenlosigkeit
+art-19.abs-1:
+  text: Ist die Erteilung der Auskunft mit einem unverhältnismässigen Aufwand verbunden, so kann der Verantwortliche von der betroffenen Person verlangen, dass sie sich an den Kosten angemessen beteiligt.
+art-19.abs-2:
+  text: Die Beteiligung beträgt maximal 300 Franken.
+art-19.abs-3:
+  text: Der Verantwortliche muss der betroffenen Person die Höhe der Beteiligung vor der Auskunftserteilung mitteilen. Bestätigt die betroffene Person das Gesuch nicht innerhalb von zehn Tagen, so gilt es als ohne Kostenfolge zurückgezogen. Die Frist nach Artikel 18 Absatz 1 beginnt nach Ablauf der zehntägigen Bedenkzeit zu laufen.
+kap-3.abschn-2:
+  title: Recht auf Datenherausgabe oder -übertragung
+art-20:
+  title: Umfang des Anspruchs
+art-20.abs-1:
+  text: "Als Personendaten, die die betroffene Person dem Verantwortlichen bekanntgegeben hat, gelten:"
+art-20.abs-1.lit-a:
+  text: Daten, die sie diesem wissentlich und willentlich zur Verfügung stellt;
+art-20.abs-1.lit-b:
+  text: Daten, die der Verantwortliche über die betroffene Person und ihr Verhalten im Rahmen der Nutzung eines Diensts oder Geräts erhoben hat.
+art-20.abs-2:
+  text: Personendaten, die vom Verantwortlichen durch eigene Auswertung der bereitgestellten oder beobachteten Personendaten erzeugt werden, gelten nicht als Personendaten, die die betroffene Person dem Verantwortlichen bekannt gegeben hat.
+art-21:
+  title: Technische Anforderungen an die Umsetzung
+art-21.abs-1:
+  text: Als gängiges elektronisches Format gelten Formate, die es ermöglichen, dass die Personendaten mit verhältnismässigem Aufwand übertragen und von der betroffenen Person oder einem anderen Verantwortlichen weiterverwendet werden.
+art-21.abs-2:
+  text: Das Recht auf Datenherausgabe oder -übertragung begründet für den Verantwortlichen nicht die Pflicht, technisch kompatible Datenbearbeitungssysteme zu übernehmen oder beizubehalten.
+art-21.abs-3:
+  text: Ein unverhältnismässiger Aufwand für die Übertragung von Personendaten auf einen anderen Verantwortlichen liegt vor, wenn die Übertragung technisch nicht möglich ist.
+art-22:
+  title: Frist, Modalitäten und Zuständigkeit
+  text: Die Artikel 16 Absätze 1 und 5 sowie 17–19 gelten sinngemäss für das Recht auf Datenherausgabe oder -übertragung.
+kap-4:
+  title: Besondere Bestimmungen zur Datenbearbeitung durch private Personen
+art-23:
+  title: Datenschutzberaterin oder Datenschutzberater
+  text: "Der Verantwortliche muss der Datenschutzberaterin oder dem Datenschutzberater:"
+art-23.lit-a:
+  text: die notwendigen Ressourcen zur Verfügung stellen;
+art-23.lit-b:
+  text: Zugang zu allen Auskünften, Unterlagen, Verzeichnissen der Bearbeitungstätigkeiten und Personendaten gewähren, die die Beraterin oder der Berater zur Erfüllung ihrer oder seiner Aufgaben benötigt;
+art-23.lit-c:
+  text: das Recht einräumen, in wichtigen Fällen das oberste Leitungs- oder Verwaltungsorgan zu informieren.
+art-24:
+  title: Ausnahme von der Pflicht zur Führung eines Verzeichnisses der Bearbeitungstätigkeiten
+  text: "Unternehmen und andere privatrechtliche Organisationen, die am 1. Januar eines Jahres weniger als 250 Mitarbeiterinnen und Mitarbeiter beschäftigen, sowie natürliche Personen sind von der Pflicht befreit, ein Verzeichnis der Bearbeitungstätigkeiten zu führen, ausser eine der folgenden Voraussetzungen ist erfüllt:"
+art-24.lit-a:
+  text: Es werden besonders schützenswerte Personendaten in grossem Umfang bearbeitet.
+art-24.lit-b:
+  text: Es wird ein Profiling mit hohem Risiko durchgeführt.
+kap-5:
+  title: Besondere Bestimmungen zur Datenbearbeitung durch Bundesorgane
+kap-5.abschn-1:
+  title: Datenschutzberaterin oder -berater
+art-25:
+  title: Ernennung
+  text: Jedes Bundesorgan ernennt eine Datenschutzberaterin oder einen Datenschutzberater. Mehrere Bundesorgane können gemeinsam eine Datenschutzberaterin oder einen Datenschutzberater ernennen.
+art-26:
+  title: Anforderungen und Aufgaben
+art-26.abs-1:
+  text: "Die Datenschutzberaterin oder der Datenschutzberater muss die folgenden Anforderungen erfüllen:"
+art-26.abs-1.lit-a:
+  text: Sie oder er verfügt über die erforderlichen Fachkenntnisse.
+art-26.abs-1.lit-b:
+  text: Sie oder er übt ihre oder seine Funktion gegenüber dem Bundesorgan fachlich unabhängig und weisungsungebunden aus.
+art-26.abs-2:
+  text: "Sie oder er muss folgende Aufgaben wahrnehmen:"
+art-26.abs-2.lit-a:
+  text: "Sie oder er wirkt bei der Anwendung der Datenschutzvorschriften mit, indem sie oder er insbesondere:"
+art-26.abs-2.lit-a.ziff-1:
+  text: die Bearbeitung von Personendaten prüft und Korrekturmassnahmen empfiehlt, wenn eine Verletzung der Datenschutzvorschriften festgestellt wird,
+art-26.abs-2.lit-a.ziff-2:
+  text: den Verantwortlichen bei der Erstellung der Datenschutz-Folgenabschätzung berät und deren Ausführung überprüft.
+art-26.abs-2.lit-b:
+  text: Sie oder er dient als Anlaufstelle für die betroffenen Personen.
+art-26.abs-2.lit-c:
+  text: Sie oder er schult und berät die Mitarbeitenden des Bundesorgans in Fragen des Datenschutzes.
+art-27:
+  title: Pflichten des Bundesorgans
+art-27.abs-1:
+  text: "Das Bundesorgan hat gegenüber der Datenschutzberaterin oder dem Datenschutzberater folgende Pflichten:"
+art-27.abs-1.lit-a:
+  text: Es gewährt ihr oder ihm Zugang zu allen Auskünften, Unterlagen, Verzeichnissen der Bearbeitungstätigkeiten und Personendaten, die sie oder er zur Erfüllung ihrer oder seiner Aufgaben benötigt.
+art-27.abs-1.lit-b:
+  text: Es sorgt dafür, dass sie oder er über eine Verletzung der Datensicherheit informiert wird.
+art-27.abs-2:
+  text: Es veröffentlicht die Kontaktdaten der Datenschutzberaterin oder des Datenschutzberaters im Internet und teilt diese dem EDÖB mit.
+art-28:
+  title: Anlaufstelle des EDÖB
+  text: Die Datenschutzberaterin oder der Datenschutzberater dient dem EDÖB als Anlaufstelle für Fragen im Zusammenhang mit der Bearbeitung von Personendaten durch das betreffende Bundesorgan.
+kap-5.abschn-2:
+  title: Informationspflichten
+art-29:
+  title: Informationspflicht bei der Bekanntgabe von Personendaten
+  text: Das Bundesorgan informiert die Empfängerin oder den Empfänger über die Aktualität, Zuverlässigkeit und Vollständigkeit der von ihm bekanntgegebenen Personendaten, soweit sich diese Informationen nicht aus den Daten selbst oder aus den Umständen ergeben.
+art-30:
+  title: Informationspflicht bei der systematischen Beschaffung von Personendaten
+  text: Ist die betroffene Person nicht zur Auskunft verpflichtet, so weist das verantwortliche Bundesorgan sie bei einer systematischen Beschaffung von Personendaten darauf hin.
+kap-5.abschn-3:
+  title: Meldung der Projekte zur automatisierten Bearbeitung von Personendaten an den EDÖB
+art-31.abs-1:
+  text: Das verantwortliche Bundesorgan meldet dem EDÖB die geplanten automatisierten Bearbeitungstätigkeiten im Zeitpunkt des Entscheids zur Projektentwicklung oder der Projektfreigabe.
+art-31.abs-2:
+  text: Die Meldung muss die Angaben nach Artikel 12 Absatz 2 Buchstaben a–d DSG sowie das voraussichtliche Datum des Beginns der Bearbeitungstätigkeiten enthalten.
+art-31.abs-3:
+  text: Der EDÖB nimmt diese Meldung in das Register der Bearbeitungstätigkeiten auf.
+art-31.abs-4:
+  text: Das verantwortliche Bundesorgan aktualisiert die Meldung beim Übergang in den produktiven Betrieb oder bei der Projekteinstellung.
+kap-5.abschn-4:
+  title: Pilotversuche
+art-32:
+  title: Unentbehrlichkeit des Pilotversuchs
+  text: "Ein Pilotversuch ist unentbehrlich, wenn eine der folgenden Bedingungen erfüllt ist:"
+art-32.lit-a:
+  text: Die Erfüllung einer Aufgabe erfordert technische Neuerungen, deren Auswirkungen zunächst evaluiert werden müssen.
+art-32.lit-b:
+  text: Die Erfüllung einer Aufgabe erfordert bedeutende organisatorische oder technische Massnahmen, deren Wirksamkeit zunächst geprüft werden muss, insbesondere bei der Zusammenarbeit zwischen Organen des Bundes und der Kantone.
+art-32.lit-c:
+  text: Die Erfüllung einer Aufgabe erfordert, dass die Personendaten im Abrufverfahren zugänglich sind.
+art-33:
+  title: Verfahren bei der Bewilligung des Pilotversuchs
+art-33.abs-1:
+  text: Vor der Konsultation der interessierten Verwaltungseinheiten legt das für den Pilotversuch zuständige Bundesorgan dar, wie die Einhaltung der Voraussetzungen nach Artikel 35 DSG erfüllt werden soll, und lädt den EDÖB zur Stellungnahme ein.
+art-33.abs-2:
+  text: "Der EDÖB nimmt zur Frage Stellung, ob die Bewilligungsvoraussetzungen nach Artikel 35 DSG erfüllt sind. Das Bundesorgan stellt ihm alle dazu notwendigen Unterlagen zur Verfügung, insbesondere:"
+art-33.abs-2.lit-a:
+  text: eine allgemeine Beschreibung des Pilotversuchs;
+art-33.abs-2.lit-b:
+  text: einen Bericht, der nachweist, dass die Erfüllung der gesetzlich vorgesehenen Aufgaben eine Bearbeitung nach Artikel 34 Absatz 2 DSG erfordert und dass eine Testphase vor dem Inkrafttreten des Gesetzes im formellen Sinn unentbehrlich ist;
+art-33.abs-2.lit-c:
+  text: eine Beschreibung der internen Organisation sowie der Datenbearbeitungs- und Kontrollverfahren;
+art-33.abs-2.lit-d:
+  text: eine Beschreibung der Sicherheits- und Datenschutzmassnahmen;
+art-33.abs-2.lit-e:
+  text: den Entwurf einer Verordnung, welche die Einzelheiten der Bearbeitung regelt, oder das Konzept einer Verordnung;
+art-33.abs-2.lit-f:
+  text: die Planung der verschiedenen Phasen des Pilotversuchs.
+art-33.abs-3:
+  text: Der EDÖB kann weitere Dokumente anfordern und zusätzliche Abklärungen vornehmen.
+art-33.abs-4:
+  text: Das Bundesorgan informiert den EDÖB über jede wichtige Änderung, welche die Einhaltung der Voraussetzungen nach Artikel 35 DSG betrifft. Der EDÖB nimmt, falls erforderlich, erneut Stellung.
+art-33.abs-5:
+  text: Die Stellungnahme des EDÖB ist dem Antrag an den Bundesrat beizufügen.
+art-33.abs-6:
+  text: Die automatisierte Datenbearbeitung wird in einer Verordnung geregelt.
+art-34:
+  title: Evaluationsbericht
+art-34.abs-1:
+  text: Das zuständige Bundesorgan unterbreitet dem EDÖB den Entwurf des Evaluationsberichts an den Bundesrat zur Stellungnahme.
+art-34.abs-2:
+  text: Es unterbreitet dem Bundesrat den Evaluationsbericht mit der Stellungnahme des EDÖB.
+kap-5.abschn-5:
+  title: Datenbearbeitung für nicht personenbezogene Zwecke
+art-35:
+  text: Werden Personendaten zu nicht personenbezogenen Zwecken, insbesondere der Forschung, der Planung und der Statistik, und gleichzeitig zu einem anderen Zweck bearbeitet, so sind die Ausnahmen nach Artikel 39 Absatz 2 DSG nur für die Bearbeitung zu den nicht personenbezogenen Zwecken anwendbar.
+kap-6:
+  title: Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter
+art-36:
+  title: Sitz und ständiges Sekretariat
+art-36.abs-1:
+  text: Der Sitz des EDÖB befindet sich in Bern.
+art-36.abs-2:
+  text: Auf die Arbeitsverhältnisse der Angestellten des ständigen Sekretariats des EDÖB ist die Bundespersonalgesetzgebung anwendbar. Die Angestellten sind im Rahmen des Vorsorgewerks Bund bei der Pensionskasse des Bundes versichert.
+art-37:
+  title: Kommunikationsweg
+art-37.abs-1:
+  text: Der EDÖB kommuniziert mit dem Bundesrat über die Bundeskanzlerin oder den Bundeskanzler. Diese oder dieser leitet die Vorschläge, Stellungnahmen und Berichte unverändert an den Bundesrat weiter.
+art-37.abs-2:
+  text: Der EDÖB reicht Berichte zuhanden der Bundesversammlung über die Parlamentsdienste ein.
+art-37a:
+  title: Abschluss und Änderung von Absichtserklärungen
+  text: Der EDÖB erstattet dem Bundesrat jährlich Bericht über die von ihm abgeschlossenen und geänderten Absichtserklärungen über seine Zusammenarbeit mit ausländischen Datenschutzbehörden.
+art-38:
+  title: Mitteilung von Entscheiden, Richtlinien und Projekten
+art-38.abs-1:
+  text: Die Departemente und die Bundeskanzlei teilen dem EDÖB im Bereich des Datenschutzes ihre Entscheide in anonymisierter Form sowie ihre Richtlinien mit.
+art-38.abs-2:
+  text: Die Bundesorgane legen dem EDÖB alle Rechtsetzungsentwürfe vor, welche die Bearbeitung von Personendaten, den Datenschutz sowie den Zugang zu amtlichen Dokumenten betreffen.
+art-39:
+  title: Bearbeitung von Personendaten
+  text: "Der EDÖB kann Personendaten, einschliesslich besonders schützenswerter Personendaten, insbesondere zu folgenden Zwecken bearbeiten:"
+art-39.lit-a:
+  text: zur Ausübung seiner Aufsichtstätigkeiten;
+art-39.lit-b:
+  text: zur Ausübung seiner Beratungstätigkeiten;
+art-39.lit-c:
+  text: zur Zusammenarbeit mit Bundesbehörden, kantonalen und ausländischen Behörden;
+art-39.lit-d:
+  text: zur Aufgabenerfüllung im Rahmen der Strafbestimmungen nach dem DSG;
+art-39.lit-e:
+  text: zur Durchführung von Schlichtungsverfahren und zum Erlass von Empfehlungen nach dem Öffentlichkeitsgesetz vom 17. Dezember 2004 (BGÖ);
+art-39.lit-f:
+  text: zur Durchführung von Evaluationen nach dem BGÖ;
+art-39.lit-g:
+  text: zur Durchführung von Verfahren für den Zugang zu amtlichen Dokumenten nach dem BGÖ;
+art-39.lit-h:
+  text: zur Information der parlamentarischen Aufsicht;
+art-39.lit-i:
+  text: zur Information der Öffentlichkeit;
+art-39.lit-j:
+  text: zur Ausübung seiner Schulungstätigkeiten.
+art-40:
+  title: Selbstkontrolle
+  text: Der EDÖB erstellt ein Bearbeitungsreglement für sämtliche automatisierten Bearbeitungen; Artikel 6 Absatz 1 ist nicht anwendbar.
+art-41:
+  title: Zusammenarbeit mit dem Bundesamt für Cybersicherheit
+art-41.abs-2:
+  text: Der EDÖB lädt das Bundesamt für Cybersicherheit zur Stellungnahme ein, bevor er anordnet, dass das Bundesorgan die Vorkehren nach Artikel 8 DSG trifft.
+art-42:
+  title: Register der Bearbeitungstätigkeiten der Bundesorgane
+art-42.abs-1:
+  text: Das Register der Bearbeitungstätigkeiten der Bundesorgane enthält die von den Bundesorganen gemachten Angaben nach Artikel 12 Absatz 2 DSG sowie nach Artikel 31 Absatz 2 dieser Verordnung.
+art-42.abs-2:
+  text: Es ist im Internet zu veröffentlichen. Nicht veröffentlicht werden die Registereinträge über geplante automatisierte Bearbeitungstätigkeiten nach Artikel 31.
+art-43:
+  title: Verhaltenskodizes
+  text: Wird dem EDÖB ein Verhaltenskodex vorgelegt, so teilt dieser in seiner Stellungnahme mit, ob der Verhaltenskodex die Voraussetzungen nach Artikel 22 Absatz 5 Buchstaben a und b DSG erfüllt.
+art-44:
+  title: Gebühren
+art-44.abs-1:
+  text: Die vom EDÖB in Rechnung gestellten Gebühren bemessen sich nach dem Zeitaufwand.
+art-44.abs-2:
+  text: Es gilt ein Stundenansatz von 150 bis 250 Franken, je nach Funktion des ausführenden Personals.
+art-44.abs-3:
+  text: Bei Dienstleistungen von aussergewöhnlichem Umfang, besonderer Schwierigkeit oder Dringlichkeit können Zuschläge bis zu 50 Prozent der Gebühr nach Absatz 2 erhoben werden.
+art-44.abs-4:
+  text: Kann die Dienstleistung des EDÖB von der gebührenpflichtigen Person zu kommerziellen Zwecken weiterverwendet werden, so können Zuschläge bis zu 100 Prozent der Gebühr nach Absatz 2 erhoben werden.
+art-44.abs-5:
+  text: Im Übrigen gilt die Allgemeine Gebührenverordnung vom 8. September 2004.
+kap-7:
+  title: Schlussbestimmungen
+art-45:
+  title: Aufhebung und Änderung anderer Erlasse
+  text: Die Aufhebung und die Änderung anderer Erlasse werden in Anhang 2 geregelt.
+art-46:
+  title: Übergangsbestimmungen
+art-46.abs-1:
+  text: Bei automatisierten Bearbeitungen von Personendaten, die vor Inkrafttreten der Änderung vom 29. Oktober 2025 geplant oder begonnen wurden, muss die Prüfung der Protokollierung nach Artikel 4 Absatz 2 bis am 31. Dezember 2026 vorgenommen werden. Erweist sich eine Protokollierung als nötig, so muss diese bis am 31. Dezember 2029 implementiert werden. Ausgenommen sind die automatisierte Bearbeitung von besonders schützenswerten Personendaten, die Durchführung von Profilings und automatisierte Datenbearbeitungen, die in den Anwendungsbereich der Richtlinie (EU) 2016/680 fallen.
+art-46.abs-2:
+  text: Artikel 8 Absatz 5 gilt nicht für Beurteilungen, die vor dem Inkrafttreten dieser Verordnung durchgeführt wurden.
+art-46.abs-3:
+  text: Artikel 31 gilt nicht für geplante automatisierte Bearbeitungstätigkeiten, bei welchen im Zeitpunkt des Inkrafttretens dieser Verordnung die Projektfreigabe oder der Entscheid zur Projektentwicklung bereits erfolgt ist.
+art-47:
+  title: Inkrafttreten
+  text: Diese Verordnung tritt am 1. September 2023 in Kraft.
