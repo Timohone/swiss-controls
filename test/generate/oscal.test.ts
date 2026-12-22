@@ -70,3 +70,14 @@ test('title fallback from id', () => {
 test('catalog uuid is UUIDv5 of key and version', () => {
   expect((toOscal(dsv) as any).catalog.uuid).toBe(uuidv5('catalog:ch-dsv:2025-12-01', NS));
 });
+
+test('notes become guidance parts and still validate', () => {
+  const act = structuredClone(dsv);
+  type C = (typeof act.controls)[number];
+  const dig = (g: (typeof act.groups)[number]): C | undefined => g.controls[0] ?? g.groups.map(dig).find(Boolean);
+  const first = act.controls[0] ?? act.groups.map(dig).find(Boolean)!;
+  first.notes = [{ n: '1', text: 'Fussnote eins' }];
+  const doc = toOscal(act);
+  expect(findOscalControl(doc, first.id).parts).toContainEqual({ id: `${first.id}_fn-1`, name: 'guidance', prose: 'Fussnote eins' });
+  expect(validateOscalCatalog(doc)).toEqual([]);
+});

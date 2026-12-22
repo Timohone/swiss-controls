@@ -15,7 +15,12 @@ function labelFor(id: string): string {
 function control(c: Control): object {
   const out: Record<string, unknown> = { id: c.id, title: c.title ?? labelFor(c.id) };
   if (c.status === 'withdrawn') out.props = [{ name: 'status', value: 'withdrawn' }];
-  else if (c.text !== undefined) out.parts = [{ id: `${c.id}_smt`, name: 'statement', prose: c.text }];
+  else {
+    const parts: object[] = [];
+    if (c.text !== undefined) parts.push({ id: `${c.id}_smt`, name: 'statement', prose: c.text });
+    for (const note of c.notes ?? []) parts.push({ id: `${c.id}_fn-${note.n}`, name: 'guidance', prose: note.text });
+    if (parts.length) out.parts = parts;
+  }
   if (c.controls.length) out.controls = c.controls.map(control);
   return out;
 }

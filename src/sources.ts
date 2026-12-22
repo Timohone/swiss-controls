@@ -1,11 +1,11 @@
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { parse, stringify } from 'yaml';
-import type { ActMeta, Control, Group, ParsedAct } from './model.js';
+import type { ActMeta, Control, Group, Note, ParsedAct } from './model.js';
 
 export interface ChangeReport { added: string[]; removed: string[]; textChanged: string[]; newlyWithdrawn: string[]; moved: string[] }
 
-type TextMap = Record<string, { title?: string; text?: string }>;
+type TextMap = Record<string, { title?: string; text?: string; notes?: Note[] }>;
 interface CatControl { id: string; status: Control['status']; controls: CatControl[] }
 interface CatGroup { id: string; groups: CatGroup[]; controls: CatControl[] }
 interface Catalog { meta: ActMeta; groups: CatGroup[]; controls: CatControl[] }
@@ -13,10 +13,11 @@ interface Catalog { meta: ActMeta; groups: CatGroup[]; controls: CatControl[] }
 const YAML_OPTS = { lineWidth: 0 };
 
 function splitControl(c: Control, texts: TextMap): CatControl {
-  if (c.title !== undefined || c.text !== undefined) {
+  if (c.title !== undefined || c.text !== undefined || c.notes?.length) {
     texts[c.id] = {};
     if (c.title !== undefined) texts[c.id].title = c.title;
     if (c.text !== undefined) texts[c.id].text = c.text;
+    if (c.notes?.length) texts[c.id].notes = c.notes;
   }
   return { id: c.id, status: c.status, controls: c.controls.map((x) => splitControl(x, texts)) };
 }
@@ -31,6 +32,7 @@ function joinControl(c: CatControl, texts: TextMap): Control {
   const out: Control = { id: c.id, status: c.status, controls: c.controls.map((x) => joinControl(x, texts)) };
   if (t.title !== undefined) out.title = t.title;
   if (t.text !== undefined) out.text = t.text;
+  if (t.notes) out.notes = t.notes;
   return out;
 }
 
@@ -42,7 +44,7 @@ export function writeSource(dir: string, act: ParsedAct, lang: 'de' = 'de'): voi
   const texts: TextMap = {};
   const catalog: Catalog = {
     meta: { key: act.meta.key, name: act.meta.name, shortName: act.meta.shortName, version: act.meta.version,
-      entryIntoForce: act.meta.entryIntoForce, sourceUrl: act.meta.sourceUrl, sr: act.meta.sr },
+      entryIntoForce: act.meta.entryIntoForce, sourceUrl: act.meta.sourceUrl, ...(act.meta.sr !== undefined && { sr: act.meta.sr }) },
     groups: act.groups.map((g) => splitGroup(g, texts)),
     controls: act.controls.map((c) => splitControl(c, texts)),
   };
@@ -136,7 +138,7 @@ export function mergeReimport(previous: ParsedAct, next: ParsedAct): { act: Pars
     if (!p) { report.added.push(id); continue; }
     if (prevParent.get(id) !== nextParent.get(id)) report.moved.push(id);
     const changed = isControl(n) && isControl(p)
-      ? n.title !== p.title || n.text !== p.text
+      ? n.title !== p.title || n.text !== p.text || JSON.stringify(n.notes ?? []) !== JSON.stringify(p.notes ?? [])
       : !isControl(n) && !isControl(p) && n.title !== p.title;
     if (changed) report.textChanged.push(id);
     if (isControl(n) && isControl(p) && n.status === 'withdrawn' && p.status === 'active') report.newlyWithdrawn.push(id);

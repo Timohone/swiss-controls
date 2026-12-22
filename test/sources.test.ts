@@ -28,6 +28,11 @@ function withoutControl(act: ParsedAct, id: string): ParsedAct {
   eachControl(copy, (c, siblings) => { if (c.id === id) siblings.splice(siblings.indexOf(c), 1); });
   return copy;
 }
+function withNotes(act: ParsedAct, id: string, notes: { n: string; text: string }[]): ParsedAct {
+  const copy = clone(act);
+  find(copy, id).notes = notes;
+  return copy;
+}
 function withText(act: ParsedAct, id: string, text: string): ParsedAct {
   const copy = clone(act);
   find(copy, id).text = text;
@@ -114,5 +119,26 @@ describe('mergeReimport', () => {
     const { act, report } = mergeReimport(dsv, clone(dsv));
     expect(act).toEqual(dsv);
     expect(report).toEqual({ added: [], removed: [], textChanged: [], newlyWithdrawn: [], moved: [] });
+  });
+
+  test('notes round trip and stay out of catalog.yaml', () => {
+    const act = withNotes(dsv, 'art-3', [{ n: '1', text: 'Fussnote eins' }]);
+    writeSource(tmp, act);
+    expect(readSource(tmp)).toEqual(act);
+    expect(readFileSync(join(tmp, 'catalog.yaml'), 'utf8')).not.toMatch(/notes|Fussnote/);
+  });
+
+  test('changed notes are reported', () => {
+    const a = withNotes(dsv, 'art-3', [{ n: '1', text: 'alt' }]);
+    const b = withNotes(dsv, 'art-3', [{ n: '1', text: 'neu' }]);
+    expect(mergeReimport(a, b).report.textChanged).toEqual(['art-3']);
+  });
+
+  test('act without sr round trips', () => {
+    const act = clone(dsv);
+    delete act.meta.sr;
+    writeSource(tmp, act);
+    expect(readSource(tmp)).toEqual(act);
+    expect(readFileSync(join(tmp, 'catalog.yaml'), 'utf8')).not.toMatch(/sr:/);
   });
 });
