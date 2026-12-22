@@ -1,0 +1,48 @@
+import { v5 as uuidv5 } from 'uuid';
+import type { Control, Group, ParsedAct } from '../model.js';
+
+const NAMESPACE = 'c33cfc4c-9626-4907-85de-db65986dceb5';
+const OSCAL_VERSION = '1.2.3';
+
+function labelFor(id: string): string {
+  const seg = id.split('.').pop() ?? id;
+  const m = /^([a-z]+)-(.+)$/.exec(seg);
+  if (!m) return id;
+  const prefix = { art: 'Art.', abs: 'Abs.', lit: 'lit.', ziff: 'Ziff.' }[m[1]];
+  return prefix ? `${prefix} ${m[2]}` : id;
+}
+
+function control(c: Control): object {
+  const out: Record<string, unknown> = { id: c.id, title: c.title ?? labelFor(c.id) };
+  if (c.status === 'withdrawn') out.props = [{ name: 'status', value: 'withdrawn' }];
+  else if (c.text !== undefined) out.parts = [{ id: `${c.id}_smt`, name: 'statement', prose: c.text }];
+  if (c.controls.length) out.controls = c.controls.map(control);
+  return out;
+}
+
+function group(g: Group): object {
+  const out: Record<string, unknown> = { id: g.id, title: g.title };
+  if (g.groups.length) out.groups = g.groups.map(group);
+  if (g.controls.length) out.controls = g.controls.map(control);
+  return out;
+}
+
+export function toOscal(act: ParsedAct): object {
+  const { meta } = act;
+  const catalog: Record<string, unknown> = {
+    uuid: uuidv5(`catalog:${meta.key}:${meta.version}`, NAMESPACE),
+    metadata: {
+      title: meta.name,
+      'last-modified': `${meta.version}T00:00:00Z`,
+      version: meta.version,
+      'oscal-version': OSCAL_VERSION,
+      remarks: `Official text: not protected by copyright under Art. 5 URG. Source: ${meta.sourceUrl}. Structure, identifiers and annotations: CC BY 4.0.`,
+    },
+  };
+  if (act.groups.length) catalog.groups = act.groups.map(group);
+  if (act.controls.length) catalog.controls = act.controls.map(control);
+  catalog['back-matter'] = {
+    resources: [{ uuid: uuidv5(`source:${meta.key}:${meta.version}`, NAMESPACE), title: meta.name, rlinks: [{ href: meta.sourceUrl }] }],
+  };
+  return { catalog };
+}

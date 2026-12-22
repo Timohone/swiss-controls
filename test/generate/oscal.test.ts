@@ -1,0 +1,72 @@
+import { readdirSync } from 'node:fs';
+import { v5 as uuidv5 } from 'uuid';
+import { expect, test } from 'vitest';
+import { toOscal } from '../../src/generate/oscal.js';
+import { readSource } from '../../src/sources.js';
+import { validateOscalCatalog } from '../../src/validate.js';
+
+const dsv = readSource('sources/ch-dsv');
+const NS = 'c33cfc4c-9626-4907-85de-db65986dceb5';
+
+function findOscalControl(doc: any, id: string): any {
+  const walk = (node: any): any => {
+    for (const c of node.controls ?? []) {
+      if (c.id === id) return c;
+      const r = walk(c);
+      if (r) return r;
+    }
+    for (const g of node.groups ?? []) {
+      const r = walk(g);
+      if (r) return r;
+    }
+  };
+  return walk(doc.catalog);
+}
+
+test.each(readdirSync('sources'))('%s is valid against NIST schema', (dir) => {
+  expect(validateOscalCatalog(toOscal(readSource(`sources/${dir}`)))).toEqual([]);
+});
+
+test('validator rejects an invalid catalog', () => {
+  expect(validateOscalCatalog({ catalog: {} }).length).toBeGreaterThan(0);
+});
+
+test('deterministic', () => {
+  expect(JSON.stringify(toOscal(dsv))).toBe(JSON.stringify(toOscal(dsv)));
+});
+
+test('metadata', () => {
+  const m = (toOscal(dsv) as any).catalog.metadata;
+  expect(m['oscal-version']).toBe('1.2.3');
+  expect(m.version).toBe('2025-12-01');
+  expect(m['last-modified']).toBe('2025-12-01T00:00:00Z');
+  expect(m.title).toBe(dsv.meta.name);
+  expect(m.remarks).toMatch(/Art\. 5 URG/);
+});
+
+test('back-matter source resource', () => {
+  const r = (toOscal(dsv) as any).catalog['back-matter'].resources[0];
+  expect(r.uuid).toBe(uuidv5('source:ch-dsv:2025-12-01', NS));
+  expect(r.rlinks).toEqual([{ href: dsv.meta.sourceUrl }]);
+});
+
+test('controls nest and carry statement text', () => {
+  const c = findOscalControl(toOscal(dsv), 'art-3.abs-1.lit-a');
+  expect(c.parts[0]).toMatchObject({ name: 'statement', prose: expect.stringMatching(/Zugriffskontrolle/) });
+});
+
+test('withdrawn is a status prop without statement', () => {
+  const c = findOscalControl(toOscal(dsv), 'art-41.abs-1');
+  expect(c.props).toContainEqual({ name: 'status', value: 'withdrawn' });
+  expect(c.parts).toBeUndefined();
+});
+
+test('title fallback from id', () => {
+  const doc = toOscal(dsv);
+  expect(findOscalControl(doc, 'art-3.abs-1').title).toBe('Abs. 1');
+  expect(findOscalControl(doc, 'art-3.abs-1.lit-a').title).toBe('lit. a');
+});
+
+test('catalog uuid is UUIDv5 of key and version', () => {
+  expect((toOscal(dsv) as any).catalog.uuid).toBe(uuidv5('catalog:ch-dsv:2025-12-01', NS));
+});
