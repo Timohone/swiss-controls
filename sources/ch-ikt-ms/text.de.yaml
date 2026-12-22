@@ -1,0 +1,524 @@
+ID:
+  title: Identifizieren (Identify)
+ID.AM:
+  title: Inventar Management (Asset Management)
+  text: Die Daten, Personen, Geräte, Systeme und Anlagen einer Organisation sind identifiziert, katalogisiert und bewertet. Die Bewertung soll ihrer Kritikalität hinsichtlich der zu erfüllenden Geschäftsprozesse sowie der Risikostrategie der Organisation entsprechen.
+  refs:
+    - standard: CCS CSC 1
+      text: 1, 2
+    - standard: COBIT 5
+      text: BAI09.01, BAI09.02, BAI09.05, DSS05.02, APO02.02, APO03.03, APO03.04, PO01.02, DSS06.03
+    - standard: ISA 62443-3:2013
+      text: SR 7.8
+    - standard: ISO 27001:2022
+      text: A.5.2, A.5.3, A.5.9, A.7.9, A.5.12, A.5.14 A.5.32, Clause 7.1, Clause 7.2
+    - standard: NIST-SP-800-53 Rev. 5
+      text: AC-4, CA-3, CA-9, PL-8, CM-8, AC-20, SA-9, CP-2, RA-2, SA-20, PS-7, PM-2, PM-5, PM-29, SA-17, SC-6, RA-9
+    - standard: BSI 100-2
+      text: M 2.225, M 2.393, B 2.10, M 2.193
+ID.AM-1:
+  text: Erarbeiten Sie einen Inventarisierungsprozess, welcher sicherstellt, dass zu jedem Zeitpunkt ein vollständiges Inventar Ihrer IKT-Betriebsmittel (Assets) vorhanden ist.
+ID.AM-2:
+  text: Inventarisieren Sie all Ihre Softwareplattformen/-Lizenzen und Applikationen innerhalb Ihrer Organisation.
+ID.AM-3:
+  text: Organisatorische Kommunikation und Datenflüsse werden abgebildet.
+ID.AM-4:
+  text: Externe Informationssysteme werden katalogisiert.
+ID.AM-5:
+  text: Ressourcen (z. B. Hardware, Geräte, Daten, Zeit, Personal und Software) werden basierend auf ihrer Klassifizierung, Kritikalität und ihrem Geschäftswert priorisiert.
+ID.AM-6:
+  text: Cybersecurity-Rollen und -Verantwortlich-keiten für die gesamte Belegschaft und externe Stakeholder (z. B. Lieferanten, Kunden, Partner) sind festgelegt.
+ID.BE:
+  title: Geschäftsumfeld (Business Environment)
+  text: Die Ziele, Aufgaben und Aktivitäten des Unternehmens sind priorisiert und bewertet. Diese Informationen dienen als Grundlage für die Zuweisung der Verantwortlichkeiten.
+  refs:
+    - standard: CCS CSC 1
+      text: 1, 2
+    - standard: COBIT 5
+      text: BAI09.01, BAI09.02, BAI09.05, DSS05.02, APO02.02, APO03.03, APO03.04, PO01.02, DSS06.03
+    - standard: ISA 62443-3:2013
+      text: SR 7.8
+    - standard: ISO 27001:2022
+      text: A.5.19, A.5.21, A.5.23, A.5.24, A.5.28, A.5.29, A.5.30, A.5.31, A.5.33, A.5.37, A.6.2, A.7.11, A.7.12, A.7.5, A.8.14, A.8.6, A.8.30, Clause 4.1
+    - standard: NIST-SP-800-53 Rev. 5
+      text: CP-2, CP-8, PM-8, PM-11, PE-9, PE-11,RA-9, SA-20, SR-1, SR-2, SR-3
+    - standard: BSI 100-2
+      text: B 1.11, M 2.256, B 2.2, B 2.12, M 2.214
+ID.BE-1:
+  text: Die Rolle ihres Unternehmens innerhalb der (kritischen) Versorgungskette ist identifiziert, dokumentiert und kommuniziert.
+ID.BE-2:
+  text: Die Bedeutung der Organisation als kritische Infrastruktur und ihre Position innerhalb des kritischen Sektors ist identifiziert und kommuniziert.
+ID.BE-3:
+  text: Die Ziele, Aufgaben und Aktivitäten innerhalb der Organisation sind bewertet und priorisiert.
+ID.BE-4:
+  text: Abhängigkeiten und kritische Funktionen für die Bereitstellung kritischer Dienste sind festgelegt.
+ID.BE-5:
+  text: Für alle Betriebszustände (z. B. unter Zwang/Angriff, während der Wiederherstellung, im Normalbetrieb) sind die Anforderungen an die Widerstandsfähigkeit zur Unterstützung der Erbringung kritischer Dienste festgelegt.
+ID.GV:
+  title: Vorgaben (Governance)
+  text: Die Governance regelt Zuständigkeiten, überwacht und stellt sicher, dass regulatorische, rechtliche und operationelle Anforderungen aus dem Geschäftsumfeld eingehalten werden.
+  refs:
+    - standard: COBIT 5
+      text: APO01.03, EDM01.01, EDM01.02, APO13.02, MEA03.01, MEA03.04, DSS04.02
+    - standard: ISO 27001:2022
+      text: A.5.1, A.5.19, A.5.30, A5.31, A.6.2, A.6.6, A.8.27, A.8.30 A15.1.1, Clause 6
+    - standard: NIST-SP-800-53 Rev. 5
+      text: AC-1, AT-1, AU-1, CA-1, CM-1, CP-1, IA-1, IR-1, MA-1, MP-1, PE-1, PL-1, PM-1, PM-2, PS-1, PT-1, RA-1, SA-1, SC-1, SI-1, SR-1, PM-3, PM-7, PM-9, PM-10, PM-11, PM-28, PM-29, RA-1, RA-2, RA-3, SA-2, PS-7, PS-9
+    - standard: BSI 100-2
+      text: M 2.192, M 2.193, M 2.336, B 1.16
+ID.GV-1:
+  text: Vorgaben zur Informationssicherheit sind im Unternehmen festgelegt und kommuniziert.
+ID.GV-2:
+  text: Rollen und Verantwortlichkeiten im Bereich der Informationssicherheit sind mit internen Rollen (z.B. aus dem Riskmanagement) sowie externen Partnern koordiniert.
+ID.GV-3:
+  text: Stellen Sie sicher, dass Ihre Organisation alle gesetzlichen und regulatorischen Vorgaben im Bereich der Cybersecurity erfüllt, inkl. Vorgaben zum Datenschutz.
+ID.GV-4:
+  text: Stellen Sie sicher, dass Cyberrisiken Teil des unternehmensweiten Risikomanagements sind.
+ID.RA:
+  title: Risikoanalyse (Risk Assessment)
+  text: Die Organisation kennt die Auswirkungen von Cyber-Risiken auf die Geschäftstätigkeit, auf Betriebsmittel und Individuen, inklusive Reputationsrisiken.
+  refs:
+    - standard: COBIT 5
+      text: APO12.01, APO12.02, APO12.03, APO12.04, APO 12.05, APO 13.02, DSS04.02
+    - standard: ISA 62443-3:2013
+      text: 4.2.3, 4.2.3.9, 4.2.3.12
+    - standard: ISO 27001:2022
+      text: A.5.37, A.5.6, A.5.7, A.6.1, A.8.12, A8.14, A.8.16, A,8.2, A.8.3, A.8.7, A.8.8, Clause 6.1.2, Clause 6.1.3, Clause 8, Clause 8.3, Clause 9.3
+    - standard: NIST-SP-800-53 Rev. 5
+      text: CA-2, CA-5, CA-7, CA-8, CP-2, PM-4, PM-9, PM-11, PM-12, PM-15, PM-16, PM-28, RA-2, RA-3, RA-5, RA-7, RA-9, RA-10, SA-5, SA-11, SI-2, SI-4, SI-5
+    - standard: BSI 100-2
+      text: M 2.35, M 2.199, M 2.546
+ID.RA-1:
+  text: Identifizieren Sie die (technischen) Verwundbarkeiten Ihrer Betriebsmittel und dokumentieren Sie diese.
+ID.RA-2:
+  text: Aktuelle Informationen über Cyber-Bedrohungen werden durch regelmässigen Austausch in Foren und Gremien erhalten.
+ID.RA-3:
+  text: Identifizieren und dokumentieren Sie interne und externe Cyber-Bedrohungen.
+ID.RA-4:
+  text: Identifizieren Sie mögliche Auswirkungen der Cyber-Bedrohungen auf die Geschäftstätigkeit und bewerten Sie ihre Eintretenswahrscheinlichkeit.
+ID.RA-5:
+  text: Bewerten Sie die Risiken für Ihre Organisation, basierend auf den Bedrohungen, Verwundbarkeiten, Auswirkungen (auf die Geschäftstätigkeit) und Eintretenswahrscheinlichkeiten.
+ID.RA-6:
+  text: Definieren Sie mögliche Sofortmassnahmen bei Eintritt eines Risikos und priorisieren Sie diese.
+ID.RM:
+  title: Risikomanagementstrategie (Risk Management Strategy)
+  text: Legen Sie die Prioriäten, Einschränkungen und maximal tragbaren Risiken Ihrer Organisation fest. Beurteilen Sie Ihre operativen Risiken auf dieser Grundlage.
+  refs:
+    - standard: COBIT 5
+      text: APO12.04, APO12.05, APO13.02, BAI02.03, BAI04.02, APO12.06
+    - standard: ISA 62443-3:2013
+      text: 4.3.4.2, 4.3.2.6.5
+    - standard: ISO 27001:2022
+      text: A.6.1, A.8.2, A.8.3, Clause 6.1.3, Clause 8.3, Clause 9.3
+    - standard: NIST-SP-800-53 Rev. 5
+      text: PM-8, PM-9, PM-11, PM-28, RA-9
+ID.RM-1:
+  text: Etablieren Sie Risikomanagementprozesse, bewirtschaften Sie diese aktiv und lassen Sie sich diesen von den beteiligten Personen/Anspruchsgruppen bestätigen.
+ID.RM-2:
+  text: Definieren und kommunizieren Sie die maximal tragbaren Risiken Ihrer Organisation.
+ID.RM-3:
+  text: Stellen Sie sicher, dass die maximal tragbaren Risiken unter Berücksichtigung der Bedeutung Ihrer Organisation als Betreiber einer kritischen Infrastruktur bewertet werden. Berücksichtigen Sie dazu auch die sektorspezifischen Risikoanalysen.
+ID.SC:
+  title: Lieferketten-Risikomanagement (Supply Chain Riskmanagement)
+  text: Legen Sie die Prioritäten, Einschränkungen und maximalen Risiken fest, die Ihre Organisation in Zusammenhang mit Lieferantenrisiken zu tragen gewillt ist.
+  refs:
+    - standard: COBIT 5
+      text: APO10.01, APO10.02, APO10.04, APO10.05, APO12.01, APO12.02, APO12.03, APO12.04, APO12.05, APO12.06, APO13.02, BAI02.03, MEA01.01, MEA01.02, MEA01.03, MEA01.04, MEA01.05
+    - standard: ISA 62443-3:2013
+      text: 4.2.3.1, 4.2.3.2, 4.2.3.3, 4.2.3.4, 4.2.3.6, 4.2.3.8, 4.2.3.9, 4.2.3.10, 4.2.3.12, 4.2.3.13, 4.2.3.14, 4.3.2.6., 4.3.2.5.7, 4.3.4.5.11 7
+    - standard: ISO 27001:2022
+      text: A.5.19, A.5.20, A.5.21, A.5.22, A.5.29, A.6.6, A.8.30, Clause 8.3
+    - standard: NIST-SP-800-53 Rev. 5
+      text: AU-6, CA-2, CA-7, CP-2, CP-4, IR-3, IR-4, IR-8, IR-9, PS-7, PM-9, PM-30, RA-3, SA-4, SA-9, SA-11, SA-15, SR-1, SR-2, SR-3, SR-5, SR-6
+    - standard: BSI
+      text: B 1.11, B 1.17, M 2.256, B 1.3
+ID.SC-1:
+  text: Prozesse für das Risikomanagement in der Cyber-Supply-Chain sind identifiziert, etabliert, bewertet, verwaltet und von den organisatorischen Interessenvertretern vereinbart.
+ID.SC-2:
+  text: Lieferanten und Dienstleister von Informationssystemen, Komponenten und Dienstleistungen werden identifiziert, nach Prioritäten geordnet und anhand eines Risikobewertungsprozesses für die Cyber-Lieferkette bewertet, siehe ID.SC-1.
+ID.SC-3:
+  text: Verträge mit Lieferanten und Drittparteien verpflichten diese, Massnahmen, zur Erfüllung der Ziele des Cybersicherheitsprogramms und des Cyber-Lieferketten Risikomanagement Plans der Organisation umzusetzen und einzuhalten.
+ID.SC-4:
+  text: Etablieren Sie ein Monitoring, um sicherzustellen, dass all Ihre Lieferanten und Dienstleister ihre Verpflichtungen gemäss den Vorgaben erfüllen. Lassen Sie sich dies regelmässig in Audit-Berichten oder technische Prüfergebnissen bestätigen.
+ID.SC-5:
+  text: Definieren Sie mit Ihren Lieferanten und Dienstleistern Reaktions- und Widerherstellungsprozesse nach Cybersecurity-Vorfällen. Testen Sie diese Prozesse in Übungen.
+PR:
+  title: Schützen (Protect)
+PR.AC:
+  title: Zugriffsmanagement und -steuerung (Access Control)
+  text: Stellen Sie sicher, dass der physische und logische Zugriff auf IKT-Betriebsmittel und -Anlagen nur für autorisierte Personen, Prozesse und Geräte möglich ist, und dass der Zugriff nur für zulässige Aktivitäten möglich ist.
+  refs:
+    - standard: COBIT 5
+      text: DSS05.04, DSS06.03, DSS01.04, DSS05.05, APO13.01, DSS01.04, DSS05.03, DSS05.04, DSS05.05, DSS05.07, DSS06.03, BAI08.03
+    - standard: ISA 62443-3:2013
+      text: SR 1.1, SR 1.2, SR 1.3, SR 1.4, SR 1.5, SR 1.7, SR 1.8, SR 1.9, SR 1.13, SR 2.1, SR 2.6, SR 3.1, SR 3.8, SR 2.2, SR 2.3
+    - standard: ISO 27001:2022
+      text: A.5.14, A.5.15, A.5.16, A.5.17, A.5.18, A.5.21,A.5.22, A.5.23, A.5.3, A.5.34, A.6.1, A.6.7, A.7.1, A.7.2. A.7.3, A.7.4, A.7.5, A.7.6, A.7.9, A.8.1, A.8.5, A.8.11, A.15, A.8.16, A.8.18, A.8.2, A.8.3, A.8.5, A.8.20, A.8.22, A.8.27, A.8.31
+    - standard: NIST-SP-800-53 Rev. 5
+      text: AC-1, AC-2, AC-3, AC-4, AC-5, AC-6, AC-10, AC-14, AC-16, AC-17, AC-19, AC-20, AC-24, SC-15, IA-1, IA-2, IA-3, IA-4, IA-5, IA-7, IA-8, IA-9, IA-10, IA-11, IA-12, PE-1, PE-2, PE-3, PE-4, PE-5, PE-6, PE-8, PE-9, SC-7, SC-10, SC-20, PS-3
+    - standard: BSI
+      text: M 2.30, M 2.220, M 2.11, M 4.15, M 1.79, M 2.17, B 2.2, B 2.12, B 5.8, B 4.1, M 2.393, M 2.5, B 1.18, M 2.220, M 2.8, M 4.135, B 4.1, M 5.77, M 2.393, M 2.5, M 3.33, M 2.31,
+PR.AC-1:
+  text: Etablieren Sie einen klar definierten Prozess zur Erteilung und Verwaltung von Berechtigungen und Zugangsdaten für Benutzer, Geräte und Prozesse.
+PR.AC-2:
+  text: Stellen Sie sicher, dass nur autorisierte Personen physischen Zugriff auf die IKT-Betriebsmittel haben. Sorgen Sie mit (baulichen) Massnahmen dafür, dass die IKT-Betriebsmittel vor unautorisiertem physischem Zugriff geschützt sind.
+PR.AC-3:
+  text: Etablieren Sie Prozesse zur Verwaltung der Fernzugriffe.
+PR.AC-4:
+  text: Definieren sie Zugriffsberechtigungen und Autorisierungen unter Berücksichtigung der Grundsätze der geringsten Rechte und der Aufgabentrennung.
+PR.AC-5:
+  text: Stellen Sie sicher, dass die Integrität Ihres Netzwerks geschützt ist. Segregieren Sie ihr Netzwerk logisch und physisch, wo notwendig und sinnvoll.
+PR.AC-6:
+  text: Stellen Sie sicher, dass digitale Identitäten eindeutig verifizierten Personen oder Prozessen zugeordnet sind.
+PR.AC-7:
+  text: Die Authentifizierung von Benutzern, Geräten und anderen Vermögenswerten (z. B. Ein-Faktor- oder Mehr-Faktor-Authentifizierung) erfolgt entsprechend dem Risiko der Transaktion (z. B. Sicherheits- und Datenschutzrisiken für Einzelpersonen und andere Unternehmensrisiken).
+PR.AT:
+  title: Sensibilisierung und Ausbildung
+  text: Stellen Sie sicher, dass Ihre Mitarbeitenden und externen Partner regelmässig bezüglich aller Belange der Cybersecurity angemessen geschult und ausgebildet werden. Stellen Sie sicher, dass Ihre Mitarbeitenden und externen Partner ihre sicherheitsrelevanten Aufgaben gemäss den zugehörigen Vorgaben und Prozessen ausführen.
+  refs:
+    - standard: COBIT 5
+      text: APO07.03, BAI05.07, APO07.02, DSS06.03, APO07.03, APO10.04, APO10.05
+    - standard: ISA 62443-3:2013
+      text: 4.3.2.4.2, 4.3.2.4.3
+    - standard: ISO 27001:2022
+      text: A.5.19, A.5.2, A.5.4, A.6.2, A.6.3, A.6.6, A. 7.2, A.7.3, A.7.6, A.8.18, A.8.2, A.8.3, A.8.30, Clause 5.1, Clause 5.3
+    - standard: NIST-SP-800-53 Rev. 5
+      text: AT-2, AT-3, CP-3, IR-2, PM-13, PM-14, PS-7, SA-9
+    - standard: BSI
+      text: M 2.193, B 1.13
+PR.AT-1:
+  text: Stellen Sie sicher, dass alle Mitarbeitenden bezüglich Cybersecurity informiert und geschult sind.
+PR.AT-2:
+  text: Stellen Sie sicher, dass Anwender mit höheren Berechtigungsstufen sich ihrer Rolle und Verantwortung besonders bewusst sind.
+PR.AT-3:
+  text: Stellen Sie sicher, dass sich alle beteiligten Akteure ausserhalb Ihres Unternehmens (Lieferanten, Kunden, Partner) ihrer Rolle und Verantwortung bewusst sind.
+PR.AT-4:
+  text: Stellen Sie sicher, dass sich alle Führungskräfte ihrer besonderen Rolle und Verantwortung bewusst sind.
+PR.AT-5:
+  text: Stellen Sie sicher, dass die Verantwortlichen für physische Sicherheit und Informationssicherheit sich ihrer besonderen Rolle und Verantwortung bewusst sind.
+PR.DS:
+  title: Datensicherheit (Data Security)
+  text: Stellen Sie sicher, dass Informationen, Daten und Datenträger so gemanaged werden, dass die Vertraulichkeit, Integrität und Verfügbarkeit der Daten gemäss der Risikostrategie der Organisation geschützt werden.
+  refs:
+    - standard: COBIT 5
+      text: APO01.06, BAI02.01, BAI06.01, DSS06.06, BAI09.03, APO13.01, BAI07.04, BAI03.05.4
+    - standard: ISA 62443-3:2013
+      text: SR 3.4, SR 4.1, SR 3.1, SR 3.8, SR 4.1, SR 4.2, SR 7.1, SR 7.2, SR 5.2
+    - standard: ISO 27001:2022
+      text: A.5.7, A.5.10, A.5.13, A.5.14, A.5.15, A.5.23, A.5.24, A.5.29, A.5.33, A.5.34, A.6.1, A.6.2, A.6.5, A.6.6, A.7.5, A.7.8, A.7.9, A.7.10, A.7.14, A.8.1, A.8.11, A.8.12, A.8.13, A.8.14, A.8.16, A.8.18, A.8.19, A.8.2, A.8.20, A.8.22, A.8.23, A.8.24, A.8.26, A.8.28, A.8.29, A.8.31, A.8.34, A.8.3, A.8.4, A.8.6, A.8.7, A.8.8,
+    - standard: NIST-SP-800-53 Rev. 5
+      text: AC-4, AC-5, AC-6, AU-4, AU-13, CM-2, CM-8, MP-2, MP-3, MP-4, MP-5, MP-6, MP-7, MP-8, CP-2, PE-11, PE-16, PE-19, PE-20, PS-6, SA, 10, SC-5, SC-7, SC-8, SC-11, SC-28, SI-4, SI-7, SI-10
+    - standard: BSI
+      text: M 2.217, B 4.1, M 2.393, B 5.3, B 5.4, B 5.21, B 5.24, B 1.7, M 2.3, B 1.15, M 5.23, M 3.33, M 2.226, M 3.2, M 3.6, B 1.18, M 2.220, M 2.8, M 4.135, M 4.494, M 5.77, M 2.393, B 5.3, M 3.55, B 5.4, B 5.21, B 5.24, B 1.7, B 1.6, B 1.9, B 5.4, B 5.21, B 5.24, M 2.62, M 2.4
+PR.DS-1:
+  text: Stellen Sie sicher, dass gespeicherte Daten geschützt sind (vor Verletzungen der Vertraulichkeit, Integrität und Verfügbarkeit).
+PR.DS-2:
+  text: Stellen Sie sicher, dass Daten während der Übertragung (vor Verletzungen der Vertraulichkeit, Integrität und Verfügbarkeit) geschützt sind.
+PR.DS-3:
+  text: Stellen Sie sicher, dass für Ihre IKT-Betriebsmittel ein formaler Prozess etabliert ist, welcher die Daten bei Entfernung, Verschiebung oder Ersatz der Betriebsmittel schützt.
+PR.DS-4:
+  text: Stellen Sie sicher, dass Ihre IKT-Betriebsmittel bezüglich der Verfügbarkeit der Daten über ausreichende Kapazitätsreserven verfügen.
+PR.DS-5:
+  text: Stellen Sie sicher, dass adäquate Massnahmen gegen den Abfluss von Daten (Datenlecks) implementiert sind.
+PR.DS-6:
+  text: Etablieren Sie einen Prozess, um Firmware, Betriebssysteme, Anwendungssoftware und Daten hinsichtlich ihrer Integrität zu verifizieren.
+PR.DS-7:
+  text: Stellen Sie eine IT-Umgebung für das Entwickeln und Testen zur Verfügung, welche komplett unabhängig von den produktiven Systemen ist.
+PR.DS-8:
+  text: Etablieren Sie einen Prozess, um die eingesetzte Hardware hinsichtlich ihrer Integrität zu verifizieren.
+PR.IP:
+  title: Informationsschutzrichtlinien (Information Protection Processes and Procedures)
+  text: Erstellen Sie Richtlinien zum Schutz von Informationssystemen und Betriebsmitteln. Nutzen Sie diese Richtlinien, um die Informationssysteme und Betriebsmittel zu schützen.
+  refs:
+    - standard: COBIT 5
+      text: BAI10.01, BAI10.02, BAI10.03, BAI10.05, APO13.01, BAI06.01, BAI01.06, APO13.01, DSS01.04, DSS05.05, BAI09.03, APO11.06, DSS04.05, DSS04.03, APO07.01, APO07.02, APO07.03, APO07.04, APO07.05
+    - standard: ISA 62443-3:2013
+      text: SR 7.6
+    - standard: ISO 27001:2022
+      text: A.5.10, A.5.11, A. 5.19, A.5.24, A.5.26, A.5.27, A.5.29, A.5.30, A.5.31, A.5.33, A. 5.35, A.5.36, A.5.37, A.5.5, A.5.6, A.5.7, A.6.1, A.6.2, A.6.4, A.6.5, A.6.6, A.6.8, A.7.10, A.7.11, A.7.12, A.7.13, A.7.14, A.7.5, A.7.8, A.5.8, A. 8.1, A.8.13, A.8.19, A.8.25, A.8.27, A.8.29, A.8.32, A.8.7, A.8.8, A.8.9, A.8.13, Clause 9, Clause 10
+    - standard: NIST-SP-800-53 Rev. 5
+      text: AC-21, CA-2, CA-7, CA-8, CM-1, CM-2, CM-3, CM-4, CM-5, CM-6, CM-7, CM-9, CP-1, CP-2, CP-4, CP-6, CP-7, CP-9, CP-10, IR-1, IR-3, IR-7, IR-8, IR-9, MP-6, PE-1, PL-2, PM-6, PM-14, PS-1, PS-2, PS-3, PS-4, PS-5, PS-6, PS-7, PS-8, RA-1, RA-3, RA-5, SA-3, SA-4, SA-8, SA-10, SA-11, SA-21, SI-2, SI-4, SR-12
+    - standard: BSI
+      text: B 1.4, B 1.3, M 2.217, B 1.14, B 1.9, M 2.62, B 5.27, M 4.78, M 2.9, B 1.0, M 2.80, M 2.546, B 5.27, B 5.21, B 5.24
+PR.IP-1:
+  text: Erstellen Sie eine Standardkonfiguration für die Informations- und Kommunikationsinfrastruktur sowie für die industriellen Kontrollsysteme. Stellen Sie sicher, dass diese Standardkonfiguration typische Security-Prinzipien (z.B. N-1-Redundanz, Minimalkonfiguration etc.) einhält.
+PR.IP-2:
+  text: Etablieren Sie einen Lebenszyklus-Prozess für den Einsatz von IKT-Betriebsmitteln.
+PR.IP-3:
+  text: Etablieren Sie einen Prozess zur Kontrolle von Konfigurationsänderungen.
+PR.IP-4:
+  text: Stellen Sie sicher, dass Sicherungen (Backups) Ihrer Informationen regelmässig durchgeführt, bewirtschaftet und getestet werden (Rückspielbarkeit der Backups testen).
+PR.IP-5:
+  text: Stellen Sie sicher, dass Sie alle (regulatorischen) Vorgaben und Richtlinien hinsichtlich den physischen Betriebsmitteln erfüllen.
+PR.IP-6:
+  text: Stellen Sie sicher, dass Daten gemäss den Vorgaben vernichtet werden.
+PR.IP-7:
+  text: Stellen Sie sicher, dass Ihre Prozesse zur Informationssicherheit kontinuierlich weiterentwickelt und verbessert werden.
+PR.IP-8:
+  text: Tauschen Sie sich bezüglich der Effektivität verschiedener Schutztechnologien mit Ihren Partnern aus.
+PR.IP-9:
+  text: Etablieren Sie Prozesse zur Reaktion auf eingetretene Cyber-Vorfälle (Incident Response-Planning, Business Continuity Management, Incident Recovery, Disaster Recovery).
+PR.IP-10:
+  text: Testen Sie die Reaktions- und Wiederherstellungspläne.
+PR.IP-11:
+  text: Etablieren Sie Aspekte der Cybersecurity bereits in den Personalrekrutierungsprozess (z.B. durch die Etablierung von Background-Checks/Personensicherheitsprüfungen).
+PR.IP-12:
+  text: Entwickeln und implementieren Sie einen Prozess zum Umgang mit erkannten Schwachstellen.
+PR.MA:
+  title: Unterhalt (Maintenance)
+  text: Stellen Sie sicher, dass Unterhalts- und Reparaturarbeiten an Komponenten des IKT-Systems und/oder des ICS gemäss den geltenden Richtlinien und Prozessen durchgeführt werden.
+  refs:
+    - standard: COBIT 5
+      text: BAI09.03, DSS05.04, APO11.04, DSS05.02, APO13.01
+    - standard: ISO 27001:2022
+      text: A.5.14, A.5.15, A.5.19, A.5.22, A.6.7, A.7.13, A.8.2, A.8.9, A.8.15, A.8.16
+    - standard: NIST-SP-800-53 Rev. 5
+      text: MA-1, MA-2, MA-3, MA-4, MA-5, MA-6
+    - standard: BSI
+      text: M 2.17, M 2.4, M 2.218, M 2.4, B 1.11, B 1.17, M 2.256
+PR.MA-1:
+  text: Stellen Sie sicher, dass der Betrieb, die Wartung und allfällige Reparaturen an den Betriebsmitteln aufgezeichnet und dokumentiert werden (Logging). Stellen Sie sicher, dass diese zeitnah durchgeführt werden und nur unter Einsatz von geprüften und freigegebenen Mitteln erfolgen.
+PR.MA-2:
+  text: Stellen Sie sicher, dass Unterhaltsarbeiten an Ihren Systemen, die über Fernzugriffe erfolgen, aufgezeichnet und dokumentiert werden. Stellen Sie sicher, dass kein unautorisierter Zugriff möglich ist.
+PR.PT:
+  title: Einsatz von Schutztechnologie (Protective Technology)
+  text: Installieren Sie technische Security-Lösungen, um die Sicherheit und Resilienz Ihrer IKT-Systeme und Ihrer Daten gemäss den Vorgaben und Prozessen zu garantieren.
+  refs:
+    - standard: COBIT 5
+      text: APO11.04, DSS05.02, APO13.01, BAI04.01, BAI04.02, BAI04.03, BAI04.04, BAI04.05, DSS01.05
+    - standard: ISA 62443-3:2013
+      text: SR 2.3, SR 2.8, SR 2.9, SR 2.10, SR 2.11, SR 2.12, SR 1.1, SR 1.2, SR 1.3, SR 1.4, SR 1.5, SR 1.6, SR 1.7, SR 1.8, SR 1.9, SR 1.10, SR 1.11, SR 1.12, SR 1.13, SR 2.1, SR 2.2, SR 2.4, SR 2.5, SR 2.6, SR 2.7, SR 3.1, SR 3.5, SR 3.8, SR 4.1, SR 4.3, SR 5.1, SR 5.2, SR 5.3, SR 7.1, SR 7.2, SR 7.6
+    - standard: ISO 27001:2022
+      text: A.5.14, A.5.15, A.5.18, A.5.29, A.5.30, A.5.34, A.5.37, A.8.11, A.8.13, A.8.14, A.8.15, A.8.16, A.8.20, A.8.21, A.8.22, A.8.2, A.8.3, A.8.34, A.8.5, A.8.6, A.8.9, A.9.2, A.5.10, A.6.7, A.7.10, A.7.14, A.8.13, A.8.24
+    - standard: NIST-SP-800-53 Rev. 5
+      text: AC-3, AC-4, AC-17, AC-18, AU-1, AU-2, AU-3, AU-6, AU-7, AU-12, AU-13, AU-14, AU-16, CM-7, CP-7, CP-8, CP-11, CP-12, CP-13, MP-1, MP-2, MP-3, MP-4, MP-5, MP-7, MP-8, PE-11, PL-8, SC-6, SC-7, SC-19, SC-20, SC-21, SC-22, SC-23, SC-24, SC-25, SC-29, SC-32, SC-36, SC-37, SC-38, SC-39, SC-40, SC-41, SC-43
+    - standard: BSI
+      text: B 5.22, M 2.500, M 2.220, M 2.64, M 4.227, M 2.64, B 1.18, B 4.1, M 2.393, B 1.3, B 2.4, B 2.9
+PR.PT-1:
+  text: Definieren Sie Vorgaben zu Audits und Log-Aufzeichnungen. Erstellen und prüfen Sie die regelmässigen Logs gemäss den Vorgaben und Richtlinien.
+PR.PT-2:
+  text: Stellen Sie sicher, dass Wechseldatenträger geschützt sind, und dass sie nur gemäss den Richtlinien eingesetzt werden.
+PR.PT-3:
+  text: Stellen Sie sicher, dass Ihr System so konfiguriert ist, dass jederzeit eine Minimalfunktionalität gewährleistet wird.
+PR.PT-4:
+  text: Stellen Sie sicher, dass Ihre Kommunikations- und Steuernetzwerke geschützt sind.
+PR.PT-5:
+  text: Stellen sie sicher, dass Mechanismen (z.B. Ausfallsicherheit, Lastenausgleich, Hot-Swap) implementiert sind, um die Anforderungen an die Ausfallsicherheit in normalen und ungünstigen Situationen zu erfüllen.
+DE:
+  title: Erkennen (Detect)
+DE.AE:
+  title: Auffälligkeiten und Vorfälle (Anomalies and Events)
+  text: Stellen Sie sicher, dass Auffälligkeiten (abnormes Verhalten) und sicherheitsrelevante Ereignisse zeitgerecht erkannt werden und potenzielle Auswirkungen des Vorfalls verstanden werden.
+  refs:
+    - standard: COBIT 5
+      text: DSS03.01, APO12.06
+    - standard: ISA 62443-3:2013
+      text: SR 2.8, SR 2.9, SR 2.10, SR 2.11, SR 2.12, SR 3.9, SR 6.1, SR 6.2
+    - standard: ISO 27001:2022
+      text: A.5.24, A.5.25, A.5.27, A.5.28, A.5.37, A.8.1, A.8.12, A.8.15, A.8.16, A.8.20, A.8.21, A.8.7, A.8.8
+    - standard: NIST-SP-800-53 Rev. 5
+      text: AC-4, AU-6, CA-3, CA-7, CM-2, CP-2, SI-4, AU-6, IR-4, IR-5, IR-8, SC-16, SI-4, RA-3, RA-5,
+    - standard: BSI
+      text: B 1.8
+DE.AE-1:
+  text: Definieren Sie Standardwerte für zulässige Netzwerkoperationen und die zu erwartenden Datenflüsse für Anwender und Systeme. Managen Sie diese Werte fortlaufend.
+DE.AE-2:
+  text: Stellen Sie sicher, dass entdeckte Cybersecurity-Vorfälle hinsichtlich ihrer Ziele und ihrer Methoden analysiert werden.
+DE.AE-3:
+  text: Stellen Sie sicher, dass Informationen zu Cybersecurity-Vorfällen aus verschiedenen Quellen und Sensoren aggregiert und aufbereitet werden.
+DE.AE-4:
+  text: Bestimmen sie die Auswirkungen möglicher Ereignissen.
+DE.AE-5:
+  text: Definieren sie Schwellenwerte die für Vorfallswarnungen festgelegt sind.
+DE.CM:
+  title: Überwachung (Security Continous Monitoring)
+  text: Stellen Sie sicher, dass das IKT-System inkl. aller Betriebsmittel in regelmässigen Intervallen überwacht wird, um einerseits Cybersecurity-Vorfälle zu entdecken und anderseits die Effektivität der Schutzmassnahmen überprüfen zu können.
+  refs:
+    - standard: COBIT 5
+      text: DSS05.01, DSS05.07, APO07.06, BAI03.10
+    - standard: ISA 62443-3:2013
+      text: SR 6.2, SR 3.2, SR 2.4
+    - standard: ISO 27001:2022
+      text: A.5.14, A.5.15, A.5.18, A.5.19, A.5.21, A.5.23, A.5.7, A.6.7, A.7.1, A.7.2, A.7.4, A.7.8, A.7.9, A.8.1, A.8.11, A.8.12, A.8.15, A.8.16, A.8.19, A.8.2, A.8.20, A.8.21, A.8.23, A.8.28, A.8.3, A.8.30, A.8.5, A.8.7, A.8.8,
+    - standard: NIST-SP-800-53 Rev. 5
+      text: AC-2, AU-12, AU-13, CA-7, CM-3, CM-8, CM-10, CM-11, PE-6, PE-20, PS-7, RA-5, SA-4, SA-9, SC-5, SC-7, SC-18, SC-44, SI-3, SI-4, SI-8,
+    - standard: BSI
+      text: B 5.22, M 2.500, B 1.6, B 2.9, B 1.9, B 5.25, B 1.11, M 2.256, M 2.35
+DE.CM-1:
+  text: Etablieren Sie ein kontinuierliches Netzwerkmonitoring, um potentielle Cybersecurity-Vorfälle zu entdecken.
+DE.CM-2:
+  text: Etablieren Sie ein kontinuierliches Monitoring/Überwachung aller physischen Betriebsmittel und Gebäude, um Cybersecurity-Vorfälle entdecken zu können.
+DE.CM-3:
+  text: Die Aktivitäten der Mitarbeiter werden überwacht, um potenzielle Cybersicherheitsvorfälle zu erkennen.
+DE.CM-4:
+  text: Stellen Sie sicher, dass Schadsoftware entdeckt werden kann.
+DE.CM-5:
+  text: Stellen Sie sicher, dass Schadsoftware auf Mobilgeräten entdeckt werden kann.
+DE.CM-6:
+  text: Stellen Sie sicher, dass die Aktivitäten von externen Dienstleistern überwacht werden, so dass Cybersecurity-Vorfälle entdeckt werden können.
+DE.CM-7:
+  text: Überwachen Sie ihre Systeme laufend, um sicherzustellen, dass Aktivitäten/Zugriffe von unberechtigten Personen, Geräten und Software erkannt werden.
+DE.CM-8:
+  text: Führen Sie Verwundbarkeitsscans durch.
+DE.DP:
+  title: Detektionsprozess (Detection Processes)
+  text: Prozesse und Handlungsanweisungen zur Detektion von Cybersecurity-Vorfällen werden gepflegt, getestet und unterhalten.
+  refs:
+    - standard: COBIT 5
+      text: DSS05.01, APO13.02, APO12.06, APO11.06, DSS04.05
+    - standard: ISA 62443-3:2013
+      text: SR 3.3, SR 6.1
+    - standard: ISO 27001:2022
+      text: A.5.2, A.5.26, A. 5.27, A.5.3, A.5.35, A.5.4, A.6.3, A.6.8, A.7.4, A.8.12, A.8.15, A.8.16, A.8.17, A.8.27, A.8.6, A.8.7, A.8.8, A.8.9, Clause 5.3, Clause 7.2, Clause 9.2, Clause 10.1
+    - standard: NIST-SP-800-53 Rev. 5
+      text: AC-1, AT-1, AU-1, AU-6, CA-1, CA-2, CA-7, CM-1, CP-1, IA-1, IR-1, MA-1, MP-1, PE-1, PL-1, PL-2, PM-1, PM-14, PS-1, PT-1, RA-1, RA-5, SA-1, SC-1, SI-1, SI-3, SI-4, SR-1, SR-9, SR-10
+    - standard: BSI
+      text: M 2.193, M 2.568, B 1.8
+DE.DP-1:
+  text: Definieren Sie klare Rollen und Verantwortlichkeiten, so dass klar ist, wer wofür zuständig ist und wer welche Kompetenzen hat.
+DE.DP-2:
+  text: Stellen Sie sicher, dass die Detektionsprozesse alle Vorgaben und Bedingungen erfüllen.
+DE.DP-3:
+  text: Testen Sie Ihre Detektionsprozesse.
+DE.DP-4:
+  text: Kommunizieren Sie detektierte Vorfälle an die zuständigen Stellen (z.B. Lieferanten, Kunden, Partner, Behörden etc.).
+DE.DP-5:
+  text: Verbessern Sie Ihre Detektionsprozesse kontinuierlich.
+RS:
+  title: Reagieren (Respond)
+RS.RP:
+  title: Reaktionsplanung (Response Planning)
+  text: Erarbeiten Sie einen Reaktionsplan zur Adressierung erkannter Cybersecurity-Vorfälle. Stellen Sie sicher, dass dieser Reaktionsplan im Ereignisfall korrekt und zeitgerecht ausgeführt wird.
+  refs:
+    - standard: COBIT 5
+      text: BAI01.10
+    - standard: ISO 27001:2022
+      text: A.5.26, A.5.28, A.5.29
+    - standard: NIST-SP-800-53 Rev.
+      text: CP-2, CP-10, IR-4, IR-8
+    - standard: BSI
+      text: B 1.8
+RS.RP-1:
+  text: Stellen Sie sicher, dass der Reaktionsplan während oder nach einem detektierten Cybersecurity-Vorfall korrekt und zeitnah durchgeführt wird.
+RS.CO:
+  title: Kommunikation (Communications)
+  text: Stellen Sie sicher, dass Ihre Reaktionsprozesse mit den internen und externen Anspruchsgruppen abgestimmt sind. Stellen Sie sicher, dass Sie im Ereignisfall Unterstützung durch staatliche Stellen erhalten, falls notwendig und angemessen.
+  refs:
+    - standard: ISO 27001:2022
+      text: A.5.2, A.5.24, A.5.26, A.5.3, A.5.30, A.5.37, A.5.5, A.5.6, A.6.3, A.6.8, A.7.4
+    - standard: NIST-SP-800-53 Rev. 5
+      text: AU-6, CP-2, CP-3, IR-3, IR-4, IR-6, IR-8, PM-15, SI-5
+    - standard: BSI
+      text: B 1.3, B 1.8, M 2.193
+RS.CO-1:
+  text: Stellen Sie sicher, dass alle Personen ihre Aufgaben bezüglich der Reaktion und der Reihenfolge ihrer Handlungen auf eingetretene Cybersecurity-Vorfälle kennen.
+RS.CO-2:
+  text: Definieren Sie Kriterien für Meldungen und stellen Sie sicher, dass Cybersecurity-Vorfälle gemäss diesen Kriterien gemeldet und bearbeitet werden.
+RS.CO-3:
+  text: Teilen Sie Informationen und Erkenntnisse zu detektierten Cybersecurity-Vorfällen gemäss den definierten Kriterien.
+RS.CO-4:
+  text: Die Koordinierung mit allen Beteiligten und den Anspruchsgruppen erfolgt im Einklang mit den Reaktionsplänen gemäss den vordefinierten Kriterien.
+RS.CO-5:
+  text: Es werden regelmässig freiwillig Informationen mit externen Akteuren ausgetauscht, um das Bewusstsein hinsichtlich der aktuellen Cybersicherheitssituation zu steigern.
+RS.AN:
+  title: Analyse (Analysis)
+  text: Stellen Sie sicher, dass regelmässig Analysen durchgeführt werden, die Ihnen eine adäquate Reaktion auf Cybersecurity-Vorfälle ermöglichen.
+  refs:
+    - standard: COBIT 5
+      text: DSS02.07
+    - standard: ISA 62443-3:2013
+      text: SR 2.8, SR 2.9, SR 2.10, SR 2.11, SR 2.12, SR 3.9, SR 6.1
+    - standard: ISO 27001:2022
+      text: A.5.19, A.5.25, A.5.26, A.5.27, A.5.28, A.5.35, A.5.5, A.5.6, A.6.3, A.8.15, A.8.16, A.10.2
+    - standard: NIST-SP-800-53 Rev. 5
+      text: AU-6, AU-7, CA-1, CA-2, CA-7, CP-2, IR-4, IR-5, IR-8, PE-6, PM-4, PM-15, RA-1, RA-3, RA-5, RA-7, SI-4, SI-5, SR-6
+    - standard: BSI
+      text: B 5.22, M 2.500, M 2.64, B 1.8
+RS.AN-1:
+  text: Stellen Sie sicher, dass Benachrichtigungen aus Detektionssystemen berücksichtigt und Nachforschungen ausgelöst werden.
+RS.AN-2:
+  text: Stellen sie sicher, dass die Auswirkungen eines Cybersecurityvorfalls bekannt ist und verstanden wird.
+RS.AN-3:
+  text: Führen Sie nach einem eingetretenen Vorfall forensische Analysen durch.
+RS.AN-4:
+  text: Kategorisieren Sie eingetretene Vorfälle gemäss den Vorgaben im Reaktionsplan.
+RS.AN-5:
+  text: Richten sie Prozesse ein, um Schwachstellen, die der Organisation aus internen und externen Quellen (z. B. interne Audits, Sicherheits-bulletins oder Sicherheitsforscher) bekannt werden, zu empfangen, zu analysieren und darauf zu reagieren.
+RS.MI:
+  title: Schadensminderung (Mitigation)
+  text: Handeln Sie so, dass die weitere Ausbreitung eines Cybersecurity-Vorfalls verhindert und der mögliche Schaden verringert wird.
+  refs:
+    - standard: ISA 62443-3:2013
+      text: SR 5.1, SR 5.2, SR 5.4, A.12.2.1, A.16.1.5
+    - standard: ISO 27001:2022
+      text: A.5.26, A.8.23, A.8.8
+    - standard: NIST-SP-800-53 Rev. 5
+      text: IR-4, CA-2, CA-7, RA-3, RA-5, RA-7
+    - standard: BSI
+      text: B 1.6, B 1.8, M 2.35
+RS.MI-1:
+  text: Stellen Sie sicher, dass Cybersecurity-Vorfälle eingegrenzt werden können und die weitere Ausbreitung unterbrochen wird.
+RS.MI-2:
+  text: Stellen Sie sicher, dass die Auswirkungen von Cybersecurity-Vorfällen gemindert werden können.
+RS.MI-3:
+  text: Stellen Sie sicher, dass neu identifizierte Verwundbarkeiten reduziert oder als akzeptierte Risiken dokumentiert werden.
+RS.IM:
+  title: Verbesserungen (Improvements)
+  text: Stellen Sie sicher, dass die Reaktionsfähigkeit Ihrer Organisation auf eingetretene Cybersecurity-Vorfälle laufend verbessert wird, indem die Lehren aus vorangegangenen Vorfällen gezogen werden.
+  refs:
+    - standard: COBIT 5
+      text: BAI01.13
+    - standard: ISO 27001:2022
+      text: A.5.27, A.10.1, Clause 10
+    - standard: NIST-SP-800-53 Rev. 5
+      text: CP-2, IR-4, IR-8
+    - standard: BSI
+      text: B 1.8
+RS.IM-1:
+  text: Stellen Sie sicher, dass Erkenntnisse und Lehren aus vorangegangenen Cybersecurity-Vorfällen in Ihre Reaktionspläne einfliessen.
+RS.IM-2:
+  text: Aktualisieren Sie Ihre Reaktionsstrategien.
+RC:
+  title: Wiederherstellen (Recover)
+RC.RP:
+  title: Wiederherstellungsplanung (Recovery Planning)
+  text: Stellen Sie sicher, dass die Wiederherstellungsprozesse so gepflegt und durchgeführt werden (können), dass eine zeitnahe Wiederherstellung der Systeme gewährleistet werden kann.
+  refs:
+    - standard: COBIT 5
+      text: DSS02.05, DSS03.04
+    - standard: ISO 27001:2022
+      text: A.5.29, A.5.30, A.5.37
+    - standard: NIST-SP-800-53 Rev. 5
+      text: CP-10, IR-4, IR-8
+RC.RP-1:
+  text: Stellen Sie sicher, dass der Wiederherstellungsplan nach einem eingetretenen Cybersecurity-Vorfall korrekt durchgeführt werden kann.
+RC.IM:
+  title: Verbesserungen (Improvements)
+  text: Stellen Sie sicher, dass Ihre Wiederherstellungsprozesse laufend verbessert werden, indem Lehren aus vorangegangenen Wiederherstellungen gezogen werden.
+  refs:
+    - standard: COBIT 5
+      text: BAI05.07
+    - standard: ISO 27001:2022
+      text: A.5.27, A.10.1, Clause 10
+    - standard: NIST-SP-800-53 Rev. 5
+      text: CP-2, IR-4, IR-8
+RC.IM-1:
+  text: Stellen Sie sicher, dass Erkenntnisse und Lehren aus früheren Cybersecurity-Vorfällen in Ihre Wiederherstellungspläne einfliessen.
+RC.IM-2:
+  text: Aktualisieren Sie Ihre Wiederherstellungsstrategie.
+RC.CO:
+  title: Kommunikation (Communications)
+  text: Koordinieren Sie Ihre Wiederherstellungsaktivitäten mit internen und externen Partnern, z.B. Internet Service Providern, CERT, Behörden, Systemintegratoren etc.
+  refs:
+    - standard: COBIT 5
+      text: EDM03.02
+    - standard: ISO 27001:2022
+      text: A.5.24, A.5.26, A.5.5, A.6.3, Clause 7.4
+    - standard: NIST-SP-800-53 Rev. 5
+      text: CP-2, IR-4
+RC.CO-1:
+  text: Stellen Sie sicher, dass Ihre öffentliche Wahrnehmung aktiv angegangen wird.
+RC.CO-2:
+  text: Stellen Sie sicher, dass Ihre Organisation nach einem eingetretenen Cybersecurity-Vorfall wieder positiv wahrgenommen wird.
+RC.CO-3:
+  text: Kommunizieren Sie alle Ihre Wiederherstellungsaktivitäten an die internen Anspruchsgruppen, insbesondere auch an das Management/die Geschäftsleitung.

@@ -1,0 +1,441 @@
+{
+  "Framework": "ch-ikt-ms",
+  "Name": "IKT-Minimalstandard",
+  "Version": "2023-05-15",
+  "Url": "https://www.bacs.admin.ch/dam/de/sd-web/dJRSfIeFXoTP/ikt-minimalstandard-2023-de.pdf",
+  "Notes": "Requirement ids of Minimalstandard zur Verbesserung der IKT-Resilienz. Full text: https://raw.githubusercontent.com/Timohone/swiss-controls/main/dist/oscal/ch-ikt-ms.json",
+  "Requirements": [
+    {
+      "Id": "ID.AM-1",
+      "Section": "ID.AM Inventar Management (Asset Management)"
+    },
+    {
+      "Id": "ID.AM-2",
+      "Section": "ID.AM Inventar Management (Asset Management)"
+    },
+    {
+      "Id": "ID.AM-3",
+      "Section": "ID.AM Inventar Management (Asset Management)"
+    },
+    {
+      "Id": "ID.AM-4",
+      "Section": "ID.AM Inventar Management (Asset Management)"
+    },
+    {
+      "Id": "ID.AM-5",
+      "Section": "ID.AM Inventar Management (Asset Management)"
+    },
+    {
+      "Id": "ID.AM-6",
+      "Section": "ID.AM Inventar Management (Asset Management)"
+    },
+    {
+      "Id": "ID.BE-1",
+      "Section": "ID.BE Geschäftsumfeld (Business Environment)"
+    },
+    {
+      "Id": "ID.BE-2",
+      "Section": "ID.BE Geschäftsumfeld (Business Environment)"
+    },
+    {
+      "Id": "ID.BE-3",
+      "Section": "ID.BE Geschäftsumfeld (Business Environment)"
+    },
+    {
+      "Id": "ID.BE-4",
+      "Section": "ID.BE Geschäftsumfeld (Business Environment)"
+    },
+    {
+      "Id": "ID.BE-5",
+      "Section": "ID.BE Geschäftsumfeld (Business Environment)"
+    },
+    {
+      "Id": "ID.GV-1",
+      "Section": "ID.GV Vorgaben (Governance)"
+    },
+    {
+      "Id": "ID.GV-2",
+      "Section": "ID.GV Vorgaben (Governance)"
+    },
+    {
+      "Id": "ID.GV-3",
+      "Section": "ID.GV Vorgaben (Governance)"
+    },
+    {
+      "Id": "ID.GV-4",
+      "Section": "ID.GV Vorgaben (Governance)"
+    },
+    {
+      "Id": "ID.RA-1",
+      "Section": "ID.RA Risikoanalyse (Risk Assessment)"
+    },
+    {
+      "Id": "ID.RA-2",
+      "Section": "ID.RA Risikoanalyse (Risk Assessment)"
+    },
+    {
+      "Id": "ID.RA-3",
+      "Section": "ID.RA Risikoanalyse (Risk Assessment)"
+    },
+    {
+      "Id": "ID.RA-4",
+      "Section": "ID.RA Risikoanalyse (Risk Assessment)"
+    },
+    {
+      "Id": "ID.RA-5",
+      "Section": "ID.RA Risikoanalyse (Risk Assessment)"
+    },
+    {
+      "Id": "ID.RA-6",
+      "Section": "ID.RA Risikoanalyse (Risk Assessment)"
+    },
+    {
+      "Id": "ID.RM-1",
+      "Section": "ID.RM Risikomanagementstrategie (Risk Management Strategy)"
+    },
+    {
+      "Id": "ID.RM-2",
+      "Section": "ID.RM Risikomanagementstrategie (Risk Management Strategy)"
+    },
+    {
+      "Id": "ID.RM-3",
+      "Section": "ID.RM Risikomanagementstrategie (Risk Management Strategy)"
+    },
+    {
+      "Id": "ID.SC-1",
+      "Section": "ID.SC Lieferketten-Risikomanagement (Supply Chain Riskmanagement)"
+    },
+    {
+      "Id": "ID.SC-2",
+      "Section": "ID.SC Lieferketten-Risikomanagement (Supply Chain Riskmanagement)"
+    },
+    {
+      "Id": "ID.SC-3",
+      "Section": "ID.SC Lieferketten-Risikomanagement (Supply Chain Riskmanagement)"
+    },
+    {
+      "Id": "ID.SC-4",
+      "Section": "ID.SC Lieferketten-Risikomanagement (Supply Chain Riskmanagement)"
+    },
+    {
+      "Id": "ID.SC-5",
+      "Section": "ID.SC Lieferketten-Risikomanagement (Supply Chain Riskmanagement)"
+    },
+    {
+      "Id": "PR.AC-1",
+      "Section": "PR.AC Zugriffsmanagement und -steuerung (Access Control)"
+    },
+    {
+      "Id": "PR.AC-2",
+      "Section": "PR.AC Zugriffsmanagement und -steuerung (Access Control)"
+    },
+    {
+      "Id": "PR.AC-3",
+      "Section": "PR.AC Zugriffsmanagement und -steuerung (Access Control)"
+    },
+    {
+      "Id": "PR.AC-4",
+      "Section": "PR.AC Zugriffsmanagement und -steuerung (Access Control)"
+    },
+    {
+      "Id": "PR.AC-5",
+      "Section": "PR.AC Zugriffsmanagement und -steuerung (Access Control)"
+    },
+    {
+      "Id": "PR.AC-6",
+      "Section": "PR.AC Zugriffsmanagement und -steuerung (Access Control)"
+    },
+    {
+      "Id": "PR.AC-7",
+      "Section": "PR.AC Zugriffsmanagement und -steuerung (Access Control)"
+    },
+    {
+      "Id": "PR.AT-1",
+      "Section": "PR.AT Sensibilisierung und Ausbildung"
+    },
+    {
+      "Id": "PR.AT-2",
+      "Section": "PR.AT Sensibilisierung und Ausbildung"
+    },
+    {
+      "Id": "PR.AT-3",
+      "Section": "PR.AT Sensibilisierung und Ausbildung"
+    },
+    {
+      "Id": "PR.AT-4",
+      "Section": "PR.AT Sensibilisierung und Ausbildung"
+    },
+    {
+      "Id": "PR.AT-5",
+      "Section": "PR.AT Sensibilisierung und Ausbildung"
+    },
+    {
+      "Id": "PR.DS-1",
+      "Section": "PR.DS Datensicherheit (Data Security)"
+    },
+    {
+      "Id": "PR.DS-2",
+      "Section": "PR.DS Datensicherheit (Data Security)"
+    },
+    {
+      "Id": "PR.DS-3",
+      "Section": "PR.DS Datensicherheit (Data Security)"
+    },
+    {
+      "Id": "PR.DS-4",
+      "Section": "PR.DS Datensicherheit (Data Security)"
+    },
+    {
+      "Id": "PR.DS-5",
+      "Section": "PR.DS Datensicherheit (Data Security)"
+    },
+    {
+      "Id": "PR.DS-6",
+      "Section": "PR.DS Datensicherheit (Data Security)"
+    },
+    {
+      "Id": "PR.DS-7",
+      "Section": "PR.DS Datensicherheit (Data Security)"
+    },
+    {
+      "Id": "PR.DS-8",
+      "Section": "PR.DS Datensicherheit (Data Security)"
+    },
+    {
+      "Id": "PR.IP-1",
+      "Section": "PR.IP Informationsschutzrichtlinien (Information Protection Processes and Procedures)"
+    },
+    {
+      "Id": "PR.IP-2",
+      "Section": "PR.IP Informationsschutzrichtlinien (Information Protection Processes and Procedures)"
+    },
+    {
+      "Id": "PR.IP-3",
+      "Section": "PR.IP Informationsschutzrichtlinien (Information Protection Processes and Procedures)"
+    },
+    {
+      "Id": "PR.IP-4",
+      "Section": "PR.IP Informationsschutzrichtlinien (Information Protection Processes and Procedures)"
+    },
+    {
+      "Id": "PR.IP-5",
+      "Section": "PR.IP Informationsschutzrichtlinien (Information Protection Processes and Procedures)"
+    },
+    {
+      "Id": "PR.IP-6",
+      "Section": "PR.IP Informationsschutzrichtlinien (Information Protection Processes and Procedures)"
+    },
+    {
+      "Id": "PR.IP-7",
+      "Section": "PR.IP Informationsschutzrichtlinien (Information Protection Processes and Procedures)"
+    },
+    {
+      "Id": "PR.IP-8",
+      "Section": "PR.IP Informationsschutzrichtlinien (Information Protection Processes and Procedures)"
+    },
+    {
+      "Id": "PR.IP-9",
+      "Section": "PR.IP Informationsschutzrichtlinien (Information Protection Processes and Procedures)"
+    },
+    {
+      "Id": "PR.IP-10",
+      "Section": "PR.IP Informationsschutzrichtlinien (Information Protection Processes and Procedures)"
+    },
+    {
+      "Id": "PR.IP-11",
+      "Section": "PR.IP Informationsschutzrichtlinien (Information Protection Processes and Procedures)"
+    },
+    {
+      "Id": "PR.IP-12",
+      "Section": "PR.IP Informationsschutzrichtlinien (Information Protection Processes and Procedures)"
+    },
+    {
+      "Id": "PR.MA-1",
+      "Section": "PR.MA Unterhalt (Maintenance)"
+    },
+    {
+      "Id": "PR.MA-2",
+      "Section": "PR.MA Unterhalt (Maintenance)"
+    },
+    {
+      "Id": "PR.PT-1",
+      "Section": "PR.PT Einsatz von Schutztechnologie (Protective Technology)"
+    },
+    {
+      "Id": "PR.PT-2",
+      "Section": "PR.PT Einsatz von Schutztechnologie (Protective Technology)"
+    },
+    {
+      "Id": "PR.PT-3",
+      "Section": "PR.PT Einsatz von Schutztechnologie (Protective Technology)"
+    },
+    {
+      "Id": "PR.PT-4",
+      "Section": "PR.PT Einsatz von Schutztechnologie (Protective Technology)"
+    },
+    {
+      "Id": "PR.PT-5",
+      "Section": "PR.PT Einsatz von Schutztechnologie (Protective Technology)"
+    },
+    {
+      "Id": "DE.AE-1",
+      "Section": "DE.AE Auffälligkeiten und Vorfälle (Anomalies and Events)"
+    },
+    {
+      "Id": "DE.AE-2",
+      "Section": "DE.AE Auffälligkeiten und Vorfälle (Anomalies and Events)"
+    },
+    {
+      "Id": "DE.AE-3",
+      "Section": "DE.AE Auffälligkeiten und Vorfälle (Anomalies and Events)"
+    },
+    {
+      "Id": "DE.AE-4",
+      "Section": "DE.AE Auffälligkeiten und Vorfälle (Anomalies and Events)"
+    },
+    {
+      "Id": "DE.AE-5",
+      "Section": "DE.AE Auffälligkeiten und Vorfälle (Anomalies and Events)"
+    },
+    {
+      "Id": "DE.CM-1",
+      "Section": "DE.CM Überwachung (Security Continous Monitoring)"
+    },
+    {
+      "Id": "DE.CM-2",
+      "Section": "DE.CM Überwachung (Security Continous Monitoring)"
+    },
+    {
+      "Id": "DE.CM-3",
+      "Section": "DE.CM Überwachung (Security Continous Monitoring)"
+    },
+    {
+      "Id": "DE.CM-4",
+      "Section": "DE.CM Überwachung (Security Continous Monitoring)"
+    },
+    {
+      "Id": "DE.CM-5",
+      "Section": "DE.CM Überwachung (Security Continous Monitoring)"
+    },
+    {
+      "Id": "DE.CM-6",
+      "Section": "DE.CM Überwachung (Security Continous Monitoring)"
+    },
+    {
+      "Id": "DE.CM-7",
+      "Section": "DE.CM Überwachung (Security Continous Monitoring)"
+    },
+    {
+      "Id": "DE.CM-8",
+      "Section": "DE.CM Überwachung (Security Continous Monitoring)"
+    },
+    {
+      "Id": "DE.DP-1",
+      "Section": "DE.DP Detektionsprozess (Detection Processes)"
+    },
+    {
+      "Id": "DE.DP-2",
+      "Section": "DE.DP Detektionsprozess (Detection Processes)"
+    },
+    {
+      "Id": "DE.DP-3",
+      "Section": "DE.DP Detektionsprozess (Detection Processes)"
+    },
+    {
+      "Id": "DE.DP-4",
+      "Section": "DE.DP Detektionsprozess (Detection Processes)"
+    },
+    {
+      "Id": "DE.DP-5",
+      "Section": "DE.DP Detektionsprozess (Detection Processes)"
+    },
+    {
+      "Id": "RS.RP-1",
+      "Section": "RS.RP Reaktionsplanung (Response Planning)"
+    },
+    {
+      "Id": "RS.CO-1",
+      "Section": "RS.CO Kommunikation (Communications)"
+    },
+    {
+      "Id": "RS.CO-2",
+      "Section": "RS.CO Kommunikation (Communications)"
+    },
+    {
+      "Id": "RS.CO-3",
+      "Section": "RS.CO Kommunikation (Communications)"
+    },
+    {
+      "Id": "RS.CO-4",
+      "Section": "RS.CO Kommunikation (Communications)"
+    },
+    {
+      "Id": "RS.CO-5",
+      "Section": "RS.CO Kommunikation (Communications)"
+    },
+    {
+      "Id": "RS.AN-1",
+      "Section": "RS.AN Analyse (Analysis)"
+    },
+    {
+      "Id": "RS.AN-2",
+      "Section": "RS.AN Analyse (Analysis)"
+    },
+    {
+      "Id": "RS.AN-3",
+      "Section": "RS.AN Analyse (Analysis)"
+    },
+    {
+      "Id": "RS.AN-4",
+      "Section": "RS.AN Analyse (Analysis)"
+    },
+    {
+      "Id": "RS.AN-5",
+      "Section": "RS.AN Analyse (Analysis)"
+    },
+    {
+      "Id": "RS.MI-1",
+      "Section": "RS.MI Schadensminderung (Mitigation)"
+    },
+    {
+      "Id": "RS.MI-2",
+      "Section": "RS.MI Schadensminderung (Mitigation)"
+    },
+    {
+      "Id": "RS.MI-3",
+      "Section": "RS.MI Schadensminderung (Mitigation)"
+    },
+    {
+      "Id": "RS.IM-1",
+      "Section": "RS.IM Verbesserungen (Improvements)"
+    },
+    {
+      "Id": "RS.IM-2",
+      "Section": "RS.IM Verbesserungen (Improvements)"
+    },
+    {
+      "Id": "RC.RP-1",
+      "Section": "RC.RP Wiederherstellungsplanung (Recovery Planning)"
+    },
+    {
+      "Id": "RC.IM-1",
+      "Section": "RC.IM Verbesserungen (Improvements)"
+    },
+    {
+      "Id": "RC.IM-2",
+      "Section": "RC.IM Verbesserungen (Improvements)"
+    },
+    {
+      "Id": "RC.CO-1",
+      "Section": "RC.CO Kommunikation (Communications)"
+    },
+    {
+      "Id": "RC.CO-2",
+      "Section": "RC.CO Kommunikation (Communications)"
+    },
+    {
+      "Id": "RC.CO-3",
+      "Section": "RC.CO Kommunikation (Communications)"
+    }
+  ]
+}

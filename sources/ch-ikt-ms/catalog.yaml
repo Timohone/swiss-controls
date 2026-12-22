@@ -1,0 +1,417 @@
+meta:
+  key: ch-ikt-ms
+  name: Minimalstandard zur Verbesserung der IKT-Resilienz
+  shortName: IKT-Minimalstandard
+  version: 2023-05-15
+  sourceUrl: https://www.bacs.admin.ch/dam/de/sd-web/dJRSfIeFXoTP/ikt-minimalstandard-2023-de.pdf
+  rights: "Text: Bundesamt für wirtschaftliche Landesversorgung BWL; «Minimalstandard zur Verbesserung der IKT-Resilienz», Bern, 2018, Revision Mai 2023, NIST SP 800-53 Rev. 5 und ISO 27001:2022. Licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: converted to OSCAL, line breaks and hyphenation removed, only Part 2 included. No endorsement by BWL or BACS is implied."
+groups:
+  - id: ID
+    groups:
+      - id: ID.AM
+        groups: []
+        controls:
+          - id: ID.AM-1
+            status: active
+            controls: []
+          - id: ID.AM-2
+            status: active
+            controls: []
+          - id: ID.AM-3
+            status: active
+            controls: []
+          - id: ID.AM-4
+            status: active
+            controls: []
+          - id: ID.AM-5
+            status: active
+            controls: []
+          - id: ID.AM-6
+            status: active
+            controls: []
+      - id: ID.BE
+        groups: []
+        controls:
+          - id: ID.BE-1
+            status: active
+            controls: []
+          - id: ID.BE-2
+            status: active
+            controls: []
+          - id: ID.BE-3
+            status: active
+            controls: []
+          - id: ID.BE-4
+            status: active
+            controls: []
+          - id: ID.BE-5
+            status: active
+            controls: []
+      - id: ID.GV
+        groups: []
+        controls:
+          - id: ID.GV-1
+            status: active
+            controls: []
+          - id: ID.GV-2
+            status: active
+            controls: []
+          - id: ID.GV-3
+            status: active
+            controls: []
+          - id: ID.GV-4
+            status: active
+            controls: []
+      - id: ID.RA
+        groups: []
+        controls:
+          - id: ID.RA-1
+            status: active
+            controls: []
+          - id: ID.RA-2
+            status: active
+            controls: []
+          - id: ID.RA-3
+            status: active
+            controls: []
+          - id: ID.RA-4
+            status: active
+            controls: []
+          - id: ID.RA-5
+            status: active
+            controls: []
+          - id: ID.RA-6
+            status: active
+            controls: []
+      - id: ID.RM
+        groups: []
+        controls:
+          - id: ID.RM-1
+            status: active
+            controls: []
+          - id: ID.RM-2
+            status: active
+            controls: []
+          - id: ID.RM-3
+            status: active
+            controls: []
+      - id: ID.SC
+        groups: []
+        controls:
+          - id: ID.SC-1
+            status: active
+            controls: []
+          - id: ID.SC-2
+            status: active
+            controls: []
+          - id: ID.SC-3
+            status: active
+            controls: []
+          - id: ID.SC-4
+            status: active
+            controls: []
+          - id: ID.SC-5
+            status: active
+            controls: []
+    controls: []
+  - id: PR
+    groups:
+      - id: PR.AC
+        groups: []
+        controls:
+          - id: PR.AC-1
+            status: active
+            controls: []
+          - id: PR.AC-2
+            status: active
+            controls: []
+          - id: PR.AC-3
+            status: active
+            controls: []
+          - id: PR.AC-4
+            status: active
+            controls: []
+          - id: PR.AC-5
+            status: active
+            controls: []
+          - id: PR.AC-6
+            status: active
+            controls: []
+          - id: PR.AC-7
+            status: active
+            controls: []
+      - id: PR.AT
+        groups: []
+        controls:
+          - id: PR.AT-1
+            status: active
+            controls: []
+          - id: PR.AT-2
+            status: active
+            controls: []
+          - id: PR.AT-3
+            status: active
+            controls: []
+          - id: PR.AT-4
+            status: active
+            controls: []
+          - id: PR.AT-5
+            status: active
+            controls: []
+      - id: PR.DS
+        groups: []
+        controls:
+          - id: PR.DS-1
+            status: active
+            controls: []
+          - id: PR.DS-2
+            status: active
+            controls: []
+          - id: PR.DS-3
+            status: active
+            controls: []
+          - id: PR.DS-4
+            status: active
+            controls: []
+          - id: PR.DS-5
+            status: active
+            controls: []
+          - id: PR.DS-6
+            status: active
+            controls: []
+          - id: PR.DS-7
+            status: active
+            controls: []
+          - id: PR.DS-8
+            status: active
+            controls: []
+      - id: PR.IP
+        groups: []
+        controls:
+          - id: PR.IP-1
+            status: active
+            controls: []
+          - id: PR.IP-2
+            status: active
+            controls: []
+          - id: PR.IP-3
+            status: active
+            controls: []
+          - id: PR.IP-4
+            status: active
+            controls: []
+          - id: PR.IP-5
+            status: active
+            controls: []
+          - id: PR.IP-6
+            status: active
+            controls: []
+          - id: PR.IP-7
+            status: active
+            controls: []
+          - id: PR.IP-8
+            status: active
+            controls: []
+          - id: PR.IP-9
+            status: active
+            controls: []
+          - id: PR.IP-10
+            status: active
+            controls: []
+          - id: PR.IP-11
+            status: active
+            controls: []
+          - id: PR.IP-12
+            status: active
+            controls: []
+      - id: PR.MA
+        groups: []
+        controls:
+          - id: PR.MA-1
+            status: active
+            controls: []
+          - id: PR.MA-2
+            status: active
+            controls: []
+      - id: PR.PT
+        groups: []
+        controls:
+          - id: PR.PT-1
+            status: active
+            controls: []
+          - id: PR.PT-2
+            status: active
+            controls: []
+          - id: PR.PT-3
+            status: active
+            controls: []
+          - id: PR.PT-4
+            status: active
+            controls: []
+          - id: PR.PT-5
+            status: active
+            controls: []
+    controls: []
+  - id: DE
+    groups:
+      - id: DE.AE
+        groups: []
+        controls:
+          - id: DE.AE-1
+            status: active
+            controls: []
+          - id: DE.AE-2
+            status: active
+            controls: []
+          - id: DE.AE-3
+            status: active
+            controls: []
+          - id: DE.AE-4
+            status: active
+            controls: []
+          - id: DE.AE-5
+            status: active
+            controls: []
+      - id: DE.CM
+        groups: []
+        controls:
+          - id: DE.CM-1
+            status: active
+            controls: []
+          - id: DE.CM-2
+            status: active
+            controls: []
+          - id: DE.CM-3
+            status: active
+            controls: []
+          - id: DE.CM-4
+            status: active
+            controls: []
+          - id: DE.CM-5
+            status: active
+            controls: []
+          - id: DE.CM-6
+            status: active
+            controls: []
+          - id: DE.CM-7
+            status: active
+            controls: []
+          - id: DE.CM-8
+            status: active
+            controls: []
+      - id: DE.DP
+        groups: []
+        controls:
+          - id: DE.DP-1
+            status: active
+            controls: []
+          - id: DE.DP-2
+            status: active
+            controls: []
+          - id: DE.DP-3
+            status: active
+            controls: []
+          - id: DE.DP-4
+            status: active
+            controls: []
+          - id: DE.DP-5
+            status: active
+            controls: []
+    controls: []
+  - id: RS
+    groups:
+      - id: RS.RP
+        groups: []
+        controls:
+          - id: RS.RP-1
+            status: active
+            controls: []
+      - id: RS.CO
+        groups: []
+        controls:
+          - id: RS.CO-1
+            status: active
+            controls: []
+          - id: RS.CO-2
+            status: active
+            controls: []
+          - id: RS.CO-3
+            status: active
+            controls: []
+          - id: RS.CO-4
+            status: active
+            controls: []
+          - id: RS.CO-5
+            status: active
+            controls: []
+      - id: RS.AN
+        groups: []
+        controls:
+          - id: RS.AN-1
+            status: active
+            controls: []
+          - id: RS.AN-2
+            status: active
+            controls: []
+          - id: RS.AN-3
+            status: active
+            controls: []
+          - id: RS.AN-4
+            status: active
+            controls: []
+          - id: RS.AN-5
+            status: active
+            controls: []
+      - id: RS.MI
+        groups: []
+        controls:
+          - id: RS.MI-1
+            status: active
+            controls: []
+          - id: RS.MI-2
+            status: active
+            controls: []
+          - id: RS.MI-3
+            status: active
+            controls: []
+      - id: RS.IM
+        groups: []
+        controls:
+          - id: RS.IM-1
+            status: active
+            controls: []
+          - id: RS.IM-2
+            status: active
+            controls: []
+    controls: []
+  - id: RC
+    groups:
+      - id: RC.RP
+        groups: []
+        controls:
+          - id: RC.RP-1
+            status: active
+            controls: []
+      - id: RC.IM
+        groups: []
+        controls:
+          - id: RC.IM-1
+            status: active
+            controls: []
+          - id: RC.IM-2
+            status: active
+            controls: []
+      - id: RC.CO
+        groups: []
+        controls:
+          - id: RC.CO-1
+            status: active
+            controls: []
+          - id: RC.CO-2
+            status: active
+            controls: []
+          - id: RC.CO-3
+            status: active
+            controls: []
+    controls: []
+controls: []

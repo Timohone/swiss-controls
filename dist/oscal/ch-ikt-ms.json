@@ -1,0 +1,2300 @@
+{
+  "catalog": {
+    "uuid": "544850cb-1a01-5cd2-aa49-4f62a605c1dc",
+    "metadata": {
+      "title": "Minimalstandard zur Verbesserung der IKT-Resilienz",
+      "last-modified": "2023-05-15T00:00:00Z",
+      "version": "2023-05-15",
+      "oscal-version": "1.2.3",
+      "remarks": "Text: Bundesamt für wirtschaftliche Landesversorgung BWL; «Minimalstandard zur Verbesserung der IKT-Resilienz», Bern, 2018, Revision Mai 2023, NIST SP 800-53 Rev. 5 und ISO 27001:2022. Licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: converted to OSCAL, line breaks and hyphenation removed, only Part 2 included. No endorsement by BWL or BACS is implied. Source: https://www.bacs.admin.ch/dam/de/sd-web/dJRSfIeFXoTP/ikt-minimalstandard-2023-de.pdf. Structure, identifiers and annotations: CC BY 4.0."
+    },
+    "groups": [
+      {
+        "id": "ID",
+        "title": "Identifizieren (Identify)",
+        "groups": [
+          {
+            "id": "ID.AM",
+            "title": "Inventar Management (Asset Management)",
+            "parts": [
+              {
+                "id": "ID.AM_ovw",
+                "name": "overview",
+                "prose": "Die Daten, Personen, Geräte, Systeme und Anlagen einer Organisation sind identifiziert, katalogisiert und bewertet. Die Bewertung soll ihrer Kritikalität hinsichtlich der zu erfüllenden Geschäftsprozesse sowie der Risikostrategie der Organisation entsprechen."
+              },
+              {
+                "id": "ID.AM_refs",
+                "name": "references",
+                "parts": [
+                  {
+                    "id": "ID.AM_ref-1",
+                    "name": "reference",
+                    "title": "CCS CSC 1",
+                    "prose": "1, 2"
+                  },
+                  {
+                    "id": "ID.AM_ref-2",
+                    "name": "reference",
+                    "title": "COBIT 5",
+                    "prose": "BAI09.01, BAI09.02, BAI09.05, DSS05.02, APO02.02, APO03.03, APO03.04, PO01.02, DSS06.03"
+                  },
+                  {
+                    "id": "ID.AM_ref-3",
+                    "name": "reference",
+                    "title": "ISA 62443-3:2013",
+                    "prose": "SR 7.8"
+                  },
+                  {
+                    "id": "ID.AM_ref-4",
+                    "name": "reference",
+                    "title": "ISO 27001:2022",
+                    "prose": "A.5.2, A.5.3, A.5.9, A.7.9, A.5.12, A.5.14 A.5.32, Clause 7.1, Clause 7.2"
+                  },
+                  {
+                    "id": "ID.AM_ref-5",
+                    "name": "reference",
+                    "title": "NIST-SP-800-53 Rev. 5",
+                    "prose": "AC-4, CA-3, CA-9, PL-8, CM-8, AC-20, SA-9, CP-2, RA-2, SA-20, PS-7, PM-2, PM-5, PM-29, SA-17, SC-6, RA-9"
+                  },
+                  {
+                    "id": "ID.AM_ref-6",
+                    "name": "reference",
+                    "title": "BSI 100-2",
+                    "prose": "M 2.225, M 2.393, B 2.10, M 2.193"
+                  }
+                ]
+              }
+            ],
+            "controls": [
+              {
+                "id": "ID.AM-1",
+                "title": "ID.AM-1",
+                "parts": [
+                  {
+                    "id": "ID.AM-1_smt",
+                    "name": "statement",
+                    "prose": "Erarbeiten Sie einen Inventarisierungsprozess, welcher sicherstellt, dass zu jedem Zeitpunkt ein vollständiges Inventar Ihrer IKT-Betriebsmittel (Assets) vorhanden ist."
+                  }
+                ]
+              },
+              {
+                "id": "ID.AM-2",
+                "title": "ID.AM-2",
+                "parts": [
+                  {
+                    "id": "ID.AM-2_smt",
+                    "name": "statement",
+                    "prose": "Inventarisieren Sie all Ihre Softwareplattformen/-Lizenzen und Applikationen innerhalb Ihrer Organisation."
+                  }
+                ]
+              },
+              {
+                "id": "ID.AM-3",
+                "title": "ID.AM-3",
+                "parts": [
+                  {
+                    "id": "ID.AM-3_smt",
+                    "name": "statement",
+                    "prose": "Organisatorische Kommunikation und Datenflüsse werden abgebildet."
+                  }
+                ]
+              },
+              {
+                "id": "ID.AM-4",
+                "title": "ID.AM-4",
+                "parts": [
+                  {
+                    "id": "ID.AM-4_smt",
+                    "name": "statement",
+                    "prose": "Externe Informationssysteme werden katalogisiert."
+                  }
+                ]
+              },
+              {
+                "id": "ID.AM-5",
+                "title": "ID.AM-5",
+                "parts": [
+                  {
+                    "id": "ID.AM-5_smt",
+                    "name": "statement",
+                    "prose": "Ressourcen (z. B. Hardware, Geräte, Daten, Zeit, Personal und Software) werden basierend auf ihrer Klassifizierung, Kritikalität und ihrem Geschäftswert priorisiert."
+                  }
+                ]
+              },
+              {
+                "id": "ID.AM-6",
+                "title": "ID.AM-6",
+                "parts": [
+                  {
+                    "id": "ID.AM-6_smt",
+                    "name": "statement",
+                    "prose": "Cybersecurity-Rollen und -Verantwortlich-keiten für die gesamte Belegschaft und externe Stakeholder (z. B. Lieferanten, Kunden, Partner) sind festgelegt."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "ID.BE",
+            "title": "Geschäftsumfeld (Business Environment)",
+            "parts": [
+              {
+                "id": "ID.BE_ovw",
+                "name": "overview",
+                "prose": "Die Ziele, Aufgaben und Aktivitäten des Unternehmens sind priorisiert und bewertet. Diese Informationen dienen als Grundlage für die Zuweisung der Verantwortlichkeiten."
+              },
+              {
+                "id": "ID.BE_refs",
+                "name": "references",
+                "parts": [
+                  {
+                    "id": "ID.BE_ref-1",
+                    "name": "reference",
+                    "title": "CCS CSC 1",
+                    "prose": "1, 2"
+                  },
+                  {
+                    "id": "ID.BE_ref-2",
+                    "name": "reference",
+                    "title": "COBIT 5",
+                    "prose": "BAI09.01, BAI09.02, BAI09.05, DSS05.02, APO02.02, APO03.03, APO03.04, PO01.02, DSS06.03"
+                  },
+                  {
+                    "id": "ID.BE_ref-3",
+                    "name": "reference",
+                    "title": "ISA 62443-3:2013",
+                    "prose": "SR 7.8"
+                  },
+                  {
+                    "id": "ID.BE_ref-4",
+                    "name": "reference",
+                    "title": "ISO 27001:2022",
+                    "prose": "A.5.19, A.5.21, A.5.23, A.5.24, A.5.28, A.5.29, A.5.30, A.5.31, A.5.33, A.5.37, A.6.2, A.7.11, A.7.12, A.7.5, A.8.14, A.8.6, A.8.30, Clause 4.1"
+                  },
+                  {
+                    "id": "ID.BE_ref-5",
+                    "name": "reference",
+                    "title": "NIST-SP-800-53 Rev. 5",
+                    "prose": "CP-2, CP-8, PM-8, PM-11, PE-9, PE-11,RA-9, SA-20, SR-1, SR-2, SR-3"
+                  },
+                  {
+                    "id": "ID.BE_ref-6",
+                    "name": "reference",
+                    "title": "BSI 100-2",
+                    "prose": "B 1.11, M 2.256, B 2.2, B 2.12, M 2.214"
+                  }
+                ]
+              }
+            ],
+            "controls": [
+              {
+                "id": "ID.BE-1",
+                "title": "ID.BE-1",
+                "parts": [
+                  {
+                    "id": "ID.BE-1_smt",
+                    "name": "statement",
+                    "prose": "Die Rolle ihres Unternehmens innerhalb der (kritischen) Versorgungskette ist identifiziert, dokumentiert und kommuniziert."
+                  }
+                ]
+              },
+              {
+                "id": "ID.BE-2",
+                "title": "ID.BE-2",
+                "parts": [
+                  {
+                    "id": "ID.BE-2_smt",
+                    "name": "statement",
+                    "prose": "Die Bedeutung der Organisation als kritische Infrastruktur und ihre Position innerhalb des kritischen Sektors ist identifiziert und kommuniziert."
+                  }
+                ]
+              },
+              {
+                "id": "ID.BE-3",
+                "title": "ID.BE-3",
+                "parts": [
+                  {
+                    "id": "ID.BE-3_smt",
+                    "name": "statement",
+                    "prose": "Die Ziele, Aufgaben und Aktivitäten innerhalb der Organisation sind bewertet und priorisiert."
+                  }
+                ]
+              },
+              {
+                "id": "ID.BE-4",
+                "title": "ID.BE-4",
+                "parts": [
+                  {
+                    "id": "ID.BE-4_smt",
+                    "name": "statement",
+                    "prose": "Abhängigkeiten und kritische Funktionen für die Bereitstellung kritischer Dienste sind festgelegt."
+                  }
+                ]
+              },
+              {
+                "id": "ID.BE-5",
+                "title": "ID.BE-5",
+                "parts": [
+                  {
+                    "id": "ID.BE-5_smt",
+                    "name": "statement",
+                    "prose": "Für alle Betriebszustände (z. B. unter Zwang/Angriff, während der Wiederherstellung, im Normalbetrieb) sind die Anforderungen an die Widerstandsfähigkeit zur Unterstützung der Erbringung kritischer Dienste festgelegt."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "ID.GV",
+            "title": "Vorgaben (Governance)",
+            "parts": [
+              {
+                "id": "ID.GV_ovw",
+                "name": "overview",
+                "prose": "Die Governance regelt Zuständigkeiten, überwacht und stellt sicher, dass regulatorische, rechtliche und operationelle Anforderungen aus dem Geschäftsumfeld eingehalten werden."
+              },
+              {
+                "id": "ID.GV_refs",
+                "name": "references",
+                "parts": [
+                  {
+                    "id": "ID.GV_ref-1",
+                    "name": "reference",
+                    "title": "COBIT 5",
+                    "prose": "APO01.03, EDM01.01, EDM01.02, APO13.02, MEA03.01, MEA03.04, DSS04.02"
+                  },
+                  {
+                    "id": "ID.GV_ref-2",
+                    "name": "reference",
+                    "title": "ISO 27001:2022",
+                    "prose": "A.5.1, A.5.19, A.5.30, A5.31, A.6.2, A.6.6, A.8.27, A.8.30 A15.1.1, Clause 6"
+                  },
+                  {
+                    "id": "ID.GV_ref-3",
+                    "name": "reference",
+                    "title": "NIST-SP-800-53 Rev. 5",
+                    "prose": "AC-1, AT-1, AU-1, CA-1, CM-1, CP-1, IA-1, IR-1, MA-1, MP-1, PE-1, PL-1, PM-1, PM-2, PS-1, PT-1, RA-1, SA-1, SC-1, SI-1, SR-1, PM-3, PM-7, PM-9, PM-10, PM-11, PM-28, PM-29, RA-1, RA-2, RA-3, SA-2, PS-7, PS-9"
+                  },
+                  {
+                    "id": "ID.GV_ref-4",
+                    "name": "reference",
+                    "title": "BSI 100-2",
+                    "prose": "M 2.192, M 2.193, M 2.336, B 1.16"
+                  }
+                ]
+              }
+            ],
+            "controls": [
+              {
+                "id": "ID.GV-1",
+                "title": "ID.GV-1",
+                "parts": [
+                  {
+                    "id": "ID.GV-1_smt",
+                    "name": "statement",
+                    "prose": "Vorgaben zur Informationssicherheit sind im Unternehmen festgelegt und kommuniziert."
+                  }
+                ]
+              },
+              {
+                "id": "ID.GV-2",
+                "title": "ID.GV-2",
+                "parts": [
+                  {
+                    "id": "ID.GV-2_smt",
+                    "name": "statement",
+                    "prose": "Rollen und Verantwortlichkeiten im Bereich der Informationssicherheit sind mit internen Rollen (z.B. aus dem Riskmanagement) sowie externen Partnern koordiniert."
+                  }
+                ]
+              },
+              {
+                "id": "ID.GV-3",
+                "title": "ID.GV-3",
+                "parts": [
+                  {
+                    "id": "ID.GV-3_smt",
+                    "name": "statement",
+                    "prose": "Stellen Sie sicher, dass Ihre Organisation alle gesetzlichen und regulatorischen Vorgaben im Bereich der Cybersecurity erfüllt, inkl. Vorgaben zum Datenschutz."
+                  }
+                ]
+              },
+              {
+                "id": "ID.GV-4",
+                "title": "ID.GV-4",
+                "parts": [
+                  {
+                    "id": "ID.GV-4_smt",
+                    "name": "statement",
+                    "prose": "Stellen Sie sicher, dass Cyberrisiken Teil des unternehmensweiten Risikomanagements sind."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "ID.RA",
+            "title": "Risikoanalyse (Risk Assessment)",
+            "parts": [
+              {
+                "id": "ID.RA_ovw",
+                "name": "overview",
+                "prose": "Die Organisation kennt die Auswirkungen von Cyber-Risiken auf die Geschäftstätigkeit, auf Betriebsmittel und Individuen, inklusive Reputationsrisiken."
+              },
+              {
+                "id": "ID.RA_refs",
+                "name": "references",
+                "parts": [
+                  {
+                    "id": "ID.RA_ref-1",
+                    "name": "reference",
+                    "title": "COBIT 5",
+                    "prose": "APO12.01, APO12.02, APO12.03, APO12.04, APO 12.05, APO 13.02, DSS04.02"
+                  },
+                  {
+                    "id": "ID.RA_ref-2",
+                    "name": "reference",
+                    "title": "ISA 62443-3:2013",
+                    "prose": "4.2.3, 4.2.3.9, 4.2.3.12"
+                  },
+                  {
+                    "id": "ID.RA_ref-3",
+                    "name": "reference",
+                    "title": "ISO 27001:2022",
+                    "prose": "A.5.37, A.5.6, A.5.7, A.6.1, A.8.12, A8.14, A.8.16, A,8.2, A.8.3, A.8.7, A.8.8, Clause 6.1.2, Clause 6.1.3, Clause 8, Clause 8.3, Clause 9.3"
+                  },
+                  {
+                    "id": "ID.RA_ref-4",
+                    "name": "reference",
+                    "title": "NIST-SP-800-53 Rev. 5",
+                    "prose": "CA-2, CA-5, CA-7, CA-8, CP-2, PM-4, PM-9, PM-11, PM-12, PM-15, PM-16, PM-28, RA-2, RA-3, RA-5, RA-7, RA-9, RA-10, SA-5, SA-11, SI-2, SI-4, SI-5"
+                  },
+                  {
+                    "id": "ID.RA_ref-5",
+                    "name": "reference",
+                    "title": "BSI 100-2",
+                    "prose": "M 2.35, M 2.199, M 2.546"
+                  }
+                ]
+              }
+            ],
+            "controls": [
+              {
+                "id": "ID.RA-1",
+                "title": "ID.RA-1",
+                "parts": [
+                  {
+                    "id": "ID.RA-1_smt",
+                    "name": "statement",
+                    "prose": "Identifizieren Sie die (technischen) Verwundbarkeiten Ihrer Betriebsmittel und dokumentieren Sie diese."
+                  }
+                ]
+              },
+              {
+                "id": "ID.RA-2",
+                "title": "ID.RA-2",
+                "parts": [
+                  {
+                    "id": "ID.RA-2_smt",
+                    "name": "statement",
+                    "prose": "Aktuelle Informationen über Cyber-Bedrohungen werden durch regelmässigen Austausch in Foren und Gremien erhalten."
+                  }
+                ]
+              },
+              {
+                "id": "ID.RA-3",
+                "title": "ID.RA-3",
+                "parts": [
+                  {
+                    "id": "ID.RA-3_smt",
+                    "name": "statement",
+                    "prose": "Identifizieren und dokumentieren Sie interne und externe Cyber-Bedrohungen."
+                  }
+                ]
+              },
+              {
+                "id": "ID.RA-4",
+                "title": "ID.RA-4",
+                "parts": [
+                  {
+                    "id": "ID.RA-4_smt",
+                    "name": "statement",
+                    "prose": "Identifizieren Sie mögliche Auswirkungen der Cyber-Bedrohungen auf die Geschäftstätigkeit und bewerten Sie ihre Eintretenswahrscheinlichkeit."
+                  }
+                ]
+              },
+              {
+                "id": "ID.RA-5",
+                "title": "ID.RA-5",
+                "parts": [
+                  {
+                    "id": "ID.RA-5_smt",
+                    "name": "statement",
+                    "prose": "Bewerten Sie die Risiken für Ihre Organisation, basierend auf den Bedrohungen, Verwundbarkeiten, Auswirkungen (auf die Geschäftstätigkeit) und Eintretenswahrscheinlichkeiten."
+                  }
+                ]
+              },
+              {
+                "id": "ID.RA-6",
+                "title": "ID.RA-6",
+                "parts": [
+                  {
+                    "id": "ID.RA-6_smt",
+                    "name": "statement",
+                    "prose": "Definieren Sie mögliche Sofortmassnahmen bei Eintritt eines Risikos und priorisieren Sie diese."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "ID.RM",
+            "title": "Risikomanagementstrategie (Risk Management Strategy)",
+            "parts": [
+              {
+                "id": "ID.RM_ovw",
+                "name": "overview",
+                "prose": "Legen Sie die Prioriäten, Einschränkungen und maximal tragbaren Risiken Ihrer Organisation fest. Beurteilen Sie Ihre operativen Risiken auf dieser Grundlage."
+              },
+              {
+                "id": "ID.RM_refs",
+                "name": "references",
+                "parts": [
+                  {
+                    "id": "ID.RM_ref-1",
+                    "name": "reference",
+                    "title": "COBIT 5",
+                    "prose": "APO12.04, APO12.05, APO13.02, BAI02.03, BAI04.02, APO12.06"
+                  },
+                  {
+                    "id": "ID.RM_ref-2",
+                    "name": "reference",
+                    "title": "ISA 62443-3:2013",
+                    "prose": "4.3.4.2, 4.3.2.6.5"
+                  },
+                  {
+                    "id": "ID.RM_ref-3",
+                    "name": "reference",
+                    "title": "ISO 27001:2022",
+                    "prose": "A.6.1, A.8.2, A.8.3, Clause 6.1.3, Clause 8.3, Clause 9.3"
+                  },
+                  {
+                    "id": "ID.RM_ref-4",
+                    "name": "reference",
+                    "title": "NIST-SP-800-53 Rev. 5",
+                    "prose": "PM-8, PM-9, PM-11, PM-28, RA-9"
+                  }
+                ]
+              }
+            ],
+            "controls": [
+              {
+                "id": "ID.RM-1",
+                "title": "ID.RM-1",
+                "parts": [
+                  {
+                    "id": "ID.RM-1_smt",
+                    "name": "statement",
+                    "prose": "Etablieren Sie Risikomanagementprozesse, bewirtschaften Sie diese aktiv und lassen Sie sich diesen von den beteiligten Personen/Anspruchsgruppen bestätigen."
+                  }
+                ]
+              },
+              {
+                "id": "ID.RM-2",
+                "title": "ID.RM-2",
+                "parts": [
+                  {
+                    "id": "ID.RM-2_smt",
+                    "name": "statement",
+                    "prose": "Definieren und kommunizieren Sie die maximal tragbaren Risiken Ihrer Organisation."
+                  }
+                ]
+              },
+              {
+                "id": "ID.RM-3",
+                "title": "ID.RM-3",
+                "parts": [
+                  {
+                    "id": "ID.RM-3_smt",
+                    "name": "statement",
+                    "prose": "Stellen Sie sicher, dass die maximal tragbaren Risiken unter Berücksichtigung der Bedeutung Ihrer Organisation als Betreiber einer kritischen Infrastruktur bewertet werden. Berücksichtigen Sie dazu auch die sektorspezifischen Risikoanalysen."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "ID.SC",
+            "title": "Lieferketten-Risikomanagement (Supply Chain Riskmanagement)",
+            "parts": [
+              {
+                "id": "ID.SC_ovw",
+                "name": "overview",
+                "prose": "Legen Sie die Prioritäten, Einschränkungen und maximalen Risiken fest, die Ihre Organisation in Zusammenhang mit Lieferantenrisiken zu tragen gewillt ist."
+              },
+              {
+                "id": "ID.SC_refs",
+                "name": "references",
+                "parts": [
+                  {
+                    "id": "ID.SC_ref-1",
+                    "name": "reference",
+                    "title": "COBIT 5",
+                    "prose": "APO10.01, APO10.02, APO10.04, APO10.05, APO12.01, APO12.02, APO12.03, APO12.04, APO12.05, APO12.06, APO13.02, BAI02.03, MEA01.01, MEA01.02, MEA01.03, MEA01.04, MEA01.05"
+                  },
+                  {
+                    "id": "ID.SC_ref-2",
+                    "name": "reference",
+                    "title": "ISA 62443-3:2013",
+                    "prose": "4.2.3.1, 4.2.3.2, 4.2.3.3, 4.2.3.4, 4.2.3.6, 4.2.3.8, 4.2.3.9, 4.2.3.10, 4.2.3.12, 4.2.3.13, 4.2.3.14, 4.3.2.6., 4.3.2.5.7, 4.3.4.5.11 7"
+                  },
+                  {
+                    "id": "ID.SC_ref-3",
+                    "name": "reference",
+                    "title": "ISO 27001:2022",
+                    "prose": "A.5.19, A.5.20, A.5.21, A.5.22, A.5.29, A.6.6, A.8.30, Clause 8.3"
+                  },
+                  {
+                    "id": "ID.SC_ref-4",
+                    "name": "reference",
+                    "title": "NIST-SP-800-53 Rev. 5",
+                    "prose": "AU-6, CA-2, CA-7, CP-2, CP-4, IR-3, IR-4, IR-8, IR-9, PS-7, PM-9, PM-30, RA-3, SA-4, SA-9, SA-11, SA-15, SR-1, SR-2, SR-3, SR-5, SR-6"
+                  },
+                  {
+                    "id": "ID.SC_ref-5",
+                    "name": "reference",
+                    "title": "BSI",
+                    "prose": "B 1.11, B 1.17, M 2.256, B 1.3"
+                  }
+                ]
+              }
+            ],
+            "controls": [
+              {
+                "id": "ID.SC-1",
+                "title": "ID.SC-1",
+                "parts": [
+                  {
+                    "id": "ID.SC-1_smt",
+                    "name": "statement",
+                    "prose": "Prozesse für das Risikomanagement in der Cyber-Supply-Chain sind identifiziert, etabliert, bewertet, verwaltet und von den organisatorischen Interessenvertretern vereinbart."
+                  }
+                ]
+              },
+              {
+                "id": "ID.SC-2",
+                "title": "ID.SC-2",
+                "parts": [
+                  {
+                    "id": "ID.SC-2_smt",
+                    "name": "statement",
+                    "prose": "Lieferanten und Dienstleister von Informationssystemen, Komponenten und Dienstleistungen werden identifiziert, nach Prioritäten geordnet und anhand eines Risikobewertungsprozesses für die Cyber-Lieferkette bewertet, siehe ID.SC-1."
+                  }
+                ]
+              },
+              {
+                "id": "ID.SC-3",
+                "title": "ID.SC-3",
+                "parts": [
+                  {
+                    "id": "ID.SC-3_smt",
+                    "name": "statement",
+                    "prose": "Verträge mit Lieferanten und Drittparteien verpflichten diese, Massnahmen, zur Erfüllung der Ziele des Cybersicherheitsprogramms und des Cyber-Lieferketten Risikomanagement Plans der Organisation umzusetzen und einzuhalten."
+                  }
+                ]
+              },
+              {
+                "id": "ID.SC-4",
+                "title": "ID.SC-4",
+                "parts": [
+                  {
+                    "id": "ID.SC-4_smt",
+                    "name": "statement",
+                    "prose": "Etablieren Sie ein Monitoring, um sicherzustellen, dass all Ihre Lieferanten und Dienstleister ihre Verpflichtungen gemäss den Vorgaben erfüllen. Lassen Sie sich dies regelmässig in Audit-Berichten oder technische Prüfergebnissen bestätigen."
+                  }
+                ]
+              },
+              {
+                "id": "ID.SC-5",
+                "title": "ID.SC-5",
+                "parts": [
+                  {
+                    "id": "ID.SC-5_smt",
+                    "name": "statement",
+                    "prose": "Definieren Sie mit Ihren Lieferanten und Dienstleistern Reaktions- und Widerherstellungsprozesse nach Cybersecurity-Vorfällen. Testen Sie diese Prozesse in Übungen."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "PR",
+        "title": "Schützen (Protect)",
+        "groups": [
+          {
+            "id": "PR.AC",
+            "title": "Zugriffsmanagement und -steuerung (Access Control)",
+            "parts": [
+              {
+                "id": "PR.AC_ovw",
+                "name": "overview",
+                "prose": "Stellen Sie sicher, dass der physische und logische Zugriff auf IKT-Betriebsmittel und -Anlagen nur für autorisierte Personen, Prozesse und Geräte möglich ist, und dass der Zugriff nur für zulässige Aktivitäten möglich ist."
+              },
+              {
+                "id": "PR.AC_refs",
+                "name": "references",
+                "parts": [
+                  {
+                    "id": "PR.AC_ref-1",
+                    "name": "reference",
+                    "title": "COBIT 5",
+                    "prose": "DSS05.04, DSS06.03, DSS01.04, DSS05.05, APO13.01, DSS01.04, DSS05.03, DSS05.04, DSS05.05, DSS05.07, DSS06.03, BAI08.03"
+                  },
+                  {
+                    "id": "PR.AC_ref-2",
+                    "name": "reference",
+                    "title": "ISA 62443-3:2013",
+                    "prose": "SR 1.1, SR 1.2, SR 1.3, SR 1.4, SR 1.5, SR 1.7, SR 1.8, SR 1.9, SR 1.13, SR 2.1, SR 2.6, SR 3.1, SR 3.8, SR 2.2, SR 2.3"
+                  },
+                  {
+                    "id": "PR.AC_ref-3",
+                    "name": "reference",
+                    "title": "ISO 27001:2022",
+                    "prose": "A.5.14, A.5.15, A.5.16, A.5.17, A.5.18, A.5.21,A.5.22, A.5.23, A.5.3, A.5.34, A.6.1, A.6.7, A.7.1, A.7.2. A.7.3, A.7.4, A.7.5, A.7.6, A.7.9, A.8.1, A.8.5, A.8.11, A.15, A.8.16, A.8.18, A.8.2, A.8.3, A.8.5, A.8.20, A.8.22, A.8.27, A.8.31"
+                  },
+                  {
+                    "id": "PR.AC_ref-4",
+                    "name": "reference",
+                    "title": "NIST-SP-800-53 Rev. 5",
+                    "prose": "AC-1, AC-2, AC-3, AC-4, AC-5, AC-6, AC-10, AC-14, AC-16, AC-17, AC-19, AC-20, AC-24, SC-15, IA-1, IA-2, IA-3, IA-4, IA-5, IA-7, IA-8, IA-9, IA-10, IA-11, IA-12, PE-1, PE-2, PE-3, PE-4, PE-5, PE-6, PE-8, PE-9, SC-7, SC-10, SC-20, PS-3"
+                  },
+                  {
+                    "id": "PR.AC_ref-5",
+                    "name": "reference",
+                    "title": "BSI",
+                    "prose": "M 2.30, M 2.220, M 2.11, M 4.15, M 1.79, M 2.17, B 2.2, B 2.12, B 5.8, B 4.1, M 2.393, M 2.5, B 1.18, M 2.220, M 2.8, M 4.135, B 4.1, M 5.77, M 2.393, M 2.5, M 3.33, M 2.31,"
+                  }
+                ]
+              }
+            ],
+            "controls": [
+              {
+                "id": "PR.AC-1",
+                "title": "PR.AC-1",
+                "parts": [
+                  {
+                    "id": "PR.AC-1_smt",
+                    "name": "statement",
+                    "prose": "Etablieren Sie einen klar definierten Prozess zur Erteilung und Verwaltung von Berechtigungen und Zugangsdaten für Benutzer, Geräte und Prozesse."
+                  }
+                ]
+              },
+              {
+                "id": "PR.AC-2",
+                "title": "PR.AC-2",
+                "parts": [
+                  {
+                    "id": "PR.AC-2_smt",
+                    "name": "statement",
+                    "prose": "Stellen Sie sicher, dass nur autorisierte Personen physischen Zugriff auf die IKT-Betriebsmittel haben. Sorgen Sie mit (baulichen) Massnahmen dafür, dass die IKT-Betriebsmittel vor unautorisiertem physischem Zugriff geschützt sind."
+                  }
+                ]
+              },
+              {
+                "id": "PR.AC-3",
+                "title": "PR.AC-3",
+                "parts": [
+                  {
+                    "id": "PR.AC-3_smt",
+                    "name": "statement",
+                    "prose": "Etablieren Sie Prozesse zur Verwaltung der Fernzugriffe."
+                  }
+                ]
+              },
+              {
+                "id": "PR.AC-4",
+                "title": "PR.AC-4",
+                "parts": [
+                  {
+                    "id": "PR.AC-4_smt",
+                    "name": "statement",
+                    "prose": "Definieren sie Zugriffsberechtigungen und Autorisierungen unter Berücksichtigung der Grundsätze der geringsten Rechte und der Aufgabentrennung."
+                  }
+                ]
+              },
+              {
+                "id": "PR.AC-5",
+                "title": "PR.AC-5",
+                "parts": [
+                  {
+                    "id": "PR.AC-5_smt",
+                    "name": "statement",
+                    "prose": "Stellen Sie sicher, dass die Integrität Ihres Netzwerks geschützt ist. Segregieren Sie ihr Netzwerk logisch und physisch, wo notwendig und sinnvoll."
+                  }
+                ]
+              },
+              {
+                "id": "PR.AC-6",
+                "title": "PR.AC-6",
+                "parts": [
+                  {
+                    "id": "PR.AC-6_smt",
+                    "name": "statement",
+                    "prose": "Stellen Sie sicher, dass digitale Identitäten eindeutig verifizierten Personen oder Prozessen zugeordnet sind."
+                  }
+                ]
+              },
+              {
+                "id": "PR.AC-7",
+                "title": "PR.AC-7",
+                "parts": [
+                  {
+                    "id": "PR.AC-7_smt",
+                    "name": "statement",
+                    "prose": "Die Authentifizierung von Benutzern, Geräten und anderen Vermögenswerten (z. B. Ein-Faktor- oder Mehr-Faktor-Authentifizierung) erfolgt entsprechend dem Risiko der Transaktion (z. B. Sicherheits- und Datenschutzrisiken für Einzelpersonen und andere Unternehmensrisiken)."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PR.AT",
+            "title": "Sensibilisierung und Ausbildung",
+            "parts": [
+              {
+                "id": "PR.AT_ovw",
+                "name": "overview",
+                "prose": "Stellen Sie sicher, dass Ihre Mitarbeitenden und externen Partner regelmässig bezüglich aller Belange der Cybersecurity angemessen geschult und ausgebildet werden. Stellen Sie sicher, dass Ihre Mitarbeitenden und externen Partner ihre sicherheitsrelevanten Aufgaben gemäss den zugehörigen Vorgaben und Prozessen ausführen."
+              },
+              {
+                "id": "PR.AT_refs",
+                "name": "references",
+                "parts": [
+                  {
+                    "id": "PR.AT_ref-1",
+                    "name": "reference",
+                    "title": "COBIT 5",
+                    "prose": "APO07.03, BAI05.07, APO07.02, DSS06.03, APO07.03, APO10.04, APO10.05"
+                  },
+                  {
+                    "id": "PR.AT_ref-2",
+                    "name": "reference",
+                    "title": "ISA 62443-3:2013",
+                    "prose": "4.3.2.4.2, 4.3.2.4.3"
+                  },
+                  {
+                    "id": "PR.AT_ref-3",
+                    "name": "reference",
+                    "title": "ISO 27001:2022",
+                    "prose": "A.5.19, A.5.2, A.5.4, A.6.2, A.6.3, A.6.6, A. 7.2, A.7.3, A.7.6, A.8.18, A.8.2, A.8.3, A.8.30, Clause 5.1, Clause 5.3"
+                  },
+                  {
+                    "id": "PR.AT_ref-4",
+                    "name": "reference",
+                    "title": "NIST-SP-800-53 Rev. 5",
+                    "prose": "AT-2, AT-3, CP-3, IR-2, PM-13, PM-14, PS-7, SA-9"
+                  },
+                  {
+                    "id": "PR.AT_ref-5",
+                    "name": "reference",
+                    "title": "BSI",
+                    "prose": "M 2.193, B 1.13"
+                  }
+                ]
+              }
+            ],
+            "controls": [
+              {
+                "id": "PR.AT-1",
+                "title": "PR.AT-1",
+                "parts": [
+                  {
+                    "id": "PR.AT-1_smt",
+                    "name": "statement",
+                    "prose": "Stellen Sie sicher, dass alle Mitarbeitenden bezüglich Cybersecurity informiert und geschult sind."
+                  }
+                ]
+              },
+              {
+                "id": "PR.AT-2",
+                "title": "PR.AT-2",
+                "parts": [
+                  {
+                    "id": "PR.AT-2_smt",
+                    "name": "statement",
+                    "prose": "Stellen Sie sicher, dass Anwender mit höheren Berechtigungsstufen sich ihrer Rolle und Verantwortung besonders bewusst sind."
+                  }
+                ]
+              },
+              {
+                "id": "PR.AT-3",
+                "title": "PR.AT-3",
+                "parts": [
+                  {
+                    "id": "PR.AT-3_smt",
+                    "name": "statement",
+                    "prose": "Stellen Sie sicher, dass sich alle beteiligten Akteure ausserhalb Ihres Unternehmens (Lieferanten, Kunden, Partner) ihrer Rolle und Verantwortung bewusst sind."
+                  }
+                ]
+              },
+              {
+                "id": "PR.AT-4",
+                "title": "PR.AT-4",
+                "parts": [
+                  {
+                    "id": "PR.AT-4_smt",
+                    "name": "statement",
+                    "prose": "Stellen Sie sicher, dass sich alle Führungskräfte ihrer besonderen Rolle und Verantwortung bewusst sind."
+                  }
+                ]
+              },
+              {
+                "id": "PR.AT-5",
+                "title": "PR.AT-5",
+                "parts": [
+                  {
+                    "id": "PR.AT-5_smt",
+                    "name": "statement",
+                    "prose": "Stellen Sie sicher, dass die Verantwortlichen für physische Sicherheit und Informationssicherheit sich ihrer besonderen Rolle und Verantwortung bewusst sind."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PR.DS",
+            "title": "Datensicherheit (Data Security)",
+            "parts": [
+              {
+                "id": "PR.DS_ovw",
+                "name": "overview",
+                "prose": "Stellen Sie sicher, dass Informationen, Daten und Datenträger so gemanaged werden, dass die Vertraulichkeit, Integrität und Verfügbarkeit der Daten gemäss der Risikostrategie der Organisation geschützt werden."
+              },
+              {
+                "id": "PR.DS_refs",
+                "name": "references",
+                "parts": [
+                  {
+                    "id": "PR.DS_ref-1",
+                    "name": "reference",
+                    "title": "COBIT 5",
+                    "prose": "APO01.06, BAI02.01, BAI06.01, DSS06.06, BAI09.03, APO13.01, BAI07.04, BAI03.05.4"
+                  },
+                  {
+                    "id": "PR.DS_ref-2",
+                    "name": "reference",
+                    "title": "ISA 62443-3:2013",
+                    "prose": "SR 3.4, SR 4.1, SR 3.1, SR 3.8, SR 4.1, SR 4.2, SR 7.1, SR 7.2, SR 5.2"
+                  },
+                  {
+                    "id": "PR.DS_ref-3",
+                    "name": "reference",
+                    "title": "ISO 27001:2022",
+                    "prose": "A.5.7, A.5.10, A.5.13, A.5.14, A.5.15, A.5.23, A.5.24, A.5.29, A.5.33, A.5.34, A.6.1, A.6.2, A.6.5, A.6.6, A.7.5, A.7.8, A.7.9, A.7.10, A.7.14, A.8.1, A.8.11, A.8.12, A.8.13, A.8.14, A.8.16, A.8.18, A.8.19, A.8.2, A.8.20, A.8.22, A.8.23, A.8.24, A.8.26, A.8.28, A.8.29, A.8.31, A.8.34, A.8.3, A.8.4, A.8.6, A.8.7, A.8.8,"
+                  },
+                  {
+                    "id": "PR.DS_ref-4",
+                    "name": "reference",
+                    "title": "NIST-SP-800-53 Rev. 5",
+                    "prose": "AC-4, AC-5, AC-6, AU-4, AU-13, CM-2, CM-8, MP-2, MP-3, MP-4, MP-5, MP-6, MP-7, MP-8, CP-2, PE-11, PE-16, PE-19, PE-20, PS-6, SA, 10, SC-5, SC-7, SC-8, SC-11, SC-28, SI-4, SI-7, SI-10"
+                  },
+                  {
+                    "id": "PR.DS_ref-5",
+                    "name": "reference",
+                    "title": "BSI",
+                    "prose": "M 2.217, B 4.1, M 2.393, B 5.3, B 5.4, B 5.21, B 5.24, B 1.7, M 2.3, B 1.15, M 5.23, M 3.33, M 2.226, M 3.2, M 3.6, B 1.18, M 2.220, M 2.8, M 4.135, M 4.494, M 5.77, M 2.393, B 5.3, M 3.55, B 5.4, B 5.21, B 5.24, B 1.7, B 1.6, B 1.9, B 5.4, B 5.21, B 5.24, M 2.62, M 2.4"
+                  }
+                ]
+              }
+            ],
+            "controls": [
+              {
+                "id": "PR.DS-1",
+                "title": "PR.DS-1",
+                "parts": [
+                  {
+                    "id": "PR.DS-1_smt",
+                    "name": "statement",
+                    "prose": "Stellen Sie sicher, dass gespeicherte Daten geschützt sind (vor Verletzungen der Vertraulichkeit, Integrität und Verfügbarkeit)."
+                  }
+                ]
+              },
+              {
+                "id": "PR.DS-2",
+                "title": "PR.DS-2",
+                "parts": [
+                  {
+                    "id": "PR.DS-2_smt",
+                    "name": "statement",
+                    "prose": "Stellen Sie sicher, dass Daten während der Übertragung (vor Verletzungen der Vertraulichkeit, Integrität und Verfügbarkeit) geschützt sind."
+                  }
+                ]
+              },
+              {
+                "id": "PR.DS-3",
+                "title": "PR.DS-3",
+                "parts": [
+                  {
+                    "id": "PR.DS-3_smt",
+                    "name": "statement",
+                    "prose": "Stellen Sie sicher, dass für Ihre IKT-Betriebsmittel ein formaler Prozess etabliert ist, welcher die Daten bei Entfernung, Verschiebung oder Ersatz der Betriebsmittel schützt."
+                  }
+                ]
+              },
+              {
+                "id": "PR.DS-4",
+                "title": "PR.DS-4",
+                "parts": [
+                  {
+                    "id": "PR.DS-4_smt",
+                    "name": "statement",
+                    "prose": "Stellen Sie sicher, dass Ihre IKT-Betriebsmittel bezüglich der Verfügbarkeit der Daten über ausreichende Kapazitätsreserven verfügen."
+                  }
+                ]
+              },
+              {
+                "id": "PR.DS-5",
+                "title": "PR.DS-5",
+                "parts": [
+                  {
+                    "id": "PR.DS-5_smt",
+                    "name": "statement",
+                    "prose": "Stellen Sie sicher, dass adäquate Massnahmen gegen den Abfluss von Daten (Datenlecks) implementiert sind."
+                  }
+                ]
+              },
+              {
+                "id": "PR.DS-6",
+                "title": "PR.DS-6",
+                "parts": [
+                  {
+                    "id": "PR.DS-6_smt",
+                    "name": "statement",
+                    "prose": "Etablieren Sie einen Prozess, um Firmware, Betriebssysteme, Anwendungssoftware und Daten hinsichtlich ihrer Integrität zu verifizieren."
+                  }
+                ]
+              },
+              {
+                "id": "PR.DS-7",
+                "title": "PR.DS-7",
+                "parts": [
+                  {
+                    "id": "PR.DS-7_smt",
+                    "name": "statement",
+                    "prose": "Stellen Sie eine IT-Umgebung für das Entwickeln und Testen zur Verfügung, welche komplett unabhängig von den produktiven Systemen ist."
+                  }
+                ]
+              },
+              {
+                "id": "PR.DS-8",
+                "title": "PR.DS-8",
+                "parts": [
+                  {
+                    "id": "PR.DS-8_smt",
+                    "name": "statement",
+                    "prose": "Etablieren Sie einen Prozess, um die eingesetzte Hardware hinsichtlich ihrer Integrität zu verifizieren."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PR.IP",
+            "title": "Informationsschutzrichtlinien (Information Protection Processes and Procedures)",
+            "parts": [
+              {
+                "id": "PR.IP_ovw",
+                "name": "overview",
+                "prose": "Erstellen Sie Richtlinien zum Schutz von Informationssystemen und Betriebsmitteln. Nutzen Sie diese Richtlinien, um die Informationssysteme und Betriebsmittel zu schützen."
+              },
+              {
+                "id": "PR.IP_refs",
+                "name": "references",
+                "parts": [
+                  {
+                    "id": "PR.IP_ref-1",
+                    "name": "reference",
+                    "title": "COBIT 5",
+                    "prose": "BAI10.01, BAI10.02, BAI10.03, BAI10.05, APO13.01, BAI06.01, BAI01.06, APO13.01, DSS01.04, DSS05.05, BAI09.03, APO11.06, DSS04.05, DSS04.03, APO07.01, APO07.02, APO07.03, APO07.04, APO07.05"
+                  },
+                  {
+                    "id": "PR.IP_ref-2",
+                    "name": "reference",
+                    "title": "ISA 62443-3:2013",
+                    "prose": "SR 7.6"
+                  },
+                  {
+                    "id": "PR.IP_ref-3",
+                    "name": "reference",
+                    "title": "ISO 27001:2022",
+                    "prose": "A.5.10, A.5.11, A. 5.19, A.5.24, A.5.26, A.5.27, A.5.29, A.5.30, A.5.31, A.5.33, A. 5.35, A.5.36, A.5.37, A.5.5, A.5.6, A.5.7, A.6.1, A.6.2, A.6.4, A.6.5, A.6.6, A.6.8, A.7.10, A.7.11, A.7.12, A.7.13, A.7.14, A.7.5, A.7.8, A.5.8, A. 8.1, A.8.13, A.8.19, A.8.25, A.8.27, A.8.29, A.8.32, A.8.7, A.8.8, A.8.9, A.8.13, Clause 9, Clause 10"
+                  },
+                  {
+                    "id": "PR.IP_ref-4",
+                    "name": "reference",
+                    "title": "NIST-SP-800-53 Rev. 5",
+                    "prose": "AC-21, CA-2, CA-7, CA-8, CM-1, CM-2, CM-3, CM-4, CM-5, CM-6, CM-7, CM-9, CP-1, CP-2, CP-4, CP-6, CP-7, CP-9, CP-10, IR-1, IR-3, IR-7, IR-8, IR-9, MP-6, PE-1, PL-2, PM-6, PM-14, PS-1, PS-2, PS-3, PS-4, PS-5, PS-6, PS-7, PS-8, RA-1, RA-3, RA-5, SA-3, SA-4, SA-8, SA-10, SA-11, SA-21, SI-2, SI-4, SR-12"
+                  },
+                  {
+                    "id": "PR.IP_ref-5",
+                    "name": "reference",
+                    "title": "BSI",
+                    "prose": "B 1.4, B 1.3, M 2.217, B 1.14, B 1.9, M 2.62, B 5.27, M 4.78, M 2.9, B 1.0, M 2.80, M 2.546, B 5.27, B 5.21, B 5.24"
+                  }
+                ]
+              }
+            ],
+            "controls": [
+              {
+                "id": "PR.IP-1",
+                "title": "PR.IP-1",
+                "parts": [
+                  {
+                    "id": "PR.IP-1_smt",
+                    "name": "statement",
+                    "prose": "Erstellen Sie eine Standardkonfiguration für die Informations- und Kommunikationsinfrastruktur sowie für die industriellen Kontrollsysteme. Stellen Sie sicher, dass diese Standardkonfiguration typische Security-Prinzipien (z.B. N-1-Redundanz, Minimalkonfiguration etc.) einhält."
+                  }
+                ]
+              },
+              {
+                "id": "PR.IP-2",
+                "title": "PR.IP-2",
+                "parts": [
+                  {
+                    "id": "PR.IP-2_smt",
+                    "name": "statement",
+                    "prose": "Etablieren Sie einen Lebenszyklus-Prozess für den Einsatz von IKT-Betriebsmitteln."
+                  }
+                ]
+              },
+              {
+                "id": "PR.IP-3",
+                "title": "PR.IP-3",
+                "parts": [
+                  {
+                    "id": "PR.IP-3_smt",
+                    "name": "statement",
+                    "prose": "Etablieren Sie einen Prozess zur Kontrolle von Konfigurationsänderungen."
+                  }
+                ]
+              },
+              {
+                "id": "PR.IP-4",
+                "title": "PR.IP-4",
+                "parts": [
+                  {
+                    "id": "PR.IP-4_smt",
+                    "name": "statement",
+                    "prose": "Stellen Sie sicher, dass Sicherungen (Backups) Ihrer Informationen regelmässig durchgeführt, bewirtschaftet und getestet werden (Rückspielbarkeit der Backups testen)."
+                  }
+                ]
+              },
+              {
+                "id": "PR.IP-5",
+                "title": "PR.IP-5",
+                "parts": [
+                  {
+                    "id": "PR.IP-5_smt",
+                    "name": "statement",
+                    "prose": "Stellen Sie sicher, dass Sie alle (regulatorischen) Vorgaben und Richtlinien hinsichtlich den physischen Betriebsmitteln erfüllen."
+                  }
+                ]
+              },
+              {
+                "id": "PR.IP-6",
+                "title": "PR.IP-6",
+                "parts": [
+                  {
+                    "id": "PR.IP-6_smt",
+                    "name": "statement",
+                    "prose": "Stellen Sie sicher, dass Daten gemäss den Vorgaben vernichtet werden."
+                  }
+                ]
+              },
+              {
+                "id": "PR.IP-7",
+                "title": "PR.IP-7",
+                "parts": [
+                  {
+                    "id": "PR.IP-7_smt",
+                    "name": "statement",
+                    "prose": "Stellen Sie sicher, dass Ihre Prozesse zur Informationssicherheit kontinuierlich weiterentwickelt und verbessert werden."
+                  }
+                ]
+              },
+              {
+                "id": "PR.IP-8",
+                "title": "PR.IP-8",
+                "parts": [
+                  {
+                    "id": "PR.IP-8_smt",
+                    "name": "statement",
+                    "prose": "Tauschen Sie sich bezüglich der Effektivität verschiedener Schutztechnologien mit Ihren Partnern aus."
+                  }
+                ]
+              },
+              {
+                "id": "PR.IP-9",
+                "title": "PR.IP-9",
+                "parts": [
+                  {
+                    "id": "PR.IP-9_smt",
+                    "name": "statement",
+                    "prose": "Etablieren Sie Prozesse zur Reaktion auf eingetretene Cyber-Vorfälle (Incident Response-Planning, Business Continuity Management, Incident Recovery, Disaster Recovery)."
+                  }
+                ]
+              },
+              {
+                "id": "PR.IP-10",
+                "title": "PR.IP-10",
+                "parts": [
+                  {
+                    "id": "PR.IP-10_smt",
+                    "name": "statement",
+                    "prose": "Testen Sie die Reaktions- und Wiederherstellungspläne."
+                  }
+                ]
+              },
+              {
+                "id": "PR.IP-11",
+                "title": "PR.IP-11",
+                "parts": [
+                  {
+                    "id": "PR.IP-11_smt",
+                    "name": "statement",
+                    "prose": "Etablieren Sie Aspekte der Cybersecurity bereits in den Personalrekrutierungsprozess (z.B. durch die Etablierung von Background-Checks/Personensicherheitsprüfungen)."
+                  }
+                ]
+              },
+              {
+                "id": "PR.IP-12",
+                "title": "PR.IP-12",
+                "parts": [
+                  {
+                    "id": "PR.IP-12_smt",
+                    "name": "statement",
+                    "prose": "Entwickeln und implementieren Sie einen Prozess zum Umgang mit erkannten Schwachstellen."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PR.MA",
+            "title": "Unterhalt (Maintenance)",
+            "parts": [
+              {
+                "id": "PR.MA_ovw",
+                "name": "overview",
+                "prose": "Stellen Sie sicher, dass Unterhalts- und Reparaturarbeiten an Komponenten des IKT-Systems und/oder des ICS gemäss den geltenden Richtlinien und Prozessen durchgeführt werden."
+              },
+              {
+                "id": "PR.MA_refs",
+                "name": "references",
+                "parts": [
+                  {
+                    "id": "PR.MA_ref-1",
+                    "name": "reference",
+                    "title": "COBIT 5",
+                    "prose": "BAI09.03, DSS05.04, APO11.04, DSS05.02, APO13.01"
+                  },
+                  {
+                    "id": "PR.MA_ref-2",
+                    "name": "reference",
+                    "title": "ISO 27001:2022",
+                    "prose": "A.5.14, A.5.15, A.5.19, A.5.22, A.6.7, A.7.13, A.8.2, A.8.9, A.8.15, A.8.16"
+                  },
+                  {
+                    "id": "PR.MA_ref-3",
+                    "name": "reference",
+                    "title": "NIST-SP-800-53 Rev. 5",
+                    "prose": "MA-1, MA-2, MA-3, MA-4, MA-5, MA-6"
+                  },
+                  {
+                    "id": "PR.MA_ref-4",
+                    "name": "reference",
+                    "title": "BSI",
+                    "prose": "M 2.17, M 2.4, M 2.218, M 2.4, B 1.11, B 1.17, M 2.256"
+                  }
+                ]
+              }
+            ],
+            "controls": [
+              {
+                "id": "PR.MA-1",
+                "title": "PR.MA-1",
+                "parts": [
+                  {
+                    "id": "PR.MA-1_smt",
+                    "name": "statement",
+                    "prose": "Stellen Sie sicher, dass der Betrieb, die Wartung und allfällige Reparaturen an den Betriebsmitteln aufgezeichnet und dokumentiert werden (Logging). Stellen Sie sicher, dass diese zeitnah durchgeführt werden und nur unter Einsatz von geprüften und freigegebenen Mitteln erfolgen."
+                  }
+                ]
+              },
+              {
+                "id": "PR.MA-2",
+                "title": "PR.MA-2",
+                "parts": [
+                  {
+                    "id": "PR.MA-2_smt",
+                    "name": "statement",
+                    "prose": "Stellen Sie sicher, dass Unterhaltsarbeiten an Ihren Systemen, die über Fernzugriffe erfolgen, aufgezeichnet und dokumentiert werden. Stellen Sie sicher, dass kein unautorisierter Zugriff möglich ist."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PR.PT",
+            "title": "Einsatz von Schutztechnologie (Protective Technology)",
+            "parts": [
+              {
+                "id": "PR.PT_ovw",
+                "name": "overview",
+                "prose": "Installieren Sie technische Security-Lösungen, um die Sicherheit und Resilienz Ihrer IKT-Systeme und Ihrer Daten gemäss den Vorgaben und Prozessen zu garantieren."
+              },
+              {
+                "id": "PR.PT_refs",
+                "name": "references",
+                "parts": [
+                  {
+                    "id": "PR.PT_ref-1",
+                    "name": "reference",
+                    "title": "COBIT 5",
+                    "prose": "APO11.04, DSS05.02, APO13.01, BAI04.01, BAI04.02, BAI04.03, BAI04.04, BAI04.05, DSS01.05"
+                  },
+                  {
+                    "id": "PR.PT_ref-2",
+                    "name": "reference",
+                    "title": "ISA 62443-3:2013",
+                    "prose": "SR 2.3, SR 2.8, SR 2.9, SR 2.10, SR 2.11, SR 2.12, SR 1.1, SR 1.2, SR 1.3, SR 1.4, SR 1.5, SR 1.6, SR 1.7, SR 1.8, SR 1.9, SR 1.10, SR 1.11, SR 1.12, SR 1.13, SR 2.1, SR 2.2, SR 2.4, SR 2.5, SR 2.6, SR 2.7, SR 3.1, SR 3.5, SR 3.8, SR 4.1, SR 4.3, SR 5.1, SR 5.2, SR 5.3, SR 7.1, SR 7.2, SR 7.6"
+                  },
+                  {
+                    "id": "PR.PT_ref-3",
+                    "name": "reference",
+                    "title": "ISO 27001:2022",
+                    "prose": "A.5.14, A.5.15, A.5.18, A.5.29, A.5.30, A.5.34, A.5.37, A.8.11, A.8.13, A.8.14, A.8.15, A.8.16, A.8.20, A.8.21, A.8.22, A.8.2, A.8.3, A.8.34, A.8.5, A.8.6, A.8.9, A.9.2, A.5.10, A.6.7, A.7.10, A.7.14, A.8.13, A.8.24"
+                  },
+                  {
+                    "id": "PR.PT_ref-4",
+                    "name": "reference",
+                    "title": "NIST-SP-800-53 Rev. 5",
+                    "prose": "AC-3, AC-4, AC-17, AC-18, AU-1, AU-2, AU-3, AU-6, AU-7, AU-12, AU-13, AU-14, AU-16, CM-7, CP-7, CP-8, CP-11, CP-12, CP-13, MP-1, MP-2, MP-3, MP-4, MP-5, MP-7, MP-8, PE-11, PL-8, SC-6, SC-7, SC-19, SC-20, SC-21, SC-22, SC-23, SC-24, SC-25, SC-29, SC-32, SC-36, SC-37, SC-38, SC-39, SC-40, SC-41, SC-43"
+                  },
+                  {
+                    "id": "PR.PT_ref-5",
+                    "name": "reference",
+                    "title": "BSI",
+                    "prose": "B 5.22, M 2.500, M 2.220, M 2.64, M 4.227, M 2.64, B 1.18, B 4.1, M 2.393, B 1.3, B 2.4, B 2.9"
+                  }
+                ]
+              }
+            ],
+            "controls": [
+              {
+                "id": "PR.PT-1",
+                "title": "PR.PT-1",
+                "parts": [
+                  {
+                    "id": "PR.PT-1_smt",
+                    "name": "statement",
+                    "prose": "Definieren Sie Vorgaben zu Audits und Log-Aufzeichnungen. Erstellen und prüfen Sie die regelmässigen Logs gemäss den Vorgaben und Richtlinien."
+                  }
+                ]
+              },
+              {
+                "id": "PR.PT-2",
+                "title": "PR.PT-2",
+                "parts": [
+                  {
+                    "id": "PR.PT-2_smt",
+                    "name": "statement",
+                    "prose": "Stellen Sie sicher, dass Wechseldatenträger geschützt sind, und dass sie nur gemäss den Richtlinien eingesetzt werden."
+                  }
+                ]
+              },
+              {
+                "id": "PR.PT-3",
+                "title": "PR.PT-3",
+                "parts": [
+                  {
+                    "id": "PR.PT-3_smt",
+                    "name": "statement",
+                    "prose": "Stellen Sie sicher, dass Ihr System so konfiguriert ist, dass jederzeit eine Minimalfunktionalität gewährleistet wird."
+                  }
+                ]
+              },
+              {
+                "id": "PR.PT-4",
+                "title": "PR.PT-4",
+                "parts": [
+                  {
+                    "id": "PR.PT-4_smt",
+                    "name": "statement",
+                    "prose": "Stellen Sie sicher, dass Ihre Kommunikations- und Steuernetzwerke geschützt sind."
+                  }
+                ]
+              },
+              {
+                "id": "PR.PT-5",
+                "title": "PR.PT-5",
+                "parts": [
+                  {
+                    "id": "PR.PT-5_smt",
+                    "name": "statement",
+                    "prose": "Stellen sie sicher, dass Mechanismen (z.B. Ausfallsicherheit, Lastenausgleich, Hot-Swap) implementiert sind, um die Anforderungen an die Ausfallsicherheit in normalen und ungünstigen Situationen zu erfüllen."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "DE",
+        "title": "Erkennen (Detect)",
+        "groups": [
+          {
+            "id": "DE.AE",
+            "title": "Auffälligkeiten und Vorfälle (Anomalies and Events)",
+            "parts": [
+              {
+                "id": "DE.AE_ovw",
+                "name": "overview",
+                "prose": "Stellen Sie sicher, dass Auffälligkeiten (abnormes Verhalten) und sicherheitsrelevante Ereignisse zeitgerecht erkannt werden und potenzielle Auswirkungen des Vorfalls verstanden werden."
+              },
+              {
+                "id": "DE.AE_refs",
+                "name": "references",
+                "parts": [
+                  {
+                    "id": "DE.AE_ref-1",
+                    "name": "reference",
+                    "title": "COBIT 5",
+                    "prose": "DSS03.01, APO12.06"
+                  },
+                  {
+                    "id": "DE.AE_ref-2",
+                    "name": "reference",
+                    "title": "ISA 62443-3:2013",
+                    "prose": "SR 2.8, SR 2.9, SR 2.10, SR 2.11, SR 2.12, SR 3.9, SR 6.1, SR 6.2"
+                  },
+                  {
+                    "id": "DE.AE_ref-3",
+                    "name": "reference",
+                    "title": "ISO 27001:2022",
+                    "prose": "A.5.24, A.5.25, A.5.27, A.5.28, A.5.37, A.8.1, A.8.12, A.8.15, A.8.16, A.8.20, A.8.21, A.8.7, A.8.8"
+                  },
+                  {
+                    "id": "DE.AE_ref-4",
+                    "name": "reference",
+                    "title": "NIST-SP-800-53 Rev. 5",
+                    "prose": "AC-4, AU-6, CA-3, CA-7, CM-2, CP-2, SI-4, AU-6, IR-4, IR-5, IR-8, SC-16, SI-4, RA-3, RA-5,"
+                  },
+                  {
+                    "id": "DE.AE_ref-5",
+                    "name": "reference",
+                    "title": "BSI",
+                    "prose": "B 1.8"
+                  }
+                ]
+              }
+            ],
+            "controls": [
+              {
+                "id": "DE.AE-1",
+                "title": "DE.AE-1",
+                "parts": [
+                  {
+                    "id": "DE.AE-1_smt",
+                    "name": "statement",
+                    "prose": "Definieren Sie Standardwerte für zulässige Netzwerkoperationen und die zu erwartenden Datenflüsse für Anwender und Systeme. Managen Sie diese Werte fortlaufend."
+                  }
+                ]
+              },
+              {
+                "id": "DE.AE-2",
+                "title": "DE.AE-2",
+                "parts": [
+                  {
+                    "id": "DE.AE-2_smt",
+                    "name": "statement",
+                    "prose": "Stellen Sie sicher, dass entdeckte Cybersecurity-Vorfälle hinsichtlich ihrer Ziele und ihrer Methoden analysiert werden."
+                  }
+                ]
+              },
+              {
+                "id": "DE.AE-3",
+                "title": "DE.AE-3",
+                "parts": [
+                  {
+                    "id": "DE.AE-3_smt",
+                    "name": "statement",
+                    "prose": "Stellen Sie sicher, dass Informationen zu Cybersecurity-Vorfällen aus verschiedenen Quellen und Sensoren aggregiert und aufbereitet werden."
+                  }
+                ]
+              },
+              {
+                "id": "DE.AE-4",
+                "title": "DE.AE-4",
+                "parts": [
+                  {
+                    "id": "DE.AE-4_smt",
+                    "name": "statement",
+                    "prose": "Bestimmen sie die Auswirkungen möglicher Ereignissen."
+                  }
+                ]
+              },
+              {
+                "id": "DE.AE-5",
+                "title": "DE.AE-5",
+                "parts": [
+                  {
+                    "id": "DE.AE-5_smt",
+                    "name": "statement",
+                    "prose": "Definieren sie Schwellenwerte die für Vorfallswarnungen festgelegt sind."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "DE.CM",
+            "title": "Überwachung (Security Continous Monitoring)",
+            "parts": [
+              {
+                "id": "DE.CM_ovw",
+                "name": "overview",
+                "prose": "Stellen Sie sicher, dass das IKT-System inkl. aller Betriebsmittel in regelmässigen Intervallen überwacht wird, um einerseits Cybersecurity-Vorfälle zu entdecken und anderseits die Effektivität der Schutzmassnahmen überprüfen zu können."
+              },
+              {
+                "id": "DE.CM_refs",
+                "name": "references",
+                "parts": [
+                  {
+                    "id": "DE.CM_ref-1",
+                    "name": "reference",
+                    "title": "COBIT 5",
+                    "prose": "DSS05.01, DSS05.07, APO07.06, BAI03.10"
+                  },
+                  {
+                    "id": "DE.CM_ref-2",
+                    "name": "reference",
+                    "title": "ISA 62443-3:2013",
+                    "prose": "SR 6.2, SR 3.2, SR 2.4"
+                  },
+                  {
+                    "id": "DE.CM_ref-3",
+                    "name": "reference",
+                    "title": "ISO 27001:2022",
+                    "prose": "A.5.14, A.5.15, A.5.18, A.5.19, A.5.21, A.5.23, A.5.7, A.6.7, A.7.1, A.7.2, A.7.4, A.7.8, A.7.9, A.8.1, A.8.11, A.8.12, A.8.15, A.8.16, A.8.19, A.8.2, A.8.20, A.8.21, A.8.23, A.8.28, A.8.3, A.8.30, A.8.5, A.8.7, A.8.8,"
+                  },
+                  {
+                    "id": "DE.CM_ref-4",
+                    "name": "reference",
+                    "title": "NIST-SP-800-53 Rev. 5",
+                    "prose": "AC-2, AU-12, AU-13, CA-7, CM-3, CM-8, CM-10, CM-11, PE-6, PE-20, PS-7, RA-5, SA-4, SA-9, SC-5, SC-7, SC-18, SC-44, SI-3, SI-4, SI-8,"
+                  },
+                  {
+                    "id": "DE.CM_ref-5",
+                    "name": "reference",
+                    "title": "BSI",
+                    "prose": "B 5.22, M 2.500, B 1.6, B 2.9, B 1.9, B 5.25, B 1.11, M 2.256, M 2.35"
+                  }
+                ]
+              }
+            ],
+            "controls": [
+              {
+                "id": "DE.CM-1",
+                "title": "DE.CM-1",
+                "parts": [
+                  {
+                    "id": "DE.CM-1_smt",
+                    "name": "statement",
+                    "prose": "Etablieren Sie ein kontinuierliches Netzwerkmonitoring, um potentielle Cybersecurity-Vorfälle zu entdecken."
+                  }
+                ]
+              },
+              {
+                "id": "DE.CM-2",
+                "title": "DE.CM-2",
+                "parts": [
+                  {
+                    "id": "DE.CM-2_smt",
+                    "name": "statement",
+                    "prose": "Etablieren Sie ein kontinuierliches Monitoring/Überwachung aller physischen Betriebsmittel und Gebäude, um Cybersecurity-Vorfälle entdecken zu können."
+                  }
+                ]
+              },
+              {
+                "id": "DE.CM-3",
+                "title": "DE.CM-3",
+                "parts": [
+                  {
+                    "id": "DE.CM-3_smt",
+                    "name": "statement",
+                    "prose": "Die Aktivitäten der Mitarbeiter werden überwacht, um potenzielle Cybersicherheitsvorfälle zu erkennen."
+                  }
+                ]
+              },
+              {
+                "id": "DE.CM-4",
+                "title": "DE.CM-4",
+                "parts": [
+                  {
+                    "id": "DE.CM-4_smt",
+                    "name": "statement",
+                    "prose": "Stellen Sie sicher, dass Schadsoftware entdeckt werden kann."
+                  }
+                ]
+              },
+              {
+                "id": "DE.CM-5",
+                "title": "DE.CM-5",
+                "parts": [
+                  {
+                    "id": "DE.CM-5_smt",
+                    "name": "statement",
+                    "prose": "Stellen Sie sicher, dass Schadsoftware auf Mobilgeräten entdeckt werden kann."
+                  }
+                ]
+              },
+              {
+                "id": "DE.CM-6",
+                "title": "DE.CM-6",
+                "parts": [
+                  {
+                    "id": "DE.CM-6_smt",
+                    "name": "statement",
+                    "prose": "Stellen Sie sicher, dass die Aktivitäten von externen Dienstleistern überwacht werden, so dass Cybersecurity-Vorfälle entdeckt werden können."
+                  }
+                ]
+              },
+              {
+                "id": "DE.CM-7",
+                "title": "DE.CM-7",
+                "parts": [
+                  {
+                    "id": "DE.CM-7_smt",
+                    "name": "statement",
+                    "prose": "Überwachen Sie ihre Systeme laufend, um sicherzustellen, dass Aktivitäten/Zugriffe von unberechtigten Personen, Geräten und Software erkannt werden."
+                  }
+                ]
+              },
+              {
+                "id": "DE.CM-8",
+                "title": "DE.CM-8",
+                "parts": [
+                  {
+                    "id": "DE.CM-8_smt",
+                    "name": "statement",
+                    "prose": "Führen Sie Verwundbarkeitsscans durch."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "DE.DP",
+            "title": "Detektionsprozess (Detection Processes)",
+            "parts": [
+              {
+                "id": "DE.DP_ovw",
+                "name": "overview",
+                "prose": "Prozesse und Handlungsanweisungen zur Detektion von Cybersecurity-Vorfällen werden gepflegt, getestet und unterhalten."
+              },
+              {
+                "id": "DE.DP_refs",
+                "name": "references",
+                "parts": [
+                  {
+                    "id": "DE.DP_ref-1",
+                    "name": "reference",
+                    "title": "COBIT 5",
+                    "prose": "DSS05.01, APO13.02, APO12.06, APO11.06, DSS04.05"
+                  },
+                  {
+                    "id": "DE.DP_ref-2",
+                    "name": "reference",
+                    "title": "ISA 62443-3:2013",
+                    "prose": "SR 3.3, SR 6.1"
+                  },
+                  {
+                    "id": "DE.DP_ref-3",
+                    "name": "reference",
+                    "title": "ISO 27001:2022",
+                    "prose": "A.5.2, A.5.26, A. 5.27, A.5.3, A.5.35, A.5.4, A.6.3, A.6.8, A.7.4, A.8.12, A.8.15, A.8.16, A.8.17, A.8.27, A.8.6, A.8.7, A.8.8, A.8.9, Clause 5.3, Clause 7.2, Clause 9.2, Clause 10.1"
+                  },
+                  {
+                    "id": "DE.DP_ref-4",
+                    "name": "reference",
+                    "title": "NIST-SP-800-53 Rev. 5",
+                    "prose": "AC-1, AT-1, AU-1, AU-6, CA-1, CA-2, CA-7, CM-1, CP-1, IA-1, IR-1, MA-1, MP-1, PE-1, PL-1, PL-2, PM-1, PM-14, PS-1, PT-1, RA-1, RA-5, SA-1, SC-1, SI-1, SI-3, SI-4, SR-1, SR-9, SR-10"
+                  },
+                  {
+                    "id": "DE.DP_ref-5",
+                    "name": "reference",
+                    "title": "BSI",
+                    "prose": "M 2.193, M 2.568, B 1.8"
+                  }
+                ]
+              }
+            ],
+            "controls": [
+              {
+                "id": "DE.DP-1",
+                "title": "DE.DP-1",
+                "parts": [
+                  {
+                    "id": "DE.DP-1_smt",
+                    "name": "statement",
+                    "prose": "Definieren Sie klare Rollen und Verantwortlichkeiten, so dass klar ist, wer wofür zuständig ist und wer welche Kompetenzen hat."
+                  }
+                ]
+              },
+              {
+                "id": "DE.DP-2",
+                "title": "DE.DP-2",
+                "parts": [
+                  {
+                    "id": "DE.DP-2_smt",
+                    "name": "statement",
+                    "prose": "Stellen Sie sicher, dass die Detektionsprozesse alle Vorgaben und Bedingungen erfüllen."
+                  }
+                ]
+              },
+              {
+                "id": "DE.DP-3",
+                "title": "DE.DP-3",
+                "parts": [
+                  {
+                    "id": "DE.DP-3_smt",
+                    "name": "statement",
+                    "prose": "Testen Sie Ihre Detektionsprozesse."
+                  }
+                ]
+              },
+              {
+                "id": "DE.DP-4",
+                "title": "DE.DP-4",
+                "parts": [
+                  {
+                    "id": "DE.DP-4_smt",
+                    "name": "statement",
+                    "prose": "Kommunizieren Sie detektierte Vorfälle an die zuständigen Stellen (z.B. Lieferanten, Kunden, Partner, Behörden etc.)."
+                  }
+                ]
+              },
+              {
+                "id": "DE.DP-5",
+                "title": "DE.DP-5",
+                "parts": [
+                  {
+                    "id": "DE.DP-5_smt",
+                    "name": "statement",
+                    "prose": "Verbessern Sie Ihre Detektionsprozesse kontinuierlich."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "RS",
+        "title": "Reagieren (Respond)",
+        "groups": [
+          {
+            "id": "RS.RP",
+            "title": "Reaktionsplanung (Response Planning)",
+            "parts": [
+              {
+                "id": "RS.RP_ovw",
+                "name": "overview",
+                "prose": "Erarbeiten Sie einen Reaktionsplan zur Adressierung erkannter Cybersecurity-Vorfälle. Stellen Sie sicher, dass dieser Reaktionsplan im Ereignisfall korrekt und zeitgerecht ausgeführt wird."
+              },
+              {
+                "id": "RS.RP_refs",
+                "name": "references",
+                "parts": [
+                  {
+                    "id": "RS.RP_ref-1",
+                    "name": "reference",
+                    "title": "COBIT 5",
+                    "prose": "BAI01.10"
+                  },
+                  {
+                    "id": "RS.RP_ref-2",
+                    "name": "reference",
+                    "title": "ISO 27001:2022",
+                    "prose": "A.5.26, A.5.28, A.5.29"
+                  },
+                  {
+                    "id": "RS.RP_ref-3",
+                    "name": "reference",
+                    "title": "NIST-SP-800-53 Rev.",
+                    "prose": "CP-2, CP-10, IR-4, IR-8"
+                  },
+                  {
+                    "id": "RS.RP_ref-4",
+                    "name": "reference",
+                    "title": "BSI",
+                    "prose": "B 1.8"
+                  }
+                ]
+              }
+            ],
+            "controls": [
+              {
+                "id": "RS.RP-1",
+                "title": "RS.RP-1",
+                "parts": [
+                  {
+                    "id": "RS.RP-1_smt",
+                    "name": "statement",
+                    "prose": "Stellen Sie sicher, dass der Reaktionsplan während oder nach einem detektierten Cybersecurity-Vorfall korrekt und zeitnah durchgeführt wird."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "RS.CO",
+            "title": "Kommunikation (Communications)",
+            "parts": [
+              {
+                "id": "RS.CO_ovw",
+                "name": "overview",
+                "prose": "Stellen Sie sicher, dass Ihre Reaktionsprozesse mit den internen und externen Anspruchsgruppen abgestimmt sind. Stellen Sie sicher, dass Sie im Ereignisfall Unterstützung durch staatliche Stellen erhalten, falls notwendig und angemessen."
+              },
+              {
+                "id": "RS.CO_refs",
+                "name": "references",
+                "parts": [
+                  {
+                    "id": "RS.CO_ref-1",
+                    "name": "reference",
+                    "title": "ISO 27001:2022",
+                    "prose": "A.5.2, A.5.24, A.5.26, A.5.3, A.5.30, A.5.37, A.5.5, A.5.6, A.6.3, A.6.8, A.7.4"
+                  },
+                  {
+                    "id": "RS.CO_ref-2",
+                    "name": "reference",
+                    "title": "NIST-SP-800-53 Rev. 5",
+                    "prose": "AU-6, CP-2, CP-3, IR-3, IR-4, IR-6, IR-8, PM-15, SI-5"
+                  },
+                  {
+                    "id": "RS.CO_ref-3",
+                    "name": "reference",
+                    "title": "BSI",
+                    "prose": "B 1.3, B 1.8, M 2.193"
+                  }
+                ]
+              }
+            ],
+            "controls": [
+              {
+                "id": "RS.CO-1",
+                "title": "RS.CO-1",
+                "parts": [
+                  {
+                    "id": "RS.CO-1_smt",
+                    "name": "statement",
+                    "prose": "Stellen Sie sicher, dass alle Personen ihre Aufgaben bezüglich der Reaktion und der Reihenfolge ihrer Handlungen auf eingetretene Cybersecurity-Vorfälle kennen."
+                  }
+                ]
+              },
+              {
+                "id": "RS.CO-2",
+                "title": "RS.CO-2",
+                "parts": [
+                  {
+                    "id": "RS.CO-2_smt",
+                    "name": "statement",
+                    "prose": "Definieren Sie Kriterien für Meldungen und stellen Sie sicher, dass Cybersecurity-Vorfälle gemäss diesen Kriterien gemeldet und bearbeitet werden."
+                  }
+                ]
+              },
+              {
+                "id": "RS.CO-3",
+                "title": "RS.CO-3",
+                "parts": [
+                  {
+                    "id": "RS.CO-3_smt",
+                    "name": "statement",
+                    "prose": "Teilen Sie Informationen und Erkenntnisse zu detektierten Cybersecurity-Vorfällen gemäss den definierten Kriterien."
+                  }
+                ]
+              },
+              {
+                "id": "RS.CO-4",
+                "title": "RS.CO-4",
+                "parts": [
+                  {
+                    "id": "RS.CO-4_smt",
+                    "name": "statement",
+                    "prose": "Die Koordinierung mit allen Beteiligten und den Anspruchsgruppen erfolgt im Einklang mit den Reaktionsplänen gemäss den vordefinierten Kriterien."
+                  }
+                ]
+              },
+              {
+                "id": "RS.CO-5",
+                "title": "RS.CO-5",
+                "parts": [
+                  {
+                    "id": "RS.CO-5_smt",
+                    "name": "statement",
+                    "prose": "Es werden regelmässig freiwillig Informationen mit externen Akteuren ausgetauscht, um das Bewusstsein hinsichtlich der aktuellen Cybersicherheitssituation zu steigern."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "RS.AN",
+            "title": "Analyse (Analysis)",
+            "parts": [
+              {
+                "id": "RS.AN_ovw",
+                "name": "overview",
+                "prose": "Stellen Sie sicher, dass regelmässig Analysen durchgeführt werden, die Ihnen eine adäquate Reaktion auf Cybersecurity-Vorfälle ermöglichen."
+              },
+              {
+                "id": "RS.AN_refs",
+                "name": "references",
+                "parts": [
+                  {
+                    "id": "RS.AN_ref-1",
+                    "name": "reference",
+                    "title": "COBIT 5",
+                    "prose": "DSS02.07"
+                  },
+                  {
+                    "id": "RS.AN_ref-2",
+                    "name": "reference",
+                    "title": "ISA 62443-3:2013",
+                    "prose": "SR 2.8, SR 2.9, SR 2.10, SR 2.11, SR 2.12, SR 3.9, SR 6.1"
+                  },
+                  {
+                    "id": "RS.AN_ref-3",
+                    "name": "reference",
+                    "title": "ISO 27001:2022",
+                    "prose": "A.5.19, A.5.25, A.5.26, A.5.27, A.5.28, A.5.35, A.5.5, A.5.6, A.6.3, A.8.15, A.8.16, A.10.2"
+                  },
+                  {
+                    "id": "RS.AN_ref-4",
+                    "name": "reference",
+                    "title": "NIST-SP-800-53 Rev. 5",
+                    "prose": "AU-6, AU-7, CA-1, CA-2, CA-7, CP-2, IR-4, IR-5, IR-8, PE-6, PM-4, PM-15, RA-1, RA-3, RA-5, RA-7, SI-4, SI-5, SR-6"
+                  },
+                  {
+                    "id": "RS.AN_ref-5",
+                    "name": "reference",
+                    "title": "BSI",
+                    "prose": "B 5.22, M 2.500, M 2.64, B 1.8"
+                  }
+                ]
+              }
+            ],
+            "controls": [
+              {
+                "id": "RS.AN-1",
+                "title": "RS.AN-1",
+                "parts": [
+                  {
+                    "id": "RS.AN-1_smt",
+                    "name": "statement",
+                    "prose": "Stellen Sie sicher, dass Benachrichtigungen aus Detektionssystemen berücksichtigt und Nachforschungen ausgelöst werden."
+                  }
+                ]
+              },
+              {
+                "id": "RS.AN-2",
+                "title": "RS.AN-2",
+                "parts": [
+                  {
+                    "id": "RS.AN-2_smt",
+                    "name": "statement",
+                    "prose": "Stellen sie sicher, dass die Auswirkungen eines Cybersecurityvorfalls bekannt ist und verstanden wird."
+                  }
+                ]
+              },
+              {
+                "id": "RS.AN-3",
+                "title": "RS.AN-3",
+                "parts": [
+                  {
+                    "id": "RS.AN-3_smt",
+                    "name": "statement",
+                    "prose": "Führen Sie nach einem eingetretenen Vorfall forensische Analysen durch."
+                  }
+                ]
+              },
+              {
+                "id": "RS.AN-4",
+                "title": "RS.AN-4",
+                "parts": [
+                  {
+                    "id": "RS.AN-4_smt",
+                    "name": "statement",
+                    "prose": "Kategorisieren Sie eingetretene Vorfälle gemäss den Vorgaben im Reaktionsplan."
+                  }
+                ]
+              },
+              {
+                "id": "RS.AN-5",
+                "title": "RS.AN-5",
+                "parts": [
+                  {
+                    "id": "RS.AN-5_smt",
+                    "name": "statement",
+                    "prose": "Richten sie Prozesse ein, um Schwachstellen, die der Organisation aus internen und externen Quellen (z. B. interne Audits, Sicherheits-bulletins oder Sicherheitsforscher) bekannt werden, zu empfangen, zu analysieren und darauf zu reagieren."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "RS.MI",
+            "title": "Schadensminderung (Mitigation)",
+            "parts": [
+              {
+                "id": "RS.MI_ovw",
+                "name": "overview",
+                "prose": "Handeln Sie so, dass die weitere Ausbreitung eines Cybersecurity-Vorfalls verhindert und der mögliche Schaden verringert wird."
+              },
+              {
+                "id": "RS.MI_refs",
+                "name": "references",
+                "parts": [
+                  {
+                    "id": "RS.MI_ref-1",
+                    "name": "reference",
+                    "title": "ISA 62443-3:2013",
+                    "prose": "SR 5.1, SR 5.2, SR 5.4, A.12.2.1, A.16.1.5"
+                  },
+                  {
+                    "id": "RS.MI_ref-2",
+                    "name": "reference",
+                    "title": "ISO 27001:2022",
+                    "prose": "A.5.26, A.8.23, A.8.8"
+                  },
+                  {
+                    "id": "RS.MI_ref-3",
+                    "name": "reference",
+                    "title": "NIST-SP-800-53 Rev. 5",
+                    "prose": "IR-4, CA-2, CA-7, RA-3, RA-5, RA-7"
+                  },
+                  {
+                    "id": "RS.MI_ref-4",
+                    "name": "reference",
+                    "title": "BSI",
+                    "prose": "B 1.6, B 1.8, M 2.35"
+                  }
+                ]
+              }
+            ],
+            "controls": [
+              {
+                "id": "RS.MI-1",
+                "title": "RS.MI-1",
+                "parts": [
+                  {
+                    "id": "RS.MI-1_smt",
+                    "name": "statement",
+                    "prose": "Stellen Sie sicher, dass Cybersecurity-Vorfälle eingegrenzt werden können und die weitere Ausbreitung unterbrochen wird."
+                  }
+                ]
+              },
+              {
+                "id": "RS.MI-2",
+                "title": "RS.MI-2",
+                "parts": [
+                  {
+                    "id": "RS.MI-2_smt",
+                    "name": "statement",
+                    "prose": "Stellen Sie sicher, dass die Auswirkungen von Cybersecurity-Vorfällen gemindert werden können."
+                  }
+                ]
+              },
+              {
+                "id": "RS.MI-3",
+                "title": "RS.MI-3",
+                "parts": [
+                  {
+                    "id": "RS.MI-3_smt",
+                    "name": "statement",
+                    "prose": "Stellen Sie sicher, dass neu identifizierte Verwundbarkeiten reduziert oder als akzeptierte Risiken dokumentiert werden."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "RS.IM",
+            "title": "Verbesserungen (Improvements)",
+            "parts": [
+              {
+                "id": "RS.IM_ovw",
+                "name": "overview",
+                "prose": "Stellen Sie sicher, dass die Reaktionsfähigkeit Ihrer Organisation auf eingetretene Cybersecurity-Vorfälle laufend verbessert wird, indem die Lehren aus vorangegangenen Vorfällen gezogen werden."
+              },
+              {
+                "id": "RS.IM_refs",
+                "name": "references",
+                "parts": [
+                  {
+                    "id": "RS.IM_ref-1",
+                    "name": "reference",
+                    "title": "COBIT 5",
+                    "prose": "BAI01.13"
+                  },
+                  {
+                    "id": "RS.IM_ref-2",
+                    "name": "reference",
+                    "title": "ISO 27001:2022",
+                    "prose": "A.5.27, A.10.1, Clause 10"
+                  },
+                  {
+                    "id": "RS.IM_ref-3",
+                    "name": "reference",
+                    "title": "NIST-SP-800-53 Rev. 5",
+                    "prose": "CP-2, IR-4, IR-8"
+                  },
+                  {
+                    "id": "RS.IM_ref-4",
+                    "name": "reference",
+                    "title": "BSI",
+                    "prose": "B 1.8"
+                  }
+                ]
+              }
+            ],
+            "controls": [
+              {
+                "id": "RS.IM-1",
+                "title": "RS.IM-1",
+                "parts": [
+                  {
+                    "id": "RS.IM-1_smt",
+                    "name": "statement",
+                    "prose": "Stellen Sie sicher, dass Erkenntnisse und Lehren aus vorangegangenen Cybersecurity-Vorfällen in Ihre Reaktionspläne einfliessen."
+                  }
+                ]
+              },
+              {
+                "id": "RS.IM-2",
+                "title": "RS.IM-2",
+                "parts": [
+                  {
+                    "id": "RS.IM-2_smt",
+                    "name": "statement",
+                    "prose": "Aktualisieren Sie Ihre Reaktionsstrategien."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "RC",
+        "title": "Wiederherstellen (Recover)",
+        "groups": [
+          {
+            "id": "RC.RP",
+            "title": "Wiederherstellungsplanung (Recovery Planning)",
+            "parts": [
+              {
+                "id": "RC.RP_ovw",
+                "name": "overview",
+                "prose": "Stellen Sie sicher, dass die Wiederherstellungsprozesse so gepflegt und durchgeführt werden (können), dass eine zeitnahe Wiederherstellung der Systeme gewährleistet werden kann."
+              },
+              {
+                "id": "RC.RP_refs",
+                "name": "references",
+                "parts": [
+                  {
+                    "id": "RC.RP_ref-1",
+                    "name": "reference",
+                    "title": "COBIT 5",
+                    "prose": "DSS02.05, DSS03.04"
+                  },
+                  {
+                    "id": "RC.RP_ref-2",
+                    "name": "reference",
+                    "title": "ISO 27001:2022",
+                    "prose": "A.5.29, A.5.30, A.5.37"
+                  },
+                  {
+                    "id": "RC.RP_ref-3",
+                    "name": "reference",
+                    "title": "NIST-SP-800-53 Rev. 5",
+                    "prose": "CP-10, IR-4, IR-8"
+                  }
+                ]
+              }
+            ],
+            "controls": [
+              {
+                "id": "RC.RP-1",
+                "title": "RC.RP-1",
+                "parts": [
+                  {
+                    "id": "RC.RP-1_smt",
+                    "name": "statement",
+                    "prose": "Stellen Sie sicher, dass der Wiederherstellungsplan nach einem eingetretenen Cybersecurity-Vorfall korrekt durchgeführt werden kann."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "RC.IM",
+            "title": "Verbesserungen (Improvements)",
+            "parts": [
+              {
+                "id": "RC.IM_ovw",
+                "name": "overview",
+                "prose": "Stellen Sie sicher, dass Ihre Wiederherstellungsprozesse laufend verbessert werden, indem Lehren aus vorangegangenen Wiederherstellungen gezogen werden."
+              },
+              {
+                "id": "RC.IM_refs",
+                "name": "references",
+                "parts": [
+                  {
+                    "id": "RC.IM_ref-1",
+                    "name": "reference",
+                    "title": "COBIT 5",
+                    "prose": "BAI05.07"
+                  },
+                  {
+                    "id": "RC.IM_ref-2",
+                    "name": "reference",
+                    "title": "ISO 27001:2022",
+                    "prose": "A.5.27, A.10.1, Clause 10"
+                  },
+                  {
+                    "id": "RC.IM_ref-3",
+                    "name": "reference",
+                    "title": "NIST-SP-800-53 Rev. 5",
+                    "prose": "CP-2, IR-4, IR-8"
+                  }
+                ]
+              }
+            ],
+            "controls": [
+              {
+                "id": "RC.IM-1",
+                "title": "RC.IM-1",
+                "parts": [
+                  {
+                    "id": "RC.IM-1_smt",
+                    "name": "statement",
+                    "prose": "Stellen Sie sicher, dass Erkenntnisse und Lehren aus früheren Cybersecurity-Vorfällen in Ihre Wiederherstellungspläne einfliessen."
+                  }
+                ]
+              },
+              {
+                "id": "RC.IM-2",
+                "title": "RC.IM-2",
+                "parts": [
+                  {
+                    "id": "RC.IM-2_smt",
+                    "name": "statement",
+                    "prose": "Aktualisieren Sie Ihre Wiederherstellungsstrategie."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "RC.CO",
+            "title": "Kommunikation (Communications)",
+            "parts": [
+              {
+                "id": "RC.CO_ovw",
+                "name": "overview",
+                "prose": "Koordinieren Sie Ihre Wiederherstellungsaktivitäten mit internen und externen Partnern, z.B. Internet Service Providern, CERT, Behörden, Systemintegratoren etc."
+              },
+              {
+                "id": "RC.CO_refs",
+                "name": "references",
+                "parts": [
+                  {
+                    "id": "RC.CO_ref-1",
+                    "name": "reference",
+                    "title": "COBIT 5",
+                    "prose": "EDM03.02"
+                  },
+                  {
+                    "id": "RC.CO_ref-2",
+                    "name": "reference",
+                    "title": "ISO 27001:2022",
+                    "prose": "A.5.24, A.5.26, A.5.5, A.6.3, Clause 7.4"
+                  },
+                  {
+                    "id": "RC.CO_ref-3",
+                    "name": "reference",
+                    "title": "NIST-SP-800-53 Rev. 5",
+                    "prose": "CP-2, IR-4"
+                  }
+                ]
+              }
+            ],
+            "controls": [
+              {
+                "id": "RC.CO-1",
+                "title": "RC.CO-1",
+                "parts": [
+                  {
+                    "id": "RC.CO-1_smt",
+                    "name": "statement",
+                    "prose": "Stellen Sie sicher, dass Ihre öffentliche Wahrnehmung aktiv angegangen wird."
+                  }
+                ]
+              },
+              {
+                "id": "RC.CO-2",
+                "title": "RC.CO-2",
+                "parts": [
+                  {
+                    "id": "RC.CO-2_smt",
+                    "name": "statement",
+                    "prose": "Stellen Sie sicher, dass Ihre Organisation nach einem eingetretenen Cybersecurity-Vorfall wieder positiv wahrgenommen wird."
+                  }
+                ]
+              },
+              {
+                "id": "RC.CO-3",
+                "title": "RC.CO-3",
+                "parts": [
+                  {
+                    "id": "RC.CO-3_smt",
+                    "name": "statement",
+                    "prose": "Kommunizieren Sie alle Ihre Wiederherstellungsaktivitäten an die internen Anspruchsgruppen, insbesondere auch an das Management/die Geschäftsleitung."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "back-matter": {
+      "resources": [
+        {
+          "uuid": "1df16c75-8972-57e9-83ed-1635abe411ed",
+          "title": "Minimalstandard zur Verbesserung der IKT-Resilienz",
+          "rlinks": [
+            {
+              "href": "https://www.bacs.admin.ch/dam/de/sd-web/dJRSfIeFXoTP/ikt-minimalstandard-2023-de.pdf"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
