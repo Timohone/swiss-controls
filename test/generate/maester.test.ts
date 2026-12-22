@@ -1,5 +1,5 @@
 import { expect, test } from 'vitest';
-import { toMaesterFramework } from '../../src/generate/maester.js';
+import { sectionLabel, toMaesterFramework } from '../../src/generate/maester.js';
 import { readSource } from '../../src/sources.js';
 
 const dsv = readSource('sources/ch-dsv');
@@ -20,12 +20,26 @@ test('only active ids, all levels, no text', () => {
   expect(JSON.stringify(fw)).not.toMatch(/Zugriffskontrolle/);
 });
 
-// Rule: Section = title of the nearest enclosing group; nested controls inherit their article's group.
-// Ids of the standard itself (upper case) are prefixed to the title, because IKT titles carry no number.
-test('Section is the nearest group title', () => {
+// Rule: Section = "<label from nearest group id> <group title>"; nested controls inherit their article's group.
+test('sectionLabel per id form', () => {
+  expect(sectionLabel('kap-2')).toBe('2');
+  expect(sectionLabel('kap-2.abschn-1')).toBe('2.1');
+  expect(sectionLabel('kap-iv')).toBe('IV');
+  expect(sectionLabel('kap-iv.b')).toBe('IV.B');
+  expect(sectionLabel('kap-iv.b.a')).toBe('IV.B.a');
+  expect(sectionLabel('PR.AC')).toBe('PR.AC');
+});
+
+test('Notes carry rights when set', () => {
+  const ikt = readSource('sources/ch-ikt-ms');
+  expect(toMaesterFramework(ikt, 'x').Notes).toBe(`Requirement ids of ${ikt.meta.name}. Full text: x ${ikt.meta.rights}`);
+  expect(fw.Notes).not.toMatch(/Licensed/);
+});
+
+test('Section is the nearest group label and title', () => {
   const sec = (f: typeof fw, id: string): string | undefined => f.Requirements.find((r) => r.Id === id)?.Section;
   expect(sec(fw, 'art-3')).toBe(sec(fw, 'art-3.abs-1.lit-a'));
-  expect(sec(fw, 'art-3')).toMatch(/\S/);
+  expect(sec(fw, 'art-3')).toMatch(/^\d+(\.\d+)? \S/);
   const ikt = toMaesterFramework(readSource('sources/ch-ikt-ms'), 'x');
   expect(sec(ikt, 'PR.AC-1')).toBe('PR.AC Zugriffsmanagement und -steuerung (Access Control)');
 });

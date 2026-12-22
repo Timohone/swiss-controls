@@ -7,959 +7,959 @@
   "Requirements": [
     {
       "Id": "art-1",
-      "Section": "Datensicherheit"
+      "Section": "1.1 Datensicherheit"
     },
     {
       "Id": "art-1.abs-1",
-      "Section": "Datensicherheit"
+      "Section": "1.1 Datensicherheit"
     },
     {
       "Id": "art-1.abs-2",
-      "Section": "Datensicherheit"
+      "Section": "1.1 Datensicherheit"
     },
     {
       "Id": "art-1.abs-2.lit-a",
-      "Section": "Datensicherheit"
+      "Section": "1.1 Datensicherheit"
     },
     {
       "Id": "art-1.abs-2.lit-b",
-      "Section": "Datensicherheit"
+      "Section": "1.1 Datensicherheit"
     },
     {
       "Id": "art-1.abs-3",
-      "Section": "Datensicherheit"
+      "Section": "1.1 Datensicherheit"
     },
     {
       "Id": "art-1.abs-3.lit-a",
-      "Section": "Datensicherheit"
+      "Section": "1.1 Datensicherheit"
     },
     {
       "Id": "art-1.abs-3.lit-b",
-      "Section": "Datensicherheit"
+      "Section": "1.1 Datensicherheit"
     },
     {
       "Id": "art-1.abs-3.lit-c",
-      "Section": "Datensicherheit"
+      "Section": "1.1 Datensicherheit"
     },
     {
       "Id": "art-1.abs-3.lit-d",
-      "Section": "Datensicherheit"
+      "Section": "1.1 Datensicherheit"
     },
     {
       "Id": "art-1.abs-4",
-      "Section": "Datensicherheit"
+      "Section": "1.1 Datensicherheit"
     },
     {
       "Id": "art-1.abs-4.lit-a",
-      "Section": "Datensicherheit"
+      "Section": "1.1 Datensicherheit"
     },
     {
       "Id": "art-1.abs-4.lit-b",
-      "Section": "Datensicherheit"
+      "Section": "1.1 Datensicherheit"
     },
     {
       "Id": "art-1.abs-5",
-      "Section": "Datensicherheit"
+      "Section": "1.1 Datensicherheit"
     },
     {
       "Id": "art-2",
-      "Section": "Datensicherheit"
+      "Section": "1.1 Datensicherheit"
     },
     {
       "Id": "art-2.lit-a",
-      "Section": "Datensicherheit"
+      "Section": "1.1 Datensicherheit"
     },
     {
       "Id": "art-2.lit-b",
-      "Section": "Datensicherheit"
+      "Section": "1.1 Datensicherheit"
     },
     {
       "Id": "art-2.lit-c",
-      "Section": "Datensicherheit"
+      "Section": "1.1 Datensicherheit"
     },
     {
       "Id": "art-2.lit-d",
-      "Section": "Datensicherheit"
+      "Section": "1.1 Datensicherheit"
     },
     {
       "Id": "art-3",
-      "Section": "Datensicherheit"
+      "Section": "1.1 Datensicherheit"
     },
     {
       "Id": "art-3.abs-1",
-      "Section": "Datensicherheit"
+      "Section": "1.1 Datensicherheit"
     },
     {
       "Id": "art-3.abs-1.lit-a",
-      "Section": "Datensicherheit"
+      "Section": "1.1 Datensicherheit"
     },
     {
       "Id": "art-3.abs-1.lit-b",
-      "Section": "Datensicherheit"
+      "Section": "1.1 Datensicherheit"
     },
     {
       "Id": "art-3.abs-1.lit-c",
-      "Section": "Datensicherheit"
+      "Section": "1.1 Datensicherheit"
     },
     {
       "Id": "art-3.abs-2",
-      "Section": "Datensicherheit"
+      "Section": "1.1 Datensicherheit"
     },
     {
       "Id": "art-3.abs-2.lit-a",
-      "Section": "Datensicherheit"
+      "Section": "1.1 Datensicherheit"
     },
     {
       "Id": "art-3.abs-2.lit-b",
-      "Section": "Datensicherheit"
+      "Section": "1.1 Datensicherheit"
     },
     {
       "Id": "art-3.abs-2.lit-c",
-      "Section": "Datensicherheit"
+      "Section": "1.1 Datensicherheit"
     },
     {
       "Id": "art-3.abs-2.lit-d",
-      "Section": "Datensicherheit"
+      "Section": "1.1 Datensicherheit"
     },
     {
       "Id": "art-3.abs-2.lit-e",
-      "Section": "Datensicherheit"
+      "Section": "1.1 Datensicherheit"
     },
     {
       "Id": "art-3.abs-2.lit-f",
-      "Section": "Datensicherheit"
+      "Section": "1.1 Datensicherheit"
     },
     {
       "Id": "art-3.abs-3",
-      "Section": "Datensicherheit"
+      "Section": "1.1 Datensicherheit"
     },
     {
       "Id": "art-3.abs-3.lit-a",
-      "Section": "Datensicherheit"
+      "Section": "1.1 Datensicherheit"
     },
     {
       "Id": "art-3.abs-3.lit-b",
-      "Section": "Datensicherheit"
+      "Section": "1.1 Datensicherheit"
     },
     {
       "Id": "art-3.abs-3.lit-c",
-      "Section": "Datensicherheit"
+      "Section": "1.1 Datensicherheit"
     },
     {
       "Id": "art-4",
-      "Section": "Datensicherheit"
+      "Section": "1.1 Datensicherheit"
     },
     {
       "Id": "art-4.abs-1",
-      "Section": "Datensicherheit"
+      "Section": "1.1 Datensicherheit"
     },
     {
       "Id": "art-4.abs-2",
-      "Section": "Datensicherheit"
+      "Section": "1.1 Datensicherheit"
     },
     {
       "Id": "art-4.abs-2bis",
-      "Section": "Datensicherheit"
+      "Section": "1.1 Datensicherheit"
     },
     {
       "Id": "art-4.abs-3",
-      "Section": "Datensicherheit"
+      "Section": "1.1 Datensicherheit"
     },
     {
       "Id": "art-4.abs-4",
-      "Section": "Datensicherheit"
+      "Section": "1.1 Datensicherheit"
     },
     {
       "Id": "art-4.abs-5",
-      "Section": "Datensicherheit"
+      "Section": "1.1 Datensicherheit"
     },
     {
       "Id": "art-5",
-      "Section": "Datensicherheit"
+      "Section": "1.1 Datensicherheit"
     },
     {
       "Id": "art-5.abs-1",
-      "Section": "Datensicherheit"
+      "Section": "1.1 Datensicherheit"
     },
     {
       "Id": "art-5.abs-1.lit-a",
-      "Section": "Datensicherheit"
+      "Section": "1.1 Datensicherheit"
     },
     {
       "Id": "art-5.abs-1.lit-b",
-      "Section": "Datensicherheit"
+      "Section": "1.1 Datensicherheit"
     },
     {
       "Id": "art-5.abs-2",
-      "Section": "Datensicherheit"
+      "Section": "1.1 Datensicherheit"
     },
     {
       "Id": "art-5.abs-3",
-      "Section": "Datensicherheit"
+      "Section": "1.1 Datensicherheit"
     },
     {
       "Id": "art-6",
-      "Section": "Datensicherheit"
+      "Section": "1.1 Datensicherheit"
     },
     {
       "Id": "art-6.abs-1",
-      "Section": "Datensicherheit"
+      "Section": "1.1 Datensicherheit"
     },
     {
       "Id": "art-6.abs-1.lit-a",
-      "Section": "Datensicherheit"
+      "Section": "1.1 Datensicherheit"
     },
     {
       "Id": "art-6.abs-1.lit-b",
-      "Section": "Datensicherheit"
+      "Section": "1.1 Datensicherheit"
     },
     {
       "Id": "art-6.abs-1.lit-c",
-      "Section": "Datensicherheit"
+      "Section": "1.1 Datensicherheit"
     },
     {
       "Id": "art-6.abs-1.lit-d",
-      "Section": "Datensicherheit"
+      "Section": "1.1 Datensicherheit"
     },
     {
       "Id": "art-6.abs-1.lit-e",
-      "Section": "Datensicherheit"
+      "Section": "1.1 Datensicherheit"
     },
     {
       "Id": "art-6.abs-1.lit-f",
-      "Section": "Datensicherheit"
+      "Section": "1.1 Datensicherheit"
     },
     {
       "Id": "art-6.abs-2",
-      "Section": "Datensicherheit"
+      "Section": "1.1 Datensicherheit"
     },
     {
       "Id": "art-6.abs-3",
-      "Section": "Datensicherheit"
+      "Section": "1.1 Datensicherheit"
     },
     {
       "Id": "art-7",
-      "Section": "Bearbeitung durch Auftragsbearbeiter"
+      "Section": "1.2 Bearbeitung durch Auftragsbearbeiter"
     },
     {
       "Id": "art-7.abs-1",
-      "Section": "Bearbeitung durch Auftragsbearbeiter"
+      "Section": "1.2 Bearbeitung durch Auftragsbearbeiter"
     },
     {
       "Id": "art-7.abs-2",
-      "Section": "Bearbeitung durch Auftragsbearbeiter"
+      "Section": "1.2 Bearbeitung durch Auftragsbearbeiter"
     },
     {
       "Id": "art-8",
-      "Section": "Bekanntgabe von Personendaten ins Ausland"
+      "Section": "1.3 Bekanntgabe von Personendaten ins Ausland"
     },
     {
       "Id": "art-8.abs-1",
-      "Section": "Bekanntgabe von Personendaten ins Ausland"
+      "Section": "1.3 Bekanntgabe von Personendaten ins Ausland"
     },
     {
       "Id": "art-8.abs-2",
-      "Section": "Bekanntgabe von Personendaten ins Ausland"
+      "Section": "1.3 Bekanntgabe von Personendaten ins Ausland"
     },
     {
       "Id": "art-8.abs-2.lit-a",
-      "Section": "Bekanntgabe von Personendaten ins Ausland"
+      "Section": "1.3 Bekanntgabe von Personendaten ins Ausland"
     },
     {
       "Id": "art-8.abs-2.lit-b",
-      "Section": "Bekanntgabe von Personendaten ins Ausland"
+      "Section": "1.3 Bekanntgabe von Personendaten ins Ausland"
     },
     {
       "Id": "art-8.abs-2.lit-c",
-      "Section": "Bekanntgabe von Personendaten ins Ausland"
+      "Section": "1.3 Bekanntgabe von Personendaten ins Ausland"
     },
     {
       "Id": "art-8.abs-2.lit-d",
-      "Section": "Bekanntgabe von Personendaten ins Ausland"
+      "Section": "1.3 Bekanntgabe von Personendaten ins Ausland"
     },
     {
       "Id": "art-8.abs-2.lit-e",
-      "Section": "Bekanntgabe von Personendaten ins Ausland"
+      "Section": "1.3 Bekanntgabe von Personendaten ins Ausland"
     },
     {
       "Id": "art-8.abs-3",
-      "Section": "Bekanntgabe von Personendaten ins Ausland"
+      "Section": "1.3 Bekanntgabe von Personendaten ins Ausland"
     },
     {
       "Id": "art-8.abs-4",
-      "Section": "Bekanntgabe von Personendaten ins Ausland"
+      "Section": "1.3 Bekanntgabe von Personendaten ins Ausland"
     },
     {
       "Id": "art-8.abs-5",
-      "Section": "Bekanntgabe von Personendaten ins Ausland"
+      "Section": "1.3 Bekanntgabe von Personendaten ins Ausland"
     },
     {
       "Id": "art-8.abs-6",
-      "Section": "Bekanntgabe von Personendaten ins Ausland"
+      "Section": "1.3 Bekanntgabe von Personendaten ins Ausland"
     },
     {
       "Id": "art-9",
-      "Section": "Bekanntgabe von Personendaten ins Ausland"
+      "Section": "1.3 Bekanntgabe von Personendaten ins Ausland"
     },
     {
       "Id": "art-9.abs-1",
-      "Section": "Bekanntgabe von Personendaten ins Ausland"
+      "Section": "1.3 Bekanntgabe von Personendaten ins Ausland"
     },
     {
       "Id": "art-9.abs-1.lit-a",
-      "Section": "Bekanntgabe von Personendaten ins Ausland"
+      "Section": "1.3 Bekanntgabe von Personendaten ins Ausland"
     },
     {
       "Id": "art-9.abs-1.lit-b",
-      "Section": "Bekanntgabe von Personendaten ins Ausland"
+      "Section": "1.3 Bekanntgabe von Personendaten ins Ausland"
     },
     {
       "Id": "art-9.abs-1.lit-c",
-      "Section": "Bekanntgabe von Personendaten ins Ausland"
+      "Section": "1.3 Bekanntgabe von Personendaten ins Ausland"
     },
     {
       "Id": "art-9.abs-1.lit-d",
-      "Section": "Bekanntgabe von Personendaten ins Ausland"
+      "Section": "1.3 Bekanntgabe von Personendaten ins Ausland"
     },
     {
       "Id": "art-9.abs-1.lit-e",
-      "Section": "Bekanntgabe von Personendaten ins Ausland"
+      "Section": "1.3 Bekanntgabe von Personendaten ins Ausland"
     },
     {
       "Id": "art-9.abs-1.lit-f",
-      "Section": "Bekanntgabe von Personendaten ins Ausland"
+      "Section": "1.3 Bekanntgabe von Personendaten ins Ausland"
     },
     {
       "Id": "art-9.abs-1.lit-g",
-      "Section": "Bekanntgabe von Personendaten ins Ausland"
+      "Section": "1.3 Bekanntgabe von Personendaten ins Ausland"
     },
     {
       "Id": "art-9.abs-1.lit-h",
-      "Section": "Bekanntgabe von Personendaten ins Ausland"
+      "Section": "1.3 Bekanntgabe von Personendaten ins Ausland"
     },
     {
       "Id": "art-9.abs-1.lit-i",
-      "Section": "Bekanntgabe von Personendaten ins Ausland"
+      "Section": "1.3 Bekanntgabe von Personendaten ins Ausland"
     },
     {
       "Id": "art-9.abs-1.lit-j",
-      "Section": "Bekanntgabe von Personendaten ins Ausland"
+      "Section": "1.3 Bekanntgabe von Personendaten ins Ausland"
     },
     {
       "Id": "art-9.abs-1.lit-j.ziff-1",
-      "Section": "Bekanntgabe von Personendaten ins Ausland"
+      "Section": "1.3 Bekanntgabe von Personendaten ins Ausland"
     },
     {
       "Id": "art-9.abs-1.lit-j.ziff-2",
-      "Section": "Bekanntgabe von Personendaten ins Ausland"
+      "Section": "1.3 Bekanntgabe von Personendaten ins Ausland"
     },
     {
       "Id": "art-9.abs-1.lit-j.ziff-3",
-      "Section": "Bekanntgabe von Personendaten ins Ausland"
+      "Section": "1.3 Bekanntgabe von Personendaten ins Ausland"
     },
     {
       "Id": "art-9.abs-1.lit-j.ziff-4",
-      "Section": "Bekanntgabe von Personendaten ins Ausland"
+      "Section": "1.3 Bekanntgabe von Personendaten ins Ausland"
     },
     {
       "Id": "art-9.abs-2",
-      "Section": "Bekanntgabe von Personendaten ins Ausland"
+      "Section": "1.3 Bekanntgabe von Personendaten ins Ausland"
     },
     {
       "Id": "art-9.abs-3",
-      "Section": "Bekanntgabe von Personendaten ins Ausland"
+      "Section": "1.3 Bekanntgabe von Personendaten ins Ausland"
     },
     {
       "Id": "art-9.abs-3.lit-a",
-      "Section": "Bekanntgabe von Personendaten ins Ausland"
+      "Section": "1.3 Bekanntgabe von Personendaten ins Ausland"
     },
     {
       "Id": "art-9.abs-3.lit-b",
-      "Section": "Bekanntgabe von Personendaten ins Ausland"
+      "Section": "1.3 Bekanntgabe von Personendaten ins Ausland"
     },
     {
       "Id": "art-10",
-      "Section": "Bekanntgabe von Personendaten ins Ausland"
+      "Section": "1.3 Bekanntgabe von Personendaten ins Ausland"
     },
     {
       "Id": "art-10.abs-1",
-      "Section": "Bekanntgabe von Personendaten ins Ausland"
+      "Section": "1.3 Bekanntgabe von Personendaten ins Ausland"
     },
     {
       "Id": "art-10.abs-2",
-      "Section": "Bekanntgabe von Personendaten ins Ausland"
+      "Section": "1.3 Bekanntgabe von Personendaten ins Ausland"
     },
     {
       "Id": "art-11",
-      "Section": "Bekanntgabe von Personendaten ins Ausland"
+      "Section": "1.3 Bekanntgabe von Personendaten ins Ausland"
     },
     {
       "Id": "art-11.abs-1",
-      "Section": "Bekanntgabe von Personendaten ins Ausland"
+      "Section": "1.3 Bekanntgabe von Personendaten ins Ausland"
     },
     {
       "Id": "art-11.abs-2",
-      "Section": "Bekanntgabe von Personendaten ins Ausland"
+      "Section": "1.3 Bekanntgabe von Personendaten ins Ausland"
     },
     {
       "Id": "art-11.abs-2.lit-a",
-      "Section": "Bekanntgabe von Personendaten ins Ausland"
+      "Section": "1.3 Bekanntgabe von Personendaten ins Ausland"
     },
     {
       "Id": "art-11.abs-2.lit-b",
-      "Section": "Bekanntgabe von Personendaten ins Ausland"
+      "Section": "1.3 Bekanntgabe von Personendaten ins Ausland"
     },
     {
       "Id": "art-11.abs-3",
-      "Section": "Bekanntgabe von Personendaten ins Ausland"
+      "Section": "1.3 Bekanntgabe von Personendaten ins Ausland"
     },
     {
       "Id": "art-12",
-      "Section": "Bekanntgabe von Personendaten ins Ausland"
+      "Section": "1.3 Bekanntgabe von Personendaten ins Ausland"
     },
     {
       "Id": "art-12.abs-1",
-      "Section": "Bekanntgabe von Personendaten ins Ausland"
+      "Section": "1.3 Bekanntgabe von Personendaten ins Ausland"
     },
     {
       "Id": "art-12.abs-2",
-      "Section": "Bekanntgabe von Personendaten ins Ausland"
+      "Section": "1.3 Bekanntgabe von Personendaten ins Ausland"
     },
     {
       "Id": "art-12.abs-3",
-      "Section": "Bekanntgabe von Personendaten ins Ausland"
+      "Section": "1.3 Bekanntgabe von Personendaten ins Ausland"
     },
     {
       "Id": "art-13",
-      "Section": "Pflichten des Verantwortlichen"
+      "Section": "2 Pflichten des Verantwortlichen"
     },
     {
       "Id": "art-14",
-      "Section": "Pflichten des Verantwortlichen"
+      "Section": "2 Pflichten des Verantwortlichen"
     },
     {
       "Id": "art-15",
-      "Section": "Pflichten des Verantwortlichen"
+      "Section": "2 Pflichten des Verantwortlichen"
     },
     {
       "Id": "art-15.abs-1",
-      "Section": "Pflichten des Verantwortlichen"
+      "Section": "2 Pflichten des Verantwortlichen"
     },
     {
       "Id": "art-15.abs-1.lit-a",
-      "Section": "Pflichten des Verantwortlichen"
+      "Section": "2 Pflichten des Verantwortlichen"
     },
     {
       "Id": "art-15.abs-1.lit-b",
-      "Section": "Pflichten des Verantwortlichen"
+      "Section": "2 Pflichten des Verantwortlichen"
     },
     {
       "Id": "art-15.abs-1.lit-c",
-      "Section": "Pflichten des Verantwortlichen"
+      "Section": "2 Pflichten des Verantwortlichen"
     },
     {
       "Id": "art-15.abs-1.lit-d",
-      "Section": "Pflichten des Verantwortlichen"
+      "Section": "2 Pflichten des Verantwortlichen"
     },
     {
       "Id": "art-15.abs-1.lit-e",
-      "Section": "Pflichten des Verantwortlichen"
+      "Section": "2 Pflichten des Verantwortlichen"
     },
     {
       "Id": "art-15.abs-1.lit-f",
-      "Section": "Pflichten des Verantwortlichen"
+      "Section": "2 Pflichten des Verantwortlichen"
     },
     {
       "Id": "art-15.abs-1.lit-g",
-      "Section": "Pflichten des Verantwortlichen"
+      "Section": "2 Pflichten des Verantwortlichen"
     },
     {
       "Id": "art-15.abs-2",
-      "Section": "Pflichten des Verantwortlichen"
+      "Section": "2 Pflichten des Verantwortlichen"
     },
     {
       "Id": "art-15.abs-3",
-      "Section": "Pflichten des Verantwortlichen"
+      "Section": "2 Pflichten des Verantwortlichen"
     },
     {
       "Id": "art-15.abs-4",
-      "Section": "Pflichten des Verantwortlichen"
+      "Section": "2 Pflichten des Verantwortlichen"
     },
     {
       "Id": "art-16",
-      "Section": "Auskunftsrecht"
+      "Section": "3.1 Auskunftsrecht"
     },
     {
       "Id": "art-16.abs-1",
-      "Section": "Auskunftsrecht"
+      "Section": "3.1 Auskunftsrecht"
     },
     {
       "Id": "art-16.abs-2",
-      "Section": "Auskunftsrecht"
+      "Section": "3.1 Auskunftsrecht"
     },
     {
       "Id": "art-16.abs-3",
-      "Section": "Auskunftsrecht"
+      "Section": "3.1 Auskunftsrecht"
     },
     {
       "Id": "art-16.abs-4",
-      "Section": "Auskunftsrecht"
+      "Section": "3.1 Auskunftsrecht"
     },
     {
       "Id": "art-16.abs-5",
-      "Section": "Auskunftsrecht"
+      "Section": "3.1 Auskunftsrecht"
     },
     {
       "Id": "art-17",
-      "Section": "Auskunftsrecht"
+      "Section": "3.1 Auskunftsrecht"
     },
     {
       "Id": "art-17.abs-1",
-      "Section": "Auskunftsrecht"
+      "Section": "3.1 Auskunftsrecht"
     },
     {
       "Id": "art-17.abs-2",
-      "Section": "Auskunftsrecht"
+      "Section": "3.1 Auskunftsrecht"
     },
     {
       "Id": "art-18",
-      "Section": "Auskunftsrecht"
+      "Section": "3.1 Auskunftsrecht"
     },
     {
       "Id": "art-18.abs-1",
-      "Section": "Auskunftsrecht"
+      "Section": "3.1 Auskunftsrecht"
     },
     {
       "Id": "art-18.abs-2",
-      "Section": "Auskunftsrecht"
+      "Section": "3.1 Auskunftsrecht"
     },
     {
       "Id": "art-18.abs-3",
-      "Section": "Auskunftsrecht"
+      "Section": "3.1 Auskunftsrecht"
     },
     {
       "Id": "art-19",
-      "Section": "Auskunftsrecht"
+      "Section": "3.1 Auskunftsrecht"
     },
     {
       "Id": "art-19.abs-1",
-      "Section": "Auskunftsrecht"
+      "Section": "3.1 Auskunftsrecht"
     },
     {
       "Id": "art-19.abs-2",
-      "Section": "Auskunftsrecht"
+      "Section": "3.1 Auskunftsrecht"
     },
     {
       "Id": "art-19.abs-3",
-      "Section": "Auskunftsrecht"
+      "Section": "3.1 Auskunftsrecht"
     },
     {
       "Id": "art-20",
-      "Section": "Recht auf Datenherausgabe oder -übertragung"
+      "Section": "3.2 Recht auf Datenherausgabe oder -übertragung"
     },
     {
       "Id": "art-20.abs-1",
-      "Section": "Recht auf Datenherausgabe oder -übertragung"
+      "Section": "3.2 Recht auf Datenherausgabe oder -übertragung"
     },
     {
       "Id": "art-20.abs-1.lit-a",
-      "Section": "Recht auf Datenherausgabe oder -übertragung"
+      "Section": "3.2 Recht auf Datenherausgabe oder -übertragung"
     },
     {
       "Id": "art-20.abs-1.lit-b",
-      "Section": "Recht auf Datenherausgabe oder -übertragung"
+      "Section": "3.2 Recht auf Datenherausgabe oder -übertragung"
     },
     {
       "Id": "art-20.abs-2",
-      "Section": "Recht auf Datenherausgabe oder -übertragung"
+      "Section": "3.2 Recht auf Datenherausgabe oder -übertragung"
     },
     {
       "Id": "art-21",
-      "Section": "Recht auf Datenherausgabe oder -übertragung"
+      "Section": "3.2 Recht auf Datenherausgabe oder -übertragung"
     },
     {
       "Id": "art-21.abs-1",
-      "Section": "Recht auf Datenherausgabe oder -übertragung"
+      "Section": "3.2 Recht auf Datenherausgabe oder -übertragung"
     },
     {
       "Id": "art-21.abs-2",
-      "Section": "Recht auf Datenherausgabe oder -übertragung"
+      "Section": "3.2 Recht auf Datenherausgabe oder -übertragung"
     },
     {
       "Id": "art-21.abs-3",
-      "Section": "Recht auf Datenherausgabe oder -übertragung"
+      "Section": "3.2 Recht auf Datenherausgabe oder -übertragung"
     },
     {
       "Id": "art-22",
-      "Section": "Recht auf Datenherausgabe oder -übertragung"
+      "Section": "3.2 Recht auf Datenherausgabe oder -übertragung"
     },
     {
       "Id": "art-23",
-      "Section": "Besondere Bestimmungen zur Datenbearbeitung durch private Personen"
+      "Section": "4 Besondere Bestimmungen zur Datenbearbeitung durch private Personen"
     },
     {
       "Id": "art-23.lit-a",
-      "Section": "Besondere Bestimmungen zur Datenbearbeitung durch private Personen"
+      "Section": "4 Besondere Bestimmungen zur Datenbearbeitung durch private Personen"
     },
     {
       "Id": "art-23.lit-b",
-      "Section": "Besondere Bestimmungen zur Datenbearbeitung durch private Personen"
+      "Section": "4 Besondere Bestimmungen zur Datenbearbeitung durch private Personen"
     },
     {
       "Id": "art-23.lit-c",
-      "Section": "Besondere Bestimmungen zur Datenbearbeitung durch private Personen"
+      "Section": "4 Besondere Bestimmungen zur Datenbearbeitung durch private Personen"
     },
     {
       "Id": "art-24",
-      "Section": "Besondere Bestimmungen zur Datenbearbeitung durch private Personen"
+      "Section": "4 Besondere Bestimmungen zur Datenbearbeitung durch private Personen"
     },
     {
       "Id": "art-24.lit-a",
-      "Section": "Besondere Bestimmungen zur Datenbearbeitung durch private Personen"
+      "Section": "4 Besondere Bestimmungen zur Datenbearbeitung durch private Personen"
     },
     {
       "Id": "art-24.lit-b",
-      "Section": "Besondere Bestimmungen zur Datenbearbeitung durch private Personen"
+      "Section": "4 Besondere Bestimmungen zur Datenbearbeitung durch private Personen"
     },
     {
       "Id": "art-25",
-      "Section": "Datenschutzberaterin oder -berater"
+      "Section": "5.1 Datenschutzberaterin oder -berater"
     },
     {
       "Id": "art-26",
-      "Section": "Datenschutzberaterin oder -berater"
+      "Section": "5.1 Datenschutzberaterin oder -berater"
     },
     {
       "Id": "art-26.abs-1",
-      "Section": "Datenschutzberaterin oder -berater"
+      "Section": "5.1 Datenschutzberaterin oder -berater"
     },
     {
       "Id": "art-26.abs-1.lit-a",
-      "Section": "Datenschutzberaterin oder -berater"
+      "Section": "5.1 Datenschutzberaterin oder -berater"
     },
     {
       "Id": "art-26.abs-1.lit-b",
-      "Section": "Datenschutzberaterin oder -berater"
+      "Section": "5.1 Datenschutzberaterin oder -berater"
     },
     {
       "Id": "art-26.abs-2",
-      "Section": "Datenschutzberaterin oder -berater"
+      "Section": "5.1 Datenschutzberaterin oder -berater"
     },
     {
       "Id": "art-26.abs-2.lit-a",
-      "Section": "Datenschutzberaterin oder -berater"
+      "Section": "5.1 Datenschutzberaterin oder -berater"
     },
     {
       "Id": "art-26.abs-2.lit-a.ziff-1",
-      "Section": "Datenschutzberaterin oder -berater"
+      "Section": "5.1 Datenschutzberaterin oder -berater"
     },
     {
       "Id": "art-26.abs-2.lit-a.ziff-2",
-      "Section": "Datenschutzberaterin oder -berater"
+      "Section": "5.1 Datenschutzberaterin oder -berater"
     },
     {
       "Id": "art-26.abs-2.lit-b",
-      "Section": "Datenschutzberaterin oder -berater"
+      "Section": "5.1 Datenschutzberaterin oder -berater"
     },
     {
       "Id": "art-26.abs-2.lit-c",
-      "Section": "Datenschutzberaterin oder -berater"
+      "Section": "5.1 Datenschutzberaterin oder -berater"
     },
     {
       "Id": "art-27",
-      "Section": "Datenschutzberaterin oder -berater"
+      "Section": "5.1 Datenschutzberaterin oder -berater"
     },
     {
       "Id": "art-27.abs-1",
-      "Section": "Datenschutzberaterin oder -berater"
+      "Section": "5.1 Datenschutzberaterin oder -berater"
     },
     {
       "Id": "art-27.abs-1.lit-a",
-      "Section": "Datenschutzberaterin oder -berater"
+      "Section": "5.1 Datenschutzberaterin oder -berater"
     },
     {
       "Id": "art-27.abs-1.lit-b",
-      "Section": "Datenschutzberaterin oder -berater"
+      "Section": "5.1 Datenschutzberaterin oder -berater"
     },
     {
       "Id": "art-27.abs-2",
-      "Section": "Datenschutzberaterin oder -berater"
+      "Section": "5.1 Datenschutzberaterin oder -berater"
     },
     {
       "Id": "art-28",
-      "Section": "Datenschutzberaterin oder -berater"
+      "Section": "5.1 Datenschutzberaterin oder -berater"
     },
     {
       "Id": "art-29",
-      "Section": "Informationspflichten"
+      "Section": "5.2 Informationspflichten"
     },
     {
       "Id": "art-30",
-      "Section": "Informationspflichten"
+      "Section": "5.2 Informationspflichten"
     },
     {
       "Id": "art-31",
-      "Section": "Meldung der Projekte zur automatisierten Bearbeitung von Personendaten an den EDÖB"
+      "Section": "5.3 Meldung der Projekte zur automatisierten Bearbeitung von Personendaten an den EDÖB"
     },
     {
       "Id": "art-31.abs-1",
-      "Section": "Meldung der Projekte zur automatisierten Bearbeitung von Personendaten an den EDÖB"
+      "Section": "5.3 Meldung der Projekte zur automatisierten Bearbeitung von Personendaten an den EDÖB"
     },
     {
       "Id": "art-31.abs-2",
-      "Section": "Meldung der Projekte zur automatisierten Bearbeitung von Personendaten an den EDÖB"
+      "Section": "5.3 Meldung der Projekte zur automatisierten Bearbeitung von Personendaten an den EDÖB"
     },
     {
       "Id": "art-31.abs-3",
-      "Section": "Meldung der Projekte zur automatisierten Bearbeitung von Personendaten an den EDÖB"
+      "Section": "5.3 Meldung der Projekte zur automatisierten Bearbeitung von Personendaten an den EDÖB"
     },
     {
       "Id": "art-31.abs-4",
-      "Section": "Meldung der Projekte zur automatisierten Bearbeitung von Personendaten an den EDÖB"
+      "Section": "5.3 Meldung der Projekte zur automatisierten Bearbeitung von Personendaten an den EDÖB"
     },
     {
       "Id": "art-32",
-      "Section": "Pilotversuche"
+      "Section": "5.4 Pilotversuche"
     },
     {
       "Id": "art-32.lit-a",
-      "Section": "Pilotversuche"
+      "Section": "5.4 Pilotversuche"
     },
     {
       "Id": "art-32.lit-b",
-      "Section": "Pilotversuche"
+      "Section": "5.4 Pilotversuche"
     },
     {
       "Id": "art-32.lit-c",
-      "Section": "Pilotversuche"
+      "Section": "5.4 Pilotversuche"
     },
     {
       "Id": "art-33",
-      "Section": "Pilotversuche"
+      "Section": "5.4 Pilotversuche"
     },
     {
       "Id": "art-33.abs-1",
-      "Section": "Pilotversuche"
+      "Section": "5.4 Pilotversuche"
     },
     {
       "Id": "art-33.abs-2",
-      "Section": "Pilotversuche"
+      "Section": "5.4 Pilotversuche"
     },
     {
       "Id": "art-33.abs-2.lit-a",
-      "Section": "Pilotversuche"
+      "Section": "5.4 Pilotversuche"
     },
     {
       "Id": "art-33.abs-2.lit-b",
-      "Section": "Pilotversuche"
+      "Section": "5.4 Pilotversuche"
     },
     {
       "Id": "art-33.abs-2.lit-c",
-      "Section": "Pilotversuche"
+      "Section": "5.4 Pilotversuche"
     },
     {
       "Id": "art-33.abs-2.lit-d",
-      "Section": "Pilotversuche"
+      "Section": "5.4 Pilotversuche"
     },
     {
       "Id": "art-33.abs-2.lit-e",
-      "Section": "Pilotversuche"
+      "Section": "5.4 Pilotversuche"
     },
     {
       "Id": "art-33.abs-2.lit-f",
-      "Section": "Pilotversuche"
+      "Section": "5.4 Pilotversuche"
     },
     {
       "Id": "art-33.abs-3",
-      "Section": "Pilotversuche"
+      "Section": "5.4 Pilotversuche"
     },
     {
       "Id": "art-33.abs-4",
-      "Section": "Pilotversuche"
+      "Section": "5.4 Pilotversuche"
     },
     {
       "Id": "art-33.abs-5",
-      "Section": "Pilotversuche"
+      "Section": "5.4 Pilotversuche"
     },
     {
       "Id": "art-33.abs-6",
-      "Section": "Pilotversuche"
+      "Section": "5.4 Pilotversuche"
     },
     {
       "Id": "art-34",
-      "Section": "Pilotversuche"
+      "Section": "5.4 Pilotversuche"
     },
     {
       "Id": "art-34.abs-1",
-      "Section": "Pilotversuche"
+      "Section": "5.4 Pilotversuche"
     },
     {
       "Id": "art-34.abs-2",
-      "Section": "Pilotversuche"
+      "Section": "5.4 Pilotversuche"
     },
     {
       "Id": "art-35",
-      "Section": "Datenbearbeitung für nicht personenbezogene Zwecke"
+      "Section": "5.5 Datenbearbeitung für nicht personenbezogene Zwecke"
     },
     {
       "Id": "art-36",
-      "Section": "Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter"
+      "Section": "6 Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter"
     },
     {
       "Id": "art-36.abs-1",
-      "Section": "Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter"
+      "Section": "6 Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter"
     },
     {
       "Id": "art-36.abs-2",
-      "Section": "Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter"
+      "Section": "6 Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter"
     },
     {
       "Id": "art-37",
-      "Section": "Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter"
+      "Section": "6 Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter"
     },
     {
       "Id": "art-37.abs-1",
-      "Section": "Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter"
+      "Section": "6 Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter"
     },
     {
       "Id": "art-37.abs-2",
-      "Section": "Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter"
+      "Section": "6 Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter"
     },
     {
       "Id": "art-37a",
-      "Section": "Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter"
+      "Section": "6 Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter"
     },
     {
       "Id": "art-38",
-      "Section": "Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter"
+      "Section": "6 Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter"
     },
     {
       "Id": "art-38.abs-1",
-      "Section": "Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter"
+      "Section": "6 Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter"
     },
     {
       "Id": "art-38.abs-2",
-      "Section": "Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter"
+      "Section": "6 Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter"
     },
     {
       "Id": "art-39",
-      "Section": "Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter"
+      "Section": "6 Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter"
     },
     {
       "Id": "art-39.lit-a",
-      "Section": "Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter"
+      "Section": "6 Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter"
     },
     {
       "Id": "art-39.lit-b",
-      "Section": "Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter"
+      "Section": "6 Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter"
     },
     {
       "Id": "art-39.lit-c",
-      "Section": "Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter"
+      "Section": "6 Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter"
     },
     {
       "Id": "art-39.lit-d",
-      "Section": "Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter"
+      "Section": "6 Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter"
     },
     {
       "Id": "art-39.lit-e",
-      "Section": "Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter"
+      "Section": "6 Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter"
     },
     {
       "Id": "art-39.lit-f",
-      "Section": "Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter"
+      "Section": "6 Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter"
     },
     {
       "Id": "art-39.lit-g",
-      "Section": "Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter"
+      "Section": "6 Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter"
     },
     {
       "Id": "art-39.lit-h",
-      "Section": "Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter"
+      "Section": "6 Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter"
     },
     {
       "Id": "art-39.lit-i",
-      "Section": "Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter"
+      "Section": "6 Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter"
     },
     {
       "Id": "art-39.lit-j",
-      "Section": "Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter"
+      "Section": "6 Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter"
     },
     {
       "Id": "art-40",
-      "Section": "Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter"
+      "Section": "6 Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter"
     },
     {
       "Id": "art-41",
-      "Section": "Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter"
+      "Section": "6 Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter"
     },
     {
       "Id": "art-41.abs-2",
-      "Section": "Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter"
+      "Section": "6 Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter"
     },
     {
       "Id": "art-42",
-      "Section": "Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter"
+      "Section": "6 Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter"
     },
     {
       "Id": "art-42.abs-1",
-      "Section": "Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter"
+      "Section": "6 Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter"
     },
     {
       "Id": "art-42.abs-2",
-      "Section": "Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter"
+      "Section": "6 Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter"
     },
     {
       "Id": "art-43",
-      "Section": "Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter"
+      "Section": "6 Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter"
     },
     {
       "Id": "art-44",
-      "Section": "Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter"
+      "Section": "6 Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter"
     },
     {
       "Id": "art-44.abs-1",
-      "Section": "Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter"
+      "Section": "6 Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter"
     },
     {
       "Id": "art-44.abs-2",
-      "Section": "Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter"
+      "Section": "6 Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter"
     },
     {
       "Id": "art-44.abs-3",
-      "Section": "Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter"
+      "Section": "6 Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter"
     },
     {
       "Id": "art-44.abs-4",
-      "Section": "Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter"
+      "Section": "6 Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter"
     },
     {
       "Id": "art-44.abs-5",
-      "Section": "Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter"
+      "Section": "6 Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter"
     },
     {
       "Id": "art-45",
-      "Section": "Schlussbestimmungen"
+      "Section": "7 Schlussbestimmungen"
     },
     {
       "Id": "art-46",
-      "Section": "Schlussbestimmungen"
+      "Section": "7 Schlussbestimmungen"
     },
     {
       "Id": "art-46.abs-1",
-      "Section": "Schlussbestimmungen"
+      "Section": "7 Schlussbestimmungen"
     },
     {
       "Id": "art-46.abs-2",
-      "Section": "Schlussbestimmungen"
+      "Section": "7 Schlussbestimmungen"
     },
     {
       "Id": "art-46.abs-3",
-      "Section": "Schlussbestimmungen"
+      "Section": "7 Schlussbestimmungen"
     },
     {
       "Id": "art-47",
-      "Section": "Schlussbestimmungen"
+      "Section": "7 Schlussbestimmungen"
     }
   ]
 }

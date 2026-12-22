@@ -7,459 +7,459 @@
   "Requirements": [
     {
       "Id": "rz-1",
-      "Section": "Gegenstand und Geltungsbereich"
+      "Section": "I Gegenstand und Geltungsbereich"
     },
     {
       "Id": "rz-2",
-      "Section": "Gegenstand und Geltungsbereich"
+      "Section": "I Gegenstand und Geltungsbereich"
     },
     {
       "Id": "rz-3",
-      "Section": "Begriffe"
+      "Section": "II Begriffe"
     },
     {
       "Id": "rz-4",
-      "Section": "Begriffe"
+      "Section": "II Begriffe"
     },
     {
       "Id": "rz-5",
-      "Section": "Begriffe"
+      "Section": "II Begriffe"
     },
     {
       "Id": "rz-6",
-      "Section": "Begriffe"
+      "Section": "II Begriffe"
     },
     {
       "Id": "rz-7",
-      "Section": "Begriffe"
+      "Section": "II Begriffe"
     },
     {
       "Id": "rz-8",
-      "Section": "Begriffe"
+      "Section": "II Begriffe"
     },
     {
       "Id": "rz-9",
-      "Section": "Begriffe"
+      "Section": "II Begriffe"
     },
     {
       "Id": "rz-10",
-      "Section": "Begriffe"
+      "Section": "II Begriffe"
     },
     {
       "Id": "rz-11",
-      "Section": "Begriffe"
+      "Section": "II Begriffe"
     },
     {
       "Id": "rz-12",
-      "Section": "Begriffe"
+      "Section": "II Begriffe"
     },
     {
       "Id": "rz-13",
-      "Section": "Begriffe"
+      "Section": "II Begriffe"
     },
     {
       "Id": "rz-14",
-      "Section": "Begriffe"
+      "Section": "II Begriffe"
     },
     {
       "Id": "rz-15",
-      "Section": "Begriffe"
+      "Section": "II Begriffe"
     },
     {
       "Id": "rz-16",
-      "Section": "Begriffe"
+      "Section": "II Begriffe"
     },
     {
       "Id": "rz-17",
-      "Section": "Begriffe"
+      "Section": "II Begriffe"
     },
     {
       "Id": "rz-18",
-      "Section": "Begriffe"
+      "Section": "II Begriffe"
     },
     {
       "Id": "rz-19",
-      "Section": "Proportionalitätsprinzip"
+      "Section": "III Proportionalitätsprinzip"
     },
     {
       "Id": "rz-20",
-      "Section": "Proportionalitätsprinzip"
+      "Section": "III Proportionalitätsprinzip"
     },
     {
       "Id": "rz-21",
-      "Section": "Proportionalitätsprinzip"
+      "Section": "III Proportionalitätsprinzip"
     },
     {
       "Id": "rz-22",
-      "Section": "Übergreifendes Management der operationellen Risiken"
+      "Section": "IV.A Übergreifendes Management der operationellen Risiken"
     },
     {
       "Id": "rz-23",
-      "Section": "Übergreifendes Management der operationellen Risiken"
+      "Section": "IV.A Übergreifendes Management der operationellen Risiken"
     },
     {
       "Id": "rz-24",
-      "Section": "Übergreifendes Management der operationellen Risiken"
+      "Section": "IV.A Übergreifendes Management der operationellen Risiken"
     },
     {
       "Id": "rz-25",
-      "Section": "Übergreifendes Management der operationellen Risiken"
+      "Section": "IV.A Übergreifendes Management der operationellen Risiken"
     },
     {
       "Id": "rz-26",
-      "Section": "Übergreifendes Management der operationellen Risiken"
+      "Section": "IV.A Übergreifendes Management der operationellen Risiken"
     },
     {
       "Id": "rz-27",
-      "Section": "Übergreifendes Management der operationellen Risiken"
+      "Section": "IV.A Übergreifendes Management der operationellen Risiken"
     },
     {
       "Id": "rz-28",
-      "Section": "Übergreifendes Management der operationellen Risiken"
+      "Section": "IV.A Übergreifendes Management der operationellen Risiken"
     },
     {
       "Id": "rz-29",
-      "Section": "Übergreifendes Management der operationellen Risiken"
+      "Section": "IV.A Übergreifendes Management der operationellen Risiken"
     },
     {
       "Id": "rz-30",
-      "Section": "Übergreifendes Management der operationellen Risiken"
+      "Section": "IV.A Übergreifendes Management der operationellen Risiken"
     },
     {
       "Id": "rz-31",
-      "Section": "Übergreifendes Management der operationellen Risiken"
+      "Section": "IV.A Übergreifendes Management der operationellen Risiken"
     },
     {
       "Id": "rz-32",
-      "Section": "Übergreifendes Management der operationellen Risiken"
+      "Section": "IV.A Übergreifendes Management der operationellen Risiken"
     },
     {
       "Id": "rz-33",
-      "Section": "Übergreifendes Management der operationellen Risiken"
+      "Section": "IV.A Übergreifendes Management der operationellen Risiken"
     },
     {
       "Id": "rz-34",
-      "Section": "Übergreifendes Management der operationellen Risiken"
+      "Section": "IV.A Übergreifendes Management der operationellen Risiken"
     },
     {
       "Id": "rz-35",
-      "Section": "Übergreifendes Management der operationellen Risiken"
+      "Section": "IV.A Übergreifendes Management der operationellen Risiken"
     },
     {
       "Id": "rz-36",
-      "Section": "Übergreifendes Management der operationellen Risiken"
+      "Section": "IV.A Übergreifendes Management der operationellen Risiken"
     },
     {
       "Id": "rz-37",
-      "Section": "Übergreifendes Management der operationellen Risiken"
+      "Section": "IV.A Übergreifendes Management der operationellen Risiken"
     },
     {
       "Id": "rz-38",
-      "Section": "Übergreifendes Management der operationellen Risiken"
+      "Section": "IV.A Übergreifendes Management der operationellen Risiken"
     },
     {
       "Id": "rz-39",
-      "Section": "Übergreifendes Management der operationellen Risiken"
+      "Section": "IV.A Übergreifendes Management der operationellen Risiken"
     },
     {
       "Id": "rz-40",
-      "Section": "Übergreifendes Management der operationellen Risiken"
+      "Section": "IV.A Übergreifendes Management der operationellen Risiken"
     },
     {
       "Id": "rz-41",
-      "Section": "Übergreifendes Management der operationellen Risiken"
+      "Section": "IV.A Übergreifendes Management der operationellen Risiken"
     },
     {
       "Id": "rz-42",
-      "Section": "Übergreifendes Management der operationellen Risiken"
+      "Section": "IV.A Übergreifendes Management der operationellen Risiken"
     },
     {
       "Id": "rz-43",
-      "Section": "Übergreifendes Management der operationellen Risiken"
+      "Section": "IV.A Übergreifendes Management der operationellen Risiken"
     },
     {
       "Id": "rz-44",
-      "Section": "Übergreifendes Management der operationellen Risiken"
+      "Section": "IV.A Übergreifendes Management der operationellen Risiken"
     },
     {
       "Id": "rz-45",
-      "Section": "Übergreifendes Management der operationellen Risiken"
+      "Section": "IV.A Übergreifendes Management der operationellen Risiken"
     },
     {
       "Id": "rz-46",
-      "Section": "Übergreifendes Management der operationellen Risiken"
+      "Section": "IV.A Übergreifendes Management der operationellen Risiken"
     },
     {
       "Id": "rz-47",
-      "Section": "IKT-Strategie und Governance"
+      "Section": "IV.B.a IKT-Strategie und Governance"
     },
     {
       "Id": "rz-48",
-      "Section": "IKT-Strategie und Governance"
+      "Section": "IV.B.a IKT-Strategie und Governance"
     },
     {
       "Id": "rz-49",
-      "Section": "IKT-Strategie und Governance"
+      "Section": "IV.B.a IKT-Strategie und Governance"
     },
     {
       "Id": "rz-50",
-      "Section": "Änderungsmanagement (Change Management)"
+      "Section": "IV.B.b Änderungsmanagement (Change Management)"
     },
     {
       "Id": "rz-51",
-      "Section": "Änderungsmanagement (Change Management)"
+      "Section": "IV.B.b Änderungsmanagement (Change Management)"
     },
     {
       "Id": "rz-52",
-      "Section": "Änderungsmanagement (Change Management)"
+      "Section": "IV.B.b Änderungsmanagement (Change Management)"
     },
     {
       "Id": "rz-53",
-      "Section": "IKT-Betrieb (Run, Maintenance)"
+      "Section": "IV.B.c IKT-Betrieb (Run, Maintenance)"
     },
     {
       "Id": "rz-54",
-      "Section": "IKT-Betrieb (Run, Maintenance)"
+      "Section": "IV.B.c IKT-Betrieb (Run, Maintenance)"
     },
     {
       "Id": "rz-55",
-      "Section": "IKT-Betrieb (Run, Maintenance)"
+      "Section": "IV.B.c IKT-Betrieb (Run, Maintenance)"
     },
     {
       "Id": "rz-56",
-      "Section": "IKT-Betrieb (Run, Maintenance)"
+      "Section": "IV.B.c IKT-Betrieb (Run, Maintenance)"
     },
     {
       "Id": "rz-57",
-      "Section": "IKT-Betrieb (Run, Maintenance)"
+      "Section": "IV.B.c IKT-Betrieb (Run, Maintenance)"
     },
     {
       "Id": "rz-58",
-      "Section": "Vorfallmanagement (Incident Management)"
+      "Section": "IV.B.d Vorfallmanagement (Incident Management)"
     },
     {
       "Id": "rz-59",
-      "Section": "Vorfallmanagement (Incident Management)"
+      "Section": "IV.B.d Vorfallmanagement (Incident Management)"
     },
     {
       "Id": "rz-60",
-      "Section": "Vorfallmanagement (Incident Management)"
+      "Section": "IV.B.d Vorfallmanagement (Incident Management)"
     },
     {
       "Id": "rz-61",
-      "Section": "Management der Cyber-Risiken"
+      "Section": "IV.C Management der Cyber-Risiken"
     },
     {
       "Id": "rz-62",
-      "Section": "Management der Cyber-Risiken"
+      "Section": "IV.C Management der Cyber-Risiken"
     },
     {
       "Id": "rz-63",
-      "Section": "Management der Cyber-Risiken"
+      "Section": "IV.C Management der Cyber-Risiken"
     },
     {
       "Id": "rz-64",
-      "Section": "Management der Cyber-Risiken"
+      "Section": "IV.C Management der Cyber-Risiken"
     },
     {
       "Id": "rz-65",
-      "Section": "Management der Cyber-Risiken"
+      "Section": "IV.C Management der Cyber-Risiken"
     },
     {
       "Id": "rz-66",
-      "Section": "Management der Cyber-Risiken"
+      "Section": "IV.C Management der Cyber-Risiken"
     },
     {
       "Id": "rz-67",
-      "Section": "Management der Cyber-Risiken"
+      "Section": "IV.C Management der Cyber-Risiken"
     },
     {
       "Id": "rz-68",
-      "Section": "Management der Cyber-Risiken"
+      "Section": "IV.C Management der Cyber-Risiken"
     },
     {
       "Id": "rz-69",
-      "Section": "Management der Cyber-Risiken"
+      "Section": "IV.C Management der Cyber-Risiken"
     },
     {
       "Id": "rz-70",
-      "Section": "Management der Cyber-Risiken"
+      "Section": "IV.C Management der Cyber-Risiken"
     },
     {
       "Id": "rz-71",
-      "Section": "Management der Risiken kritischer Daten"
+      "Section": "IV.D Management der Risiken kritischer Daten"
     },
     {
       "Id": "rz-72",
-      "Section": "Management der Risiken kritischer Daten"
+      "Section": "IV.D Management der Risiken kritischer Daten"
     },
     {
       "Id": "rz-73",
-      "Section": "Management der Risiken kritischer Daten"
+      "Section": "IV.D Management der Risiken kritischer Daten"
     },
     {
       "Id": "rz-74",
-      "Section": "Management der Risiken kritischer Daten"
+      "Section": "IV.D Management der Risiken kritischer Daten"
     },
     {
       "Id": "rz-75",
-      "Section": "Management der Risiken kritischer Daten"
+      "Section": "IV.D Management der Risiken kritischer Daten"
     },
     {
       "Id": "rz-76",
-      "Section": "Management der Risiken kritischer Daten"
+      "Section": "IV.D Management der Risiken kritischer Daten"
     },
     {
       "Id": "rz-77",
-      "Section": "Management der Risiken kritischer Daten"
+      "Section": "IV.D Management der Risiken kritischer Daten"
     },
     {
       "Id": "rz-78",
-      "Section": "Management der Risiken kritischer Daten"
+      "Section": "IV.D Management der Risiken kritischer Daten"
     },
     {
       "Id": "rz-79",
-      "Section": "Management der Risiken kritischer Daten"
+      "Section": "IV.D Management der Risiken kritischer Daten"
     },
     {
       "Id": "rz-80",
-      "Section": "Management der Risiken kritischer Daten"
+      "Section": "IV.D Management der Risiken kritischer Daten"
     },
     {
       "Id": "rz-81",
-      "Section": "Management der Risiken kritischer Daten"
+      "Section": "IV.D Management der Risiken kritischer Daten"
     },
     {
       "Id": "rz-82",
-      "Section": "Management der Risiken kritischer Daten"
+      "Section": "IV.D Management der Risiken kritischer Daten"
     },
     {
       "Id": "rz-83",
-      "Section": "Business Continuity Management (BCM)"
+      "Section": "IV.E Business Continuity Management (BCM)"
     },
     {
       "Id": "rz-84",
-      "Section": "Business Continuity Management (BCM)"
+      "Section": "IV.E Business Continuity Management (BCM)"
     },
     {
       "Id": "rz-85",
-      "Section": "Business Continuity Management (BCM)"
+      "Section": "IV.E Business Continuity Management (BCM)"
     },
     {
       "Id": "rz-86",
-      "Section": "Business Continuity Management (BCM)"
+      "Section": "IV.E Business Continuity Management (BCM)"
     },
     {
       "Id": "rz-87",
-      "Section": "Business Continuity Management (BCM)"
+      "Section": "IV.E Business Continuity Management (BCM)"
     },
     {
       "Id": "rz-88",
-      "Section": "Business Continuity Management (BCM)"
+      "Section": "IV.E Business Continuity Management (BCM)"
     },
     {
       "Id": "rz-89",
-      "Section": "Business Continuity Management (BCM)"
+      "Section": "IV.E Business Continuity Management (BCM)"
     },
     {
       "Id": "rz-90",
-      "Section": "Business Continuity Management (BCM)"
+      "Section": "IV.E Business Continuity Management (BCM)"
     },
     {
       "Id": "rz-91",
-      "Section": "Business Continuity Management (BCM)"
+      "Section": "IV.E Business Continuity Management (BCM)"
     },
     {
       "Id": "rz-92",
-      "Section": "Business Continuity Management (BCM)"
+      "Section": "IV.E Business Continuity Management (BCM)"
     },
     {
       "Id": "rz-93",
-      "Section": "Business Continuity Management (BCM)"
+      "Section": "IV.E Business Continuity Management (BCM)"
     },
     {
       "Id": "rz-94",
-      "Section": "Business Continuity Management (BCM)"
+      "Section": "IV.E Business Continuity Management (BCM)"
     },
     {
       "Id": "rz-95",
-      "Section": "Business Continuity Management (BCM)"
+      "Section": "IV.E Business Continuity Management (BCM)"
     },
     {
       "Id": "rz-96",
-      "Section": "Business Continuity Management (BCM)"
+      "Section": "IV.E Business Continuity Management (BCM)"
     },
     {
       "Id": "rz-97",
-      "Section": "Management der Risiken aus dem grenzüberschreitenden Dienstleistungsgeschäft"
+      "Section": "IV.F Management der Risiken aus dem grenzüberschreitenden Dienstleistungsgeschäft"
     },
     {
       "Id": "rz-98",
-      "Section": "Management der Risiken aus dem grenzüberschreitenden Dienstleistungsgeschäft"
+      "Section": "IV.F Management der Risiken aus dem grenzüberschreitenden Dienstleistungsgeschäft"
     },
     {
       "Id": "rz-99",
-      "Section": "Management der Risiken aus dem grenzüberschreitenden Dienstleistungsgeschäft"
+      "Section": "IV.F Management der Risiken aus dem grenzüberschreitenden Dienstleistungsgeschäft"
     },
     {
       "Id": "rz-100",
-      "Section": "Management der Risiken aus dem grenzüberschreitenden Dienstleistungsgeschäft"
+      "Section": "IV.F Management der Risiken aus dem grenzüberschreitenden Dienstleistungsgeschäft"
     },
     {
       "Id": "rz-101",
-      "Section": "Sicherstellung der operationellen Resilienz"
+      "Section": "V Sicherstellung der operationellen Resilienz"
     },
     {
       "Id": "rz-102",
-      "Section": "Sicherstellung der operationellen Resilienz"
+      "Section": "V Sicherstellung der operationellen Resilienz"
     },
     {
       "Id": "rz-103",
-      "Section": "Sicherstellung der operationellen Resilienz"
+      "Section": "V Sicherstellung der operationellen Resilienz"
     },
     {
       "Id": "rz-104",
-      "Section": "Sicherstellung der operationellen Resilienz"
+      "Section": "V Sicherstellung der operationellen Resilienz"
     },
     {
       "Id": "rz-105",
-      "Section": "Sicherstellung der operationellen Resilienz"
+      "Section": "V Sicherstellung der operationellen Resilienz"
     },
     {
       "Id": "rz-106",
-      "Section": "Sicherstellung der operationellen Resilienz"
+      "Section": "V Sicherstellung der operationellen Resilienz"
     },
     {
       "Id": "rz-107",
-      "Section": "Sicherstellung der operationellen Resilienz"
+      "Section": "V Sicherstellung der operationellen Resilienz"
     },
     {
       "Id": "rz-108",
-      "Section": "Sicherstellung der operationellen Resilienz"
+      "Section": "V Sicherstellung der operationellen Resilienz"
     },
     {
       "Id": "rz-109",
-      "Section": "Sicherstellung der operationellen Resilienz"
+      "Section": "V Sicherstellung der operationellen Resilienz"
     },
     {
       "Id": "rz-110",
-      "Section": "Sicherstellung der operationellen Resilienz"
+      "Section": "V Sicherstellung der operationellen Resilienz"
     },
     {
       "Id": "rz-111",
-      "Section": "Sicherstellung der operationellen Resilienz"
+      "Section": "V Sicherstellung der operationellen Resilienz"
     },
     {
       "Id": "rz-112",
-      "Section": "Weiterführung von kritischen Dienstleistungen bei der Abwicklung und Sanierung von systemrelevanten Banken"
+      "Section": "VI Weiterführung von kritischen Dienstleistungen bei der Abwicklung und Sanierung von systemrelevanten Banken"
     },
     {
       "Id": "rz-113",
-      "Section": "Betreffend die Sicherstellung der operationellen Resilienz"
+      "Section": "VII.A Betreffend die Sicherstellung der operationellen Resilienz"
     },
     {
       "Id": "rz-114",
-      "Section": "Betreffend die Eigenmittelanforderungen für operationelle Risiken"
+      "Section": "VII.B Betreffend die Eigenmittelanforderungen für operationelle Risiken"
     }
   ]
 }

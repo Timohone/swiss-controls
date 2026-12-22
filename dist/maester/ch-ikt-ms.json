@@ -3,7 +3,7 @@
   "Name": "IKT-Minimalstandard",
   "Version": "2023-05-15",
   "Url": "https://www.bacs.admin.ch/dam/de/sd-web/dJRSfIeFXoTP/ikt-minimalstandard-2023-de.pdf",
-  "Notes": "Requirement ids of Minimalstandard zur Verbesserung der IKT-Resilienz. Full text: https://raw.githubusercontent.com/Timohone/swiss-controls/main/dist/oscal/ch-ikt-ms.json",
+  "Notes": "Requirement ids of Minimalstandard zur Verbesserung der IKT-Resilienz. Full text: https://raw.githubusercontent.com/Timohone/swiss-controls/main/dist/oscal/ch-ikt-ms.json Text: Bundesamt für wirtschaftliche Landesversorgung BWL; «Minimalstandard zur Verbesserung der IKT-Resilienz», Bern, 2018, Revision Mai 2023, NIST SP 800-53 Rev. 5 und ISO 27001:2022. Licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: converted to OSCAL, line breaks and hyphenation removed, only Part 2 included. No endorsement by BWL or BACS is implied.",
   "Requirements": [
     {
       "Id": "ID.AM-1",

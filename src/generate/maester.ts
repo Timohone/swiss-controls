@@ -16,9 +16,17 @@ function controlReqs(c: Control, Section?: string): Requirement[] {
   return [{ Id: c.id, ...(Section && { Section }) }, ...c.controls.flatMap((x) => controlReqs(x, Section))];
 }
 
-// Section is the nearest group's title; ids of the standard itself (upper case, e.g. PR.AC) are prefixed because their titles carry no number.
+// kap-2.abschn-1 -> 2.1 (Fedlex), kap-iv.b.a -> IV.B.a (FINMA), PR.AC stays.
+export function sectionLabel(id: string): string {
+  if (!id.startsWith('kap-')) return id;
+  const [first, ...rest] = id.slice(4).split('.');
+  if (/^\d/.test(first)) return [first, ...rest.map((s) => s.replace(/^abschn-/, ''))].join('.');
+  return [first.toUpperCase(), ...rest.map((s, i) => (i === 0 ? s.toUpperCase() : s))].join('.');
+}
+
+// Section is the nearest group's label and title.
 function groupReqs(g: Group): Requirement[] {
-  const Section = /^[A-Z]/.test(g.id) ? `${g.id} ${g.title}` : g.title;
+  const Section = `${sectionLabel(g.id)} ${g.title}`;
   return [...g.groups.flatMap(groupReqs), ...g.controls.flatMap((c) => controlReqs(c, Section))];
 }
 
@@ -29,7 +37,7 @@ export function toMaesterFramework(act: ParsedAct, oscalUrl: string): MaesterFra
     Name: meta.shortName,
     Version: meta.version,
     Url: meta.sourceUrl,
-    Notes: `Requirement ids of ${meta.name}. Full text: ${oscalUrl}`,
+    Notes: `Requirement ids of ${meta.name}. Full text: ${oscalUrl}${meta.rights ? ` ${meta.rights}` : ''}`,
     Requirements: [...act.groups.flatMap(groupReqs), ...act.controls.flatMap((c) => controlReqs(c))],
   };
 }
