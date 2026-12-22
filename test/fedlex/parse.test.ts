@@ -72,3 +72,35 @@ describe('parseAkn', () => {
     }
   });
 });
+
+describe('repealed articles', () => {
+  const act = (articles: string): string => `<akomaNtoso><act><meta><identification>
+    <FRBRWork><FRBRname xml:lang="de" value="Testerlass" shortForm="TE"/></FRBRWork>
+    <FRBRExpression><FRBRuri value="https://example.org/x"/><FRBRdate name="jolux:dateApplicability" date="2025-01-01"/><FRBRdate name="jolux:dateEntryInForce" date="2025-01-01"/></FRBRExpression>
+    </identification></meta><body>${articles}</body></act></akomaNtoso>`;
+  const note = '<authorialNote><p> Aufgehoben durch Ziff. I des BG vom 1. Jan. 2025.</p></authorialNote>';
+  const xml = act(
+    `<article eId="art_1"><num><b>Art. 1</b></num><heading>Titel${note}</heading><paragraph eId="art_1/para_1"><num>1</num><content><p>Text</p></content></paragraph></article>` +
+      `<article eId="art_2"><num><b>Art. 2</b></num><heading>…</heading><paragraph eId="art_2/para_1"><content><p>…</p></content></paragraph></article>` +
+      `<article eId="art_3"><num><b>Art. 3</b></num><heading>Alt</heading>` +
+      `<paragraph eId="art_3/para_1"><num>1</num><content><p>…${note}</p></content></paragraph>` +
+      `<paragraph eId="art_3/para_2"><num>2</num><content><p>…${note}</p></content></paragraph></article>` +
+      `<article eId="art_4"><num><b>Art. 4</b></num><heading>Aktiv</heading><paragraph eId="art_4/para_1"><num>1</num><content><p>Text</p></content></paragraph></article>`,
+  );
+  const parsed = parseAkn(xml, 'ch-test', '1.1');
+
+  test('heading note, ellipsis title and all-withdrawn paragraphs withdraw the article', () => {
+    for (const id of ['art-1', 'art-2', 'art-3']) {
+      const a = find(parsed, id);
+      expect(a.status, id).toBe('withdrawn');
+      expect(a.title, id).toBeUndefined();
+      expect(a.text, id).toBeUndefined();
+      expect(a.controls.every((c) => c.status === 'withdrawn' && c.text === undefined), id).toBe(true);
+    }
+  });
+
+  test('an ordinary article stays active', () => {
+    expect(find(parsed, 'art-4')).toMatchObject({ status: 'active', title: 'Aktiv' });
+    expect(find(parsed, 'art-4.abs-1')).toMatchObject({ status: 'active', text: 'Text' });
+  });
+});

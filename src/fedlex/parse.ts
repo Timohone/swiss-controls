@@ -44,13 +44,21 @@ function build(id: string, title: string | undefined, src: Element, subs: Elemen
   return c;
 }
 
+const withdrawAll = (c: Control): Control => ({ id: c.id, status: 'withdrawn', controls: c.controls.map(withdrawAll) });
+
 function article(el: Element): Control {
-  const title = textOf(named(el, 'heading')[0] ?? el) || undefined;
+  const heading = named(el, 'heading')[0];
+  const title = textOf(heading ?? el) || undefined;
   const paras = named(el, 'paragraph');
   const single = paras.length === 1 && paras[0].getAttribute('eId')?.endsWith('/para');
-  return single
-    ? build(eIdToId(el.getAttribute('eId')!), title, paras[0], [])
-    : build(eIdToId(el.getAttribute('eId')!), title, el, paras);
+  const id = eIdToId(el.getAttribute('eId')!);
+  const c = single ? build(id, title, paras[0], []) : build(id, title, el, paras);
+  const repealed =
+    [...named(el, 'num'), ...(heading ? [heading] : [])].some(isRepealed) ||
+    title === '…' ||
+    c.text === '…' ||
+    (!c.text && c.controls.length > 0 && c.controls.every((x) => x.status === 'withdrawn'));
+  return repealed ? withdrawAll(c) : c;
 }
 
 function walk(el: Element, groups: Group[], controls: Control[]): void {
