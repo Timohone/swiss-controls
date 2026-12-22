@@ -11,7 +11,7 @@ Next: FINMA Circular 2023/1 and the IKT-Minimalstandard.
 | `ch-dsg` | Federal Act on Data Protection (DSG) | 235.1 | 2025-07-07 | [OSCAL](dist/oscal/ch-dsg.json), [Maester](dist/maester/ch-dsg.json) |
 | `ch-dsv` | Data Protection Ordinance (DSV) | 235.11 | 2025-12-01 | [OSCAL](dist/oscal/ch-dsv.json), [Maester](dist/maester/ch-dsv.json) |
 
-Each article becomes a control. Paragraphs and letters become nested controls. The OSCAL files are validated against the official OSCAL JSON schema. The Maester files are frameworks that link back to the OSCAL catalog.
+Each article becomes a control. Paragraphs and letters become nested controls. Annexes of the acts are not imported, because they amend other acts. The OSCAL files are validated against the official OSCAL JSON schema. `schemas/oscal_catalog_schema.json` is the unmodified NIST OSCAL v1.2.3 schema (public domain, US government work). The Maester files are frameworks that link back to the OSCAL catalog.
 
 ## Structure
 
@@ -22,6 +22,8 @@ Each article becomes a control. Paragraphs and letters become nested controls. T
 CI rebuilds `dist/` and fails if the committed files differ.
 
 ## Updating
+
+Requires Node >= 24.
 
 ```
 npm ci
