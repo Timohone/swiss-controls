@@ -12,7 +12,8 @@
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "build": "tsx src/cli/build.ts",
-    "import:fedlex": "tsx src/cli/import-fedlex.ts"
+    "import:fedlex": "tsx src/cli/import-fedlex.ts",
+    "import:finma": "tsx src/cli/import-finma.ts"
   },
   "dependencies": {
     "@xmldom/xmldom": "^0.9.12",

@@ -1,0 +1,408 @@
+meta:
+  key: ch-finma-rs-2023-1
+  name: FINMA-Rundschreiben 2023/1 „Operationelle Risiken und Resilienz – Banken“
+  shortName: FINMA-RS 23/1
+  version: 2022-12-07
+  entryIntoForce: 2024-01-01
+  sourceUrl: https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinma/rundschreiben/finma-rs-2023-01-20221207.pdf
+groups:
+  - id: kap-i
+    groups: []
+    controls:
+      - id: rz-1
+        status: active
+        controls: []
+      - id: rz-2
+        status: active
+        controls: []
+  - id: kap-ii
+    groups: []
+    controls:
+      - id: rz-3
+        status: active
+        controls: []
+      - id: rz-4
+        status: active
+        controls: []
+      - id: rz-5
+        status: active
+        controls: []
+      - id: rz-6
+        status: active
+        controls: []
+      - id: rz-7
+        status: active
+        controls: []
+      - id: rz-8
+        status: active
+        controls: []
+      - id: rz-9
+        status: active
+        controls: []
+      - id: rz-10
+        status: active
+        controls: []
+      - id: rz-11
+        status: active
+        controls: []
+      - id: rz-12
+        status: active
+        controls: []
+      - id: rz-13
+        status: active
+        controls: []
+      - id: rz-14
+        status: active
+        controls: []
+      - id: rz-15
+        status: active
+        controls: []
+      - id: rz-16
+        status: active
+        controls: []
+      - id: rz-17
+        status: active
+        controls: []
+      - id: rz-18
+        status: active
+        controls: []
+  - id: kap-iii
+    groups: []
+    controls:
+      - id: rz-19
+        status: active
+        controls: []
+      - id: rz-20
+        status: active
+        controls: []
+      - id: rz-21
+        status: active
+        controls: []
+  - id: kap-iv
+    groups:
+      - id: kap-iv.a
+        groups: []
+        controls:
+          - id: rz-22
+            status: active
+            controls: []
+          - id: rz-23
+            status: active
+            controls: []
+          - id: rz-24
+            status: active
+            controls: []
+          - id: rz-25
+            status: active
+            controls: []
+          - id: rz-26
+            status: active
+            controls: []
+          - id: rz-27
+            status: active
+            controls: []
+          - id: rz-28
+            status: active
+            controls: []
+          - id: rz-29
+            status: active
+            controls: []
+          - id: rz-30
+            status: active
+            controls: []
+          - id: rz-31
+            status: active
+            controls: []
+          - id: rz-32
+            status: active
+            controls: []
+          - id: rz-33
+            status: active
+            controls: []
+          - id: rz-34
+            status: active
+            controls: []
+          - id: rz-35
+            status: active
+            controls: []
+          - id: rz-36
+            status: active
+            controls: []
+          - id: rz-37
+            status: active
+            controls: []
+          - id: rz-38
+            status: active
+            controls: []
+          - id: rz-39
+            status: active
+            controls: []
+          - id: rz-40
+            status: active
+            controls: []
+          - id: rz-41
+            status: active
+            controls: []
+          - id: rz-42
+            status: active
+            controls: []
+          - id: rz-43
+            status: active
+            controls: []
+          - id: rz-44
+            status: active
+            controls: []
+          - id: rz-45
+            status: active
+            controls: []
+          - id: rz-46
+            status: active
+            controls: []
+      - id: kap-iv.b
+        groups:
+          - id: kap-iv.b.a
+            groups: []
+            controls:
+              - id: rz-47
+                status: active
+                controls: []
+              - id: rz-48
+                status: active
+                controls: []
+              - id: rz-49
+                status: active
+                controls: []
+          - id: kap-iv.b.b
+            groups: []
+            controls:
+              - id: rz-50
+                status: active
+                controls: []
+              - id: rz-51
+                status: active
+                controls: []
+              - id: rz-52
+                status: active
+                controls: []
+          - id: kap-iv.b.c
+            groups: []
+            controls:
+              - id: rz-53
+                status: active
+                controls: []
+              - id: rz-54
+                status: active
+                controls: []
+              - id: rz-55
+                status: active
+                controls: []
+              - id: rz-56
+                status: active
+                controls: []
+              - id: rz-57
+                status: active
+                controls: []
+          - id: kap-iv.b.d
+            groups: []
+            controls:
+              - id: rz-58
+                status: active
+                controls: []
+              - id: rz-59
+                status: active
+                controls: []
+              - id: rz-60
+                status: active
+                controls: []
+        controls: []
+      - id: kap-iv.c
+        groups: []
+        controls:
+          - id: rz-61
+            status: active
+            controls: []
+          - id: rz-62
+            status: active
+            controls: []
+          - id: rz-63
+            status: active
+            controls: []
+          - id: rz-64
+            status: active
+            controls: []
+          - id: rz-65
+            status: active
+            controls: []
+          - id: rz-66
+            status: active
+            controls: []
+          - id: rz-67
+            status: active
+            controls: []
+          - id: rz-68
+            status: active
+            controls: []
+          - id: rz-69
+            status: active
+            controls: []
+          - id: rz-70
+            status: active
+            controls: []
+      - id: kap-iv.d
+        groups: []
+        controls:
+          - id: rz-71
+            status: active
+            controls: []
+          - id: rz-72
+            status: active
+            controls: []
+          - id: rz-73
+            status: active
+            controls: []
+          - id: rz-74
+            status: active
+            controls: []
+          - id: rz-75
+            status: active
+            controls: []
+          - id: rz-76
+            status: active
+            controls: []
+          - id: rz-77
+            status: active
+            controls: []
+          - id: rz-78
+            status: active
+            controls: []
+          - id: rz-79
+            status: active
+            controls: []
+          - id: rz-80
+            status: active
+            controls: []
+          - id: rz-81
+            status: active
+            controls: []
+          - id: rz-82
+            status: active
+            controls: []
+      - id: kap-iv.e
+        groups: []
+        controls:
+          - id: rz-83
+            status: active
+            controls: []
+          - id: rz-84
+            status: active
+            controls: []
+          - id: rz-85
+            status: active
+            controls: []
+          - id: rz-86
+            status: active
+            controls: []
+          - id: rz-87
+            status: active
+            controls: []
+          - id: rz-88
+            status: active
+            controls: []
+          - id: rz-89
+            status: active
+            controls: []
+          - id: rz-90
+            status: active
+            controls: []
+          - id: rz-91
+            status: active
+            controls: []
+          - id: rz-92
+            status: active
+            controls: []
+          - id: rz-93
+            status: active
+            controls: []
+          - id: rz-94
+            status: active
+            controls: []
+          - id: rz-95
+            status: active
+            controls: []
+          - id: rz-96
+            status: active
+            controls: []
+      - id: kap-iv.f
+        groups: []
+        controls:
+          - id: rz-97
+            status: active
+            controls: []
+          - id: rz-98
+            status: active
+            controls: []
+          - id: rz-99
+            status: active
+            controls: []
+          - id: rz-100
+            status: active
+            controls: []
+    controls: []
+  - id: kap-v
+    groups: []
+    controls:
+      - id: rz-101
+        status: active
+        controls: []
+      - id: rz-102
+        status: active
+        controls: []
+      - id: rz-103
+        status: active
+        controls: []
+      - id: rz-104
+        status: active
+        controls: []
+      - id: rz-105
+        status: active
+        controls: []
+      - id: rz-106
+        status: active
+        controls: []
+      - id: rz-107
+        status: active
+        controls: []
+      - id: rz-108
+        status: active
+        controls: []
+      - id: rz-109
+        status: active
+        controls: []
+      - id: rz-110
+        status: active
+        controls: []
+      - id: rz-111
+        status: active
+        controls: []
+  - id: kap-vi
+    groups: []
+    controls:
+      - id: rz-112
+        status: active
+        controls: []
+  - id: kap-vii
+    groups:
+      - id: kap-vii.a
+        groups: []
+        controls:
+          - id: rz-113
+            status: active
+            controls: []
+      - id: kap-vii.b
+        groups: []
+        controls:
+          - id: rz-114
+            status: active
+            controls: []
+    controls: []
+controls: []

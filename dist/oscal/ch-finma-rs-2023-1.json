@@ -1,0 +1,1530 @@
+{
+  "catalog": {
+    "uuid": "b73314a7-d8eb-5ad9-8b1c-df95428f8f23",
+    "metadata": {
+      "title": "FINMA-Rundschreiben 2023/1 „Operationelle Risiken und Resilienz – Banken“",
+      "last-modified": "2022-12-07T00:00:00Z",
+      "version": "2022-12-07",
+      "oscal-version": "1.2.3",
+      "remarks": "Official text: not protected by copyright under Art. 5 URG. Source: https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinma/rundschreiben/finma-rs-2023-01-20221207.pdf. Structure, identifiers and annotations: CC BY 4.0."
+    },
+    "groups": [
+      {
+        "id": "kap-i",
+        "title": "Gegenstand und Geltungsbereich",
+        "controls": [
+          {
+            "id": "rz-1",
+            "title": "rz-1",
+            "parts": [
+              {
+                "id": "rz-1_smt",
+                "name": "statement",
+                "prose": "Dieses Rundschreiben bezieht sich auf die Vorschriften über die Funktionentrennung, das Risikomanagement und die interne Kontrolle der Bankenverordnung (Art. 12 und 14e BankV; SR 952.02) und der Finanzinstitutsverordnung (Art. 12 und 68 FINIV; SR 954.11) und konkretisiert die entsprechende Aufsichtspraxis. Es berücksichtigt die Basler Grundsätze zum einwandfreien Management der operationellen Risiken und der operationellen Resilienz."
+              },
+              {
+                "id": "rz-1_fn-1",
+                "name": "guidance",
+                "prose": "BCBS Revisions to the Principles for the Sound Management of Operational Risk (31 March 2021)"
+              },
+              {
+                "id": "rz-1_fn-2",
+                "name": "guidance",
+                "prose": "BCBS Principles for Operational Resilience (31 March 2021)"
+              }
+            ]
+          },
+          {
+            "id": "rz-2",
+            "title": "rz-2",
+            "parts": [
+              {
+                "id": "rz-2_smt",
+                "name": "statement",
+                "prose": "Das Rundschreiben richtet sich an Banken nach Art. 1a und Personen nach Art. 1b Bankengesetz (BankG; SR 952.0), Wertpapierhäuser nach Art. 2 Abs. 1 Bst. e und Art. 41 des Finanzinstitutsgesetzes (FINIG; SR 954.1) sowie an Finanzgruppen und Finanzkonglomerate nach Art. 3c BankG und Art. 49 FINIG. Im Folgenden werden Banken, Personen nach Art. 1b BankG, Wertpapierhäuser, Finanzgruppen und Finanzkonglomerate unter dem Begriff „Institute“ zusammengefasst."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kap-ii",
+        "title": "Begriffe",
+        "controls": [
+          {
+            "id": "rz-3",
+            "title": "rz-3",
+            "parts": [
+              {
+                "id": "rz-3_smt",
+                "name": "statement",
+                "prose": "Operationelle Risiken sind in Art. 89 ERV definiert. Es handelt sich um die Gefahr von finanziellen Verlusten, die in Folge der Unangemessenheit oder des Versagens von internen Prozessen oder Systemen, des unangemessenen Handelns von Menschen oder durch sie begangene Fehler, oder in Folge von externen Ereignissen eintreten. Dies beinhaltet die finanziellen Verluste, die aus Rechts- oder Compliance-Risiken entstehen können. Das Management der operationellen Risiken berücksichtigt typischerweise auch andere Schadensdimensionen, sofern diese letztendlich auch in finanziellen Verlusten resultieren können. Dabei ausgeschlossen sind die strategischen Risiken."
+              },
+              {
+                "id": "rz-3_fn-3",
+                "name": "guidance",
+                "prose": "Bspw. negative Auswirkungen auf die Reputation, möglicher Vertrauensverlust und Verlust von Kundinnen und Kunden, negative Auswirkungen auf den Markt, negative regulatorische Auswirkungen (z. Bsp. möglicher Verlust der Lizenz)."
+              }
+            ]
+          },
+          {
+            "id": "rz-4",
+            "title": "rz-4",
+            "parts": [
+              {
+                "id": "rz-4_smt",
+                "name": "statement",
+                "prose": "Inhärente Risiken sind operationelle Risiken, denen das Institut durch seine Produkte, Aktivitäten, Prozesse und Systeme ausgesetzt ist, ohne Berücksichtigung von Kontroll- und Minderungsmassnahmen."
+              }
+            ]
+          },
+          {
+            "id": "rz-5",
+            "title": "rz-5",
+            "parts": [
+              {
+                "id": "rz-5_smt",
+                "name": "statement",
+                "prose": "Residuale Risiken sind operationelle Risiken, denen das Institut nach der Berücksichtigung von Kontroll- und Minderungsmassnahmen ausgesetzt ist."
+              }
+            ]
+          },
+          {
+            "id": "rz-6",
+            "title": "rz-6",
+            "parts": [
+              {
+                "id": "rz-6_smt",
+                "name": "statement",
+                "prose": "Die Informations- und Kommunikationstechnologie (IKT) bezeichnet den physischen und logischen (elektronischen) Aufbau von IT- und Kommunikationssystemen, die einzelnen Hard- und Softwarekomponenten, Netzwerke, Daten und Betriebsumgebungen."
+              }
+            ]
+          },
+          {
+            "id": "rz-7",
+            "title": "rz-7",
+            "parts": [
+              {
+                "id": "rz-7_smt",
+                "name": "statement",
+                "prose": "Kritische Daten sind Daten, die in Anbetracht der Grösse, der Komplexität, der Struktur, des Risikoprofils sowie des Geschäftsmodells des Instituts von so wesentlicher Bedeutung sind, dass sie einen erhöhten Sicherheitsanspruch erfordern. Dabei handelt es sich um Daten, die für die erfolgreiche und nachhaltige Erbringung der Dienstleistungen des Instituts oder für regulatorische Zwecke wesentlich sind. Bei der Beurteilung und Festlegung der Kritikalität von Daten sind sowohl die Vertraulichkeit als auch die Integrität und Verfügbarkeit zu berücksichtigen. Jeder dieser drei Aspekte kann ausschlaggebend dafür sein, dass Daten als kritisch klassifiziert werden."
+              }
+            ]
+          },
+          {
+            "id": "rz-8",
+            "title": "rz-8",
+            "parts": [
+              {
+                "id": "rz-8_smt",
+                "name": "statement",
+                "prose": "Kritische Prozesse sind Prozesse, deren bedeutende Störung oder Unterbrechung die Erbringung kritischer Funktionen gefährden. Sie sind ein Bestandteil der kritischen Funktionen."
+              }
+            ]
+          },
+          {
+            "id": "rz-9",
+            "title": "rz-9",
+            "parts": [
+              {
+                "id": "rz-9_smt",
+                "name": "statement",
+                "prose": "Das Business Continuity Management (BCM) bezeichnet den institutsweiten Ansatz, um im Falle einer über das Vorfallmanagement hinausgehenden, bedeutenden Störung oder Unterbrechung den Betrieb der kritischen Prozesse wiederherzustellen. Es definiert die Reaktion auf bedeutende Störungen oder Unterbrechungen. Ein effektives BCM vermindert die residualen Risiken im Zusammenhang mit bedeutenden Störungen oder Unterbrechungen."
+              }
+            ]
+          },
+          {
+            "id": "rz-10",
+            "title": "rz-10",
+            "parts": [
+              {
+                "id": "rz-10_smt",
+                "name": "statement",
+                "prose": "Die Recovery Time Objective (RTO) ist die Zeit bis zur Wiederherstellung einer Anwendung, eines Systems und/oder eines Prozesses. Die Recovery Point Objective (RPO) ist die maximal tolerierbare Zeitspanne eines Datenverlusts."
+              }
+            ]
+          },
+          {
+            "id": "rz-11",
+            "title": "rz-11",
+            "parts": [
+              {
+                "id": "rz-11_smt",
+                "name": "statement",
+                "prose": "Der Business Continuity Plan (BCP) ist ein vorausschauender Plan, der die notwendigen Vorgehensweisen, Wiederherstellungsoptionen und Ersatzressourcen (die Wiederherstellungsprozesse) zur Sicherstellung der Kontinuität und zur Wiederherstellung der kritischen Prozesse festlegt."
+              }
+            ]
+          },
+          {
+            "id": "rz-12",
+            "title": "rz-12",
+            "parts": [
+              {
+                "id": "rz-12_smt",
+                "name": "statement",
+                "prose": "Der Disaster Recovery Plan (DRP) definiert die Wiederherstellungsprozesse, um im Fall eines schwerwiegenden Ausfalls oder einer Zerstörung der IKT und unter Berücksichtigung des möglichen Ausfalls von Schlüsselpersonen, die Wiederherstellungsziele zu erreichen."
+              }
+            ]
+          },
+          {
+            "id": "rz-13",
+            "title": "rz-13",
+            "parts": [
+              {
+                "id": "rz-13_smt",
+                "name": "statement",
+                "prose": "Krisensituationen sind ausserordentliche, potenziell existenzbedrohende Situationen, welche nicht mit ordentlichen Massnahmen und Entscheidungskompetenzen bewältigt werden können. Sie unterscheiden sich von Vorfällen (Incidents bzw. Störungen) und bedeutenden Störungen oder Unterbrechungen, welche mit dem Vorfallmanagement im Normalbetrieb oder den festgelegten BCPs und DRPs bewältigt werden können."
+              }
+            ]
+          },
+          {
+            "id": "rz-14",
+            "title": "rz-14",
+            "parts": [
+              {
+                "id": "rz-14_smt",
+                "name": "statement",
+                "prose": "Kritische Funktionen beinhalten:"
+              }
+            ]
+          },
+          {
+            "id": "rz-15",
+            "title": "rz-15",
+            "parts": [
+              {
+                "id": "rz-15_smt",
+                "name": "statement",
+                "prose": "a. die Aktivitäten, Prozesse und Dienstleistungen, inklusive die für ihre Erbringung notwendigen zugrundeliegenden Ressourcen, deren Unterbrechung die Weiterführung des Instituts oder seine Rolle im Finanzmarkt und damit die Funktionsfähigkeit der Finanzmärkte gefährden würde; und"
+              }
+            ]
+          },
+          {
+            "id": "rz-16",
+            "title": "rz-16",
+            "parts": [
+              {
+                "id": "rz-16_smt",
+                "name": "statement",
+                "prose": "b. die systemrelevanten Funktionen nach Art. 8 BankG."
+              }
+            ]
+          },
+          {
+            "id": "rz-17",
+            "title": "rz-17",
+            "parts": [
+              {
+                "id": "rz-17_smt",
+                "name": "statement",
+                "prose": "Die Unterbrechungstoleranz ist das Ausmass (bspw. Dauer oder erwarteter Schaden) der Unterbrechung einer kritischen Funktion, das das Institut unter Berücksichtigung von schwerwiegenden, aber plausiblen Szenarien zu akzeptieren bereit ist. Für jede kritische Funktion ist eine Unterbrechungstoleranz zu definieren."
+              }
+            ]
+          },
+          {
+            "id": "rz-18",
+            "title": "rz-18",
+            "parts": [
+              {
+                "id": "rz-18_smt",
+                "name": "statement",
+                "prose": "Operationelle Resilienz bezeichnet die Fähigkeit des Instituts, seine kritischen Funktionen bei Unterbrechungen innerhalb der Unterbrechungstoleranz wiederherstellen zu können. D. h., die Fähigkeit des Instituts, Bedrohungen und mögliche Ausfälle zu identifizieren, sich davor zu schützen und darauf zu reagieren, bei Unterbrechungen den ordentlichen Geschäftsbetrieb wiederherzustellen und daraus zu lernen, um die Auswirkungen von Unterbrechungen auf die Erbringung der kritischen Funktionen zu minimieren. Ein operationell resilientes Institut hat sein Betriebsmodell so aufgebaut, dass es in Bezug auf seine kritischen Funktionen dem Risiko von Unterbrechungen weniger ausgesetzt ist. Die operationelle Resilienz verringert somit nicht nur die residualen Risiken von Unterbrechungen, sondern auch das inhärente Risiko, dass es zu Unterbrechungen kommt. Ein effektives Management der operationellen Risiken trägt dazu bei, die operationelle Resilienz des Instituts zu stärken."
+              },
+              {
+                "id": "rz-18_fn-4",
+                "name": "guidance",
+                "prose": "Häufig auch Resilience by Design genannt."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kap-iii",
+        "title": "Proportionalitätsprinzip",
+        "controls": [
+          {
+            "id": "rz-19",
+            "title": "rz-19",
+            "parts": [
+              {
+                "id": "rz-19_smt",
+                "name": "statement",
+                "prose": "Dieses Rundschreiben gilt grundsätzlich für alle seiner Adressaten. Die Anforderungen sind jedoch im Einzelfall abhängig von der Grösse, der Komplexität, der Struktur und des Risikoprofils des Instituts umzusetzen. Die FINMA ordnet im Einzelfall Erleichterungen oder Verschärfungen an."
+              }
+            ]
+          },
+          {
+            "id": "rz-20",
+            "title": "rz-20",
+            "parts": [
+              {
+                "id": "rz-20_smt",
+                "name": "statement",
+                "prose": "Banken und Wertpapierhäuser der FINMA-Kategorien 4 und 5 sind von der Erfüllung der Rz 33–38, 41–46, 48, 51, 57, 73, 74, 76–78, 80, 87, 92, 93, 96, 103, 104 und 110–112 ausgenommen."
+              }
+            ]
+          },
+          {
+            "id": "rz-21",
+            "title": "rz-21",
+            "parts": [
+              {
+                "id": "rz-21_smt",
+                "name": "statement",
+                "prose": "Institute nach Art. 47a–47e ERV, Personen gemäss Art. 1b BankG, sowie nicht-kontoführende Wertpapierhäuser sind zusätzlich von der Erfüllung der Rz 72, 75, 79 und 105–109 ausgenommen."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kap-iv",
+        "title": "Management der operationellen Risiken",
+        "groups": [
+          {
+            "id": "kap-iv.a",
+            "title": "Übergreifendes Management der operationellen Risiken",
+            "controls": [
+              {
+                "id": "rz-22",
+                "title": "rz-22",
+                "parts": [
+                  {
+                    "id": "rz-22_smt",
+                    "name": "statement",
+                    "prose": "Das Management der operationellen Risiken ist Teil des institutsweiten Risikomanagements nach FINMA-Rundschreiben 2017/1 „Corporate Governance – Banken“."
+                  }
+                ]
+              },
+              {
+                "id": "rz-23",
+                "title": "rz-23",
+                "parts": [
+                  {
+                    "id": "rz-23_smt",
+                    "name": "statement",
+                    "prose": "Das Oberleitungsorgan genehmigt die Grundzüge des Managements der operationellen Risiken, die für das Institut relevant sind, und überwacht deren Einhaltung. Darunter fallen unter anderem die IKT-Risiken, die Cyber-Risiken, die Risiken hinsichtlich kritischer Daten, die Risiken aus der Ausgestaltung und Implementierung des BCM und gegebenenfalls die Risiken aus dem grenzüberschreitenden Dienstleistungsgeschäft. Es genehmigt mindestens jährlich die Risikotoleranz für operationelle Risiken nach Massgabe der Risikopolitik in Anbetracht der strategischen und finanziellen Ziele des Instituts. Dabei berücksichtigt es die Ergebnisse aus den Risiko- und Kontrollbeurteilungen nach Rz 30. Es akzeptiert entweder das Ausmass, in dem das Institut den operationellen Risiken ausgesetzt ist, oder entscheidet über eine Anpassung der Risikotoleranz und die dafür notwendigen, strategischen Änderungen."
+                  },
+                  {
+                    "id": "rz-23_fn-5",
+                    "name": "guidance",
+                    "prose": "Zum Beispiel eine Änderung des Geschäftsmodells"
+                  }
+                ]
+              },
+              {
+                "id": "rz-24",
+                "title": "rz-24",
+                "parts": [
+                  {
+                    "id": "rz-24_smt",
+                    "name": "statement",
+                    "prose": "Das Oberleitungsorgan genehmigt regelmässig Strategien für den Umgang mit der IKT, den Cyber-Risiken, den kritischen Daten und dem BCM, und überwacht deren Einhaltung."
+                  }
+                ]
+              },
+              {
+                "id": "rz-25",
+                "title": "rz-25",
+                "parts": [
+                  {
+                    "id": "rz-25_smt",
+                    "name": "statement",
+                    "prose": "Die Geschäftsleitung stellt nachvollziehbar sicher, dass die operationellen Risiken identifiziert, beurteilt, begrenzt und überwacht werden, und dass die Effektivität sowohl der Ausgestaltung als auch der Implementierung dieses Managements der operationellen Risiken regelmässig überprüft wird. Für die Begrenzung der als wesentlich beurteilten, inhärenten Risiken ergreift sie situativ risikospezifische ergänzende oder verschärfende Massnahmen."
+                  },
+                  {
+                    "id": "rz-25_fn-6",
+                    "name": "guidance",
+                    "prose": "Häufig Top-Risiken oder Schlüsselrisiken (Key Risks) genannt."
+                  }
+                ]
+              },
+              {
+                "id": "rz-26",
+                "title": "rz-26",
+                "parts": [
+                  {
+                    "id": "rz-26_smt",
+                    "name": "statement",
+                    "prose": "Zur Stärkung des Bewusstseins der Mitarbeitenden zur Reduktion von relevanten operationellen Risiken, insbesondere der IKT-Risiken, der Cyber-Risiken, der Risiken hinsichtlich kritischer Daten und der Risiken aus der Ausgestaltung und Implementierung des BCM, sind unter Berücksichtigung ihrer Aufgaben, Kompetenzen und Verantwortlichkeiten (AKV) Massnahmen zu implementieren."
+                  },
+                  {
+                    "id": "rz-26_fn-7",
+                    "name": "guidance",
+                    "prose": "Dies beinhaltet unter anderem die sorgfältige Auswahl und Qualifikation von Mitarbeitenden für ihre AKV und ihre kontinuierliche Weiterbildung im Rahmen ihrer Aktivitäten."
+                  }
+                ]
+              },
+              {
+                "id": "rz-27",
+                "title": "rz-27",
+                "parts": [
+                  {
+                    "id": "rz-27_smt",
+                    "name": "statement",
+                    "prose": "Falls notwendig, definiert die FINMA im Rahmen der laufenden Aufsicht für spezifische Themen weitergehende Anforderungen an das Management der operationellen Risiken. Dies geschieht zurückhaltend und unter Anwendung des Proportionalitätsprinzips."
+                  }
+                ]
+              },
+              {
+                "id": "rz-28",
+                "title": "rz-28",
+                "parts": [
+                  {
+                    "id": "rz-28_smt",
+                    "name": "statement",
+                    "prose": "Die operationellen Risiken sind institutsweit einheitlich zu kategorisieren und in einem Inventar aufzuführen. Diese Kategorisierung kann in Anlehnung an die für die Berechnung der Mindesteigenmittel für operationelle Risiken verwendete Kategorisierung der Ereignistypen oder mittels einer internen Taxonomie erfolgen. Die Kategorisierung ist in allen Bereichen des Instituts und in allen Komponenten des Managements der operationellen Risiken konsistent anzuwenden."
+                  }
+                ]
+              },
+              {
+                "id": "rz-29",
+                "title": "rz-29",
+                "parts": [
+                  {
+                    "id": "rz-29_smt",
+                    "name": "statement",
+                    "prose": "Für die Identifikation der operationellen Risiken werden interne und externe Faktoren berücksichtigt. Die identifizierten operationellen Risiken werden sowohl aus Sicht der inhärenten als auch der residualen Risiken nachvollziehbar beurteilt."
+                  },
+                  {
+                    "id": "rz-29_fn-8",
+                    "name": "guidance",
+                    "prose": "Interne Faktoren sind beispielsweise Änderungen in den Produkten, Aktivitäten, Prozessen und Systemen, Prüfergebnisse und interne Verluste aus operationellen Risiken."
+                  },
+                  {
+                    "id": "rz-29_fn-9",
+                    "name": "guidance",
+                    "prose": "Externe Faktoren sind beispielsweise erkannte Verlustereignisse anderer Institute, Änderungen in der Sicherheitslage (bspw. durch Umwelteinflüsse, Cyber-Attacken oder Terrorismus) oder Änderungen in den regulatorischen Anforderungen."
+                  }
+                ]
+              },
+              {
+                "id": "rz-30",
+                "title": "rz-30",
+                "parts": [
+                  {
+                    "id": "rz-30_smt",
+                    "name": "statement",
+                    "prose": "Die Identifikation und Beurteilung der operationellen Risiken stützt sich mindestens auf Prüfergebnisse und regelmässig durchzuführende Risiko- und Kontrollbeurteilungen. Die Risiko- und Kontrollbeurteilungen berücksichtigen die inhärenten Risiken, die Effektivität der bestehenden Kontroll- und Minderungsmassnahmen und die residualen Risiken."
+                  },
+                  {
+                    "id": "rz-30_fn-10",
+                    "name": "guidance",
+                    "prose": "Prüfergebnisse umfassen hier Resultate der internen Revision und der externen Prüfgesellschaft, sofern vorhanden, sowie Ergebnisse von Überprüfungen durch bspw. die Geschäfts- und Organisationsbereiche, die Risikokontrolle, die Compliance-Funktion oder Aufsichtsbehörden."
+                  }
+                ]
+              },
+              {
+                "id": "rz-31",
+                "title": "rz-31",
+                "parts": [
+                  {
+                    "id": "rz-31_smt",
+                    "name": "statement",
+                    "prose": "Für die Beurteilung der bestehenden Kontroll- und Minderungsmassnahmen wird insbesondere eine regelmässige Beurteilung der Effektivität der Schlüsselkontrollen durch eine unabhängige Kontrollinstanz vorgenommen und dokumentiert (Design Effectiveness und Operating Effectiveness Testing). Dabei sind Schlüsselkontrollen diejenigen Kontroll- und Minderungsmassnahmen, die die als wesentlich beurteilten, inhärenten Risiken minimieren. Auch wird die Trennung der AKV zur Sicherstellung der Unabhängigkeit und Vorbeugung vor Interessenskonflikten regelmässig beurteilt."
+                  }
+                ]
+              },
+              {
+                "id": "rz-32",
+                "title": "rz-32",
+                "parts": [
+                  {
+                    "id": "rz-32_smt",
+                    "name": "statement",
+                    "prose": "Vor wesentlichen Änderungen in den Produkten, Aktivitäten, Prozessen und Systemen sind ad hoc Risiko- und Kontrollbeurteilungen durchzuführen. Diese berücksichtigen die mit dem Änderungsprozess einhergehenden operationellen Risiken und die operationellen Risiken des Zielzustands. Bei Bedarf werden die Risikotoleranz angepasst und Kontroll- und Minderungsmassnahmen implementiert."
+                  }
+                ]
+              },
+              {
+                "id": "rz-33",
+                "title": "rz-33",
+                "parts": [
+                  {
+                    "id": "rz-33_smt",
+                    "name": "statement",
+                    "prose": "In Abhängigkeit von Art, Umfang, Komplexität und Risiko der institutsspezifischen Produkte, Aktivitäten, Prozesse und Systeme sind folgende weiteren Instrumente und Methoden anzuwenden:"
+                  }
+                ]
+              },
+              {
+                "id": "rz-34",
+                "title": "rz-34",
+                "parts": [
+                  {
+                    "id": "rz-34_smt",
+                    "name": "statement",
+                    "prose": "a. Systematische Erhebung und Analyse interner Verlustdaten und relevanter externer Ereignisse, die mit operationellen Risiken verbunden sind;"
+                  }
+                ]
+              },
+              {
+                "id": "rz-35",
+                "title": "rz-35",
+                "parts": [
+                  {
+                    "id": "rz-35_smt",
+                    "name": "statement",
+                    "prose": "b. Risiko- und Kontrollindikatoren für die Überwachung der operationellen Risiken und zeitnahe Identifikation von relevanten Risikoerhöhungen;"
+                  }
+                ]
+              },
+              {
+                "id": "rz-36",
+                "title": "rz-36",
+                "parts": [
+                  {
+                    "id": "rz-36_smt",
+                    "name": "statement",
+                    "prose": "c. Szenarioanalysen und/oder Abschätzung des Verlustpotenzials in Anbetracht der bzw. in Gegenüberstellung mit den Mindesteigenmitteln für operationelle Risiken;"
+                  }
+                ]
+              },
+              {
+                "id": "rz-37",
+                "title": "rz-37",
+                "parts": [
+                  {
+                    "id": "rz-37_smt",
+                    "name": "statement",
+                    "prose": "d. Vergleichende Analysen (Read-across), beispielsweise Analysen der Relevanz von Prüfergebnissen für andere Bereiche des Instituts oder Vergleiche zwischen den Ergebnissen der Risiko- und Kontrollbeurteilungen verschiedener Bereiche."
+                  }
+                ]
+              },
+              {
+                "id": "rz-38",
+                "title": "rz-38",
+                "parts": [
+                  {
+                    "id": "rz-38_smt",
+                    "name": "statement",
+                    "prose": "Die Risikotoleranz für operationelle Risiken berücksichtigt sowohl die Toleranz in Bezug auf inhärente als auch auf residuale operationelle Risiken und wird anhand von Risiko- oder Kontrollindikatoren überwacht."
+                  },
+                  {
+                    "id": "rz-38_fn-11",
+                    "name": "guidance",
+                    "prose": "Die Risikotoleranz in Bezug auf inhärente Risiken berücksichtigt strategische Entscheidungen in Bezug auf das Geschäfts- oder Betriebsmodell, bspw. Toleranz für die inhärenten Risiken, die mit der Bedienung gewisser Kundensegmente oder Länder einhergehen, mit dem Angebot gewisser Produkte, mit der Anwendung vorwiegend manueller Prozesse, mit der Abstützung auf eine komplexe IT-Infrastruktur oder mit gewissen Auslagerungen (Outsourcing)."
+                  }
+                ]
+              },
+              {
+                "id": "rz-39",
+                "title": "rz-39",
+                "parts": [
+                  {
+                    "id": "rz-39_smt",
+                    "name": "statement",
+                    "prose": "Die Risikokontrolle erstattet dem Oberleitungsorgan mindestens jährlich und der Geschäftsleitung mindestens halbjährlich nach Rz 75–76 FINMA-RS 17/1 Bericht über die operationellen Risiken entlang der obersten Stufe der nach Rz 28 definierten Kategorisierung, über deren Vergleich mit der festgelegten Risikotoleranz, sowie über Einzelheiten zu wesentlichen internen Verlusten."
+                  },
+                  {
+                    "id": "rz-39_fn-12",
+                    "name": "guidance",
+                    "prose": "Die oberste Stufe der Kategorisierung wird häufig Stufe 1 oder Level 1 genannt. Die Berichterstattung kann auch auf einer detaillierteren Stufe erfolgen."
+                  }
+                ]
+              },
+              {
+                "id": "rz-40",
+                "title": "rz-40",
+                "parts": [
+                  {
+                    "id": "rz-40_smt",
+                    "name": "statement",
+                    "prose": "In Bezug auf die relevanten IKT- und Cyber-Risiken beinhaltet die mindestens jährlich erfolgende Berichterstattung an die Geschäftsleitung zudem Informationen zur Entwicklung dieser Risiken, zur Effektivität der entsprechenden Schlüsselkontrollen und zu wesentlichen internen und externen Ereignissen im Zusammenhang mit diesen Risiken."
+                  }
+                ]
+              },
+              {
+                "id": "rz-41",
+                "title": "rz-41",
+                "parts": [
+                  {
+                    "id": "rz-41_smt",
+                    "name": "statement",
+                    "prose": "Die interne Berichterstattung nach Rz 39 enthält ergänzend folgende Informationen:"
+                  }
+                ]
+              },
+              {
+                "id": "rz-42",
+                "title": "rz-42",
+                "parts": [
+                  {
+                    "id": "rz-42_smt",
+                    "name": "statement",
+                    "prose": "• relevante, externe Faktoren nach Fussnote 9,"
+                  }
+                ]
+              },
+              {
+                "id": "rz-43",
+                "title": "rz-43",
+                "parts": [
+                  {
+                    "id": "rz-43_smt",
+                    "name": "statement",
+                    "prose": "• zusammenfassende Gesamtübersicht über die Effektivität der Schlüsselkontrollen nach Rz 31,"
+                  }
+                ]
+              },
+              {
+                "id": "rz-44",
+                "title": "rz-44",
+                "parts": [
+                  {
+                    "id": "rz-44_smt",
+                    "name": "statement",
+                    "prose": "• neu aufkommende operationelle Risiken,"
+                  }
+                ]
+              },
+              {
+                "id": "rz-45",
+                "title": "rz-45",
+                "parts": [
+                  {
+                    "id": "rz-45_smt",
+                    "name": "statement",
+                    "prose": "• Ergebnisse aus der Anwendung zusätzlicher Instrumente und Methoden nach Rz 33."
+                  }
+                ]
+              },
+              {
+                "id": "rz-46",
+                "title": "rz-46",
+                "parts": [
+                  {
+                    "id": "rz-46_smt",
+                    "name": "statement",
+                    "prose": "Entsprechend dem Proportionalitätsprinzip wird für die systemrelevanten Banken auch auf Ebene der Geschäfts- oder Organisationsbereiche, die relevanten oder wesentlichen operationellen Risiken ausgesetzt sind, eine regelmässige Berichterstattung zu den operationellen Risiken vorgenommen."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kap-iv.b",
+            "title": "Management der IKT-Risiken",
+            "groups": [
+              {
+                "id": "kap-iv.b.a",
+                "title": "IKT-Strategie und Governance",
+                "controls": [
+                  {
+                    "id": "rz-47",
+                    "title": "rz-47",
+                    "parts": [
+                      {
+                        "id": "rz-47_smt",
+                        "name": "statement",
+                        "prose": "Die grundsätzlichen Erwartungen an die Strategie, Governance und Stärkung des Bewusstseins in Bezug auf die IKT sind in Rz 23–26 und 40 festgehalten."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "rz-48",
+                    "title": "rz-48",
+                    "parts": [
+                      {
+                        "id": "rz-48_smt",
+                        "name": "statement",
+                        "prose": "Das Management der IKT-Risiken berücksichtigt relevante international anerkannte Standards und Practices sowie den Einfluss von neuen technologischen Entwicklungen auf die IKT-Risiken."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "rz-49",
+                    "title": "rz-49",
+                    "parts": [
+                      {
+                        "id": "rz-49_smt",
+                        "name": "statement",
+                        "prose": "Die Geschäftsleitung stellt sicher, dass sowohl für das Änderungsmanagement (Change Management) als auch für den IKT-Betrieb (Run, Maintenance) Verfahren, Prozesse und Kontrollen sowie AKV implementiert und dokumentiert sind. Diese sind mit qualifizierten und angemessenen Ressourcen ausgestattet."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kap-iv.b.b",
+                "title": "Änderungsmanagement (Change Management)",
+                "controls": [
+                  {
+                    "id": "rz-50",
+                    "title": "rz-50",
+                    "parts": [
+                      {
+                        "id": "rz-50_smt",
+                        "name": "statement",
+                        "prose": "Für alle Phasen der Entwicklung oder Beschaffung von IKT definiert das Änderungsmanagement Verfahren, Prozesse, und Kontrollen. In jeder dieser Phasen berücksichtigt es die Auswirkungen der Änderung auf die IKT-Risiken. Dabei stehen insbesondere auch die Anforderungen hinsichtlich Vertraulichkeit, Integrität und Verfügbarkeit im Fokus."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "rz-51",
+                    "title": "rz-51",
+                    "parts": [
+                      {
+                        "id": "rz-51_smt",
+                        "name": "statement",
+                        "prose": "Es ist eine Trennung zwischen den Umgebungen für die Entwicklung oder das Testen und der Umgebung für die IKT-Produktion sicherzustellen. Dies umfasst auch eine eindeutige Zuweisung von AKV und eine Regelung der damit einhergehenden Zugangsberechtigungen."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "rz-52",
+                    "title": "rz-52",
+                    "parts": [
+                      {
+                        "id": "rz-52_smt",
+                        "name": "statement",
+                        "prose": "Bei Entwicklung und Beschaffung von IKT werden funktionale und nicht-funktionale Anforderungen klar definiert und genehmigt und gemäss ihrer Kritikalität getestet und validiert."
+                      },
+                      {
+                        "id": "rz-52_fn-13",
+                        "name": "guidance",
+                        "prose": "Bspw. im Hinblick auf die Architektur oder die Anforderungen an die Informationssicherheit."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kap-iv.b.c",
+                "title": "IKT-Betrieb (Run, Maintenance)",
+                "controls": [
+                  {
+                    "id": "rz-53",
+                    "title": "rz-53",
+                    "parts": [
+                      {
+                        "id": "rz-53_smt",
+                        "name": "statement",
+                        "prose": "Das Institut führt ein oder mehrere Inventar(-e) der Bestandteile der IKT. Das Inventar umfasst Hardware- und Software-Komponenten sowie Ablageorte kritischer Daten. Dabei werden sowohl Abhängigkeiten innerhalb des Instituts als auch Schnittstellen zu wesentlichen externen Dienstleistern berücksichtigt."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "rz-54",
+                    "title": "rz-54",
+                    "parts": [
+                      {
+                        "id": "rz-54_smt",
+                        "name": "statement",
+                        "prose": "Das Inventar ist zeitnah verfügbar und wird regelmässig hinsichtlich Vollständigkeit und Richtigkeit überprüft und aktualisiert."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "rz-55",
+                    "title": "rz-55",
+                    "parts": [
+                      {
+                        "id": "rz-55_smt",
+                        "name": "statement",
+                        "prose": "Das Institut verfügt über Verfahren, Prozesse, und Kontrollen, die die Vertraulichkeit, Integrität und Verfügbarkeit der IKT-Produktionsumgebung unter Berücksichtigung der jeweiligen Risikotoleranz sicherstellen."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "rz-56",
+                    "title": "rz-56",
+                    "parts": [
+                      {
+                        "id": "rz-56_smt",
+                        "name": "statement",
+                        "prose": "Das Institut stellt sicher, dass es bei bedeutenden Störungen oder Unterbrechungen reibungslos vom IKT-Betrieb in seine BCP- und DRP-Prozesse übergehen kann. Es implementiert angemessene Back-up-Prozesse und Wiederherstellungsprozesse, die regelmässig getestet und validiert werden."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "rz-57",
+                    "title": "rz-57",
+                    "parts": [
+                      {
+                        "id": "rz-57_smt",
+                        "name": "statement",
+                        "prose": "Das Institut verfügt über Verfahren, Prozesse und Kontrollen, die einen risikoorientierten Umgang mit IKT, deren Betriebsende naht oder deren geplante Dekommissionierung überschritten wurde, sicherstellt."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kap-iv.b.d",
+                "title": "Vorfallmanagement (Incident Management)",
+                "controls": [
+                  {
+                    "id": "rz-58",
+                    "title": "rz-58",
+                    "parts": [
+                      {
+                        "id": "rz-58_smt",
+                        "name": "statement",
+                        "prose": "Das Institut verfügt über Verfahren, Prozesse und Kontrollen zur Behandlung wesentlicher IKT-Vorfälle, einschliesslich solcher, die auf Abhängigkeiten von wesentlichen externen Dienstleistern und konzerninternen Auslagerungen zurückzuführen sind. Dabei ist der gesamte Lebenszyklus von wesentlichen IKT-Vorfällen zu berücksichtigen und AKV zur Behandlung dieser Vorfälle sind zu definieren."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "rz-59",
+                    "title": "rz-59",
+                    "parts": [
+                      {
+                        "id": "rz-59_smt",
+                        "name": "statement",
+                        "prose": "Die Behandlung wesentlicher IKT-Vorfälle ist mit den Prozessen zum BCM und dem DRP abzustimmen und zu verknüpfen."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "rz-60",
+                    "title": "rz-60",
+                    "parts": [
+                      {
+                        "id": "rz-60_smt",
+                        "name": "statement",
+                        "prose": "IKT-Vorfälle, die vom Institut als wesentliche Störung bei der Erbringung seiner kritischen Prozesse erachtet werden und für die Aufsicht von wesentlicher Bedeutung sind, müssen der FINMA unverzüglich gemeldet werden."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kap-iv.c",
+            "title": "Management der Cyber-Risiken",
+            "controls": [
+              {
+                "id": "rz-61",
+                "title": "rz-61",
+                "parts": [
+                  {
+                    "id": "rz-61_smt",
+                    "name": "statement",
+                    "prose": "Die grundsätzlichen Erwartungen an die Strategie, Governance und Stärkung des Bewusstseins in Bezug auf die Cyber-Risiken sind in Rz 23–26 und 40 festgehalten."
+                  }
+                ]
+              },
+              {
+                "id": "rz-62",
+                "title": "rz-62",
+                "parts": [
+                  {
+                    "id": "rz-62_smt",
+                    "name": "statement",
+                    "prose": "Das Institut definiert eindeutige AKV. Es hat mindestens die folgenden Aspekte nach international anerkannten Standards und Practices abzudecken und deren effektive Umsetzung durch geeignete Verfahren, Prozesse und Kontrollen zu gewährleisten und kontinuierlich weiter zu entwickeln und zu verbessern:"
+                  }
+                ]
+              },
+              {
+                "id": "rz-63",
+                "title": "rz-63",
+                "parts": [
+                  {
+                    "id": "rz-63_smt",
+                    "name": "statement",
+                    "prose": "a. Identifikation der institutsspezifischen Bedrohungspotenziale durch Cyber-Attacken und Beurteilung der möglichen Auswirkungen der Ausnützung von Schwachstellen bezüglich der inventarisierten Bestandteile der IKT und der elektronischen kritischen Daten (gemäss Rz 53, 54 und 7);"
+                  },
+                  {
+                    "id": "rz-63_fn-14",
+                    "name": "guidance",
+                    "prose": "Angriffe auf die Vertraulichkeit, die Integrität und die Verfügbarkeit von IKT sowie auf die elektronischen kritischen Daten, welche durch die Ausnutzung von Schwachstellen oder Umgehung von Schutzmassnahmen durch externe oder interne Angreifende stattfinden."
+                  }
+                ]
+              },
+              {
+                "id": "rz-64",
+                "title": "rz-64",
+                "parts": [
+                  {
+                    "id": "rz-64_smt",
+                    "name": "statement",
+                    "prose": "b. Schutz der inventarisierten Bestandteile der IKT und der elektronischen kritischen Daten vor Cyber-Attacken durch die Implementierung angemessener Schutzmassnahmen, insbesondere im Hinblick auf die Vertraulichkeit, Integrität und Verfügbarkeit;"
+                  }
+                ]
+              },
+              {
+                "id": "rz-65",
+                "title": "rz-65",
+                "parts": [
+                  {
+                    "id": "rz-65_smt",
+                    "name": "statement",
+                    "prose": "c. Zeitnahe Aufzeichnung und Erkennung von Cyber-Attacken auf Basis eines Prozesses zur systematischen und durchgängigen Überwachung der inventarisierten Bestandteile der IKT und der elektronischen kritischen Daten;"
+                  }
+                ]
+              },
+              {
+                "id": "rz-66",
+                "title": "rz-66",
+                "parts": [
+                  {
+                    "id": "rz-66_smt",
+                    "name": "statement",
+                    "prose": "d. Reaktion auf identifizierte Schwachstellen und Cyber-Attacken durch die Entwicklung und Implementierung angemessener Prozesse, um zeitnah Massnahmen für die Eindämmung und Beseitigung einzuleiten; und"
+                  }
+                ]
+              },
+              {
+                "id": "rz-67",
+                "title": "rz-67",
+                "parts": [
+                  {
+                    "id": "rz-67_smt",
+                    "name": "statement",
+                    "prose": "e. Sicherstellung einer zeitnahen Wiederherstellung des ordentlichen Geschäftsbetriebs nach Cyber-Attacken durch geeignete Massnahmen."
+                  }
+                ]
+              },
+              {
+                "id": "rz-68",
+                "title": "rz-68",
+                "parts": [
+                  {
+                    "id": "rz-68_smt",
+                    "name": "statement",
+                    "prose": "Das Management der Cyber-Risiken hat sicherzustellen, dass eine erfolgreiche oder teilweise erfolgreiche Cyber-Attacke nach seiner Wesentlichkeit für kritische inventarisierte IKT-Bestandteile bzw. elektronische kritische Daten sowie kritische Prozesse (inkl. ausgelagerte Dienstleistungen und Funktionen) analysiert wird und die Meldepflicht nach FINMAG eingehalten wird. Nach erfolgter Erstbeurteilung und der Vororientierung an die zuständige Stelle bei der FINMA innerhalb von 24 Stunden ist die Meldung gemäss dem Anforderungskatalog der Erhebungsplattform EHP (Pflichtfelder) innerhalb von 72 Stunden zu übermitteln. Nach Abschluss der institutsseitigen Fallbearbeitung ist ein dem Schweregrad entsprechender abschliessender Ursachenbericht an die zuständige Stelle bei der FINMA einzureichen."
+                  }
+                ]
+              },
+              {
+                "id": "rz-69",
+                "title": "rz-69",
+                "parts": [
+                  {
+                    "id": "rz-69_smt",
+                    "name": "statement",
+                    "prose": "Die Geschäftsleitung lässt regelmässig Verwundbarkeitsanalysen und Penetrationstests durchführen. Diese müssen durch qualifiziertes Personal mit angemessenen Ressourcen ausgeführt werden. Dabei sind alle inventarisierten Bestandteile der IKT, die über das Internet erreichbar sind, zu berücksichtigen. Zudem sind inventarisierte Bestandteile der IKT, welche nicht über das Internet erreichbar, aber für die Erbringung von kritischen Prozessen notwendig sind, oder welche elektronische kritische Daten beinhalten, zu berücksichtigen."
+                  },
+                  {
+                    "id": "rz-69_fn-15",
+                    "name": "guidance",
+                    "prose": "Analyse zur Identifikation von derzeit bestehenden Software-Schwachstellen und Sicherheitslücken in der IT-Infrastruktur gegenüber Cyber-Attacken"
+                  },
+                  {
+                    "id": "rz-69_fn-16",
+                    "name": "guidance",
+                    "prose": "Gezielte Prüfung und das Ausnützen von Software-Schwachstellen und Sicherheitslücken in der IKT"
+                  }
+                ]
+              },
+              {
+                "id": "rz-70",
+                "title": "rz-70",
+                "parts": [
+                  {
+                    "id": "rz-70_smt",
+                    "name": "statement",
+                    "prose": "Auf Basis der institutsspezifischen Bedrohungspotenziale müssen risikobasiert szenariobezogene Cyber-Übungen durchgeführt werden. Das Ergebnis der Übungen ist in geeigneter Form zu dokumentieren und zu rapportieren."
+                  },
+                  {
+                    "id": "rz-70_fn-17",
+                    "name": "guidance",
+                    "prose": "Unter Berücksichtigung der Rz 19 könnten solche Cyber-Übungen beispielsweise beinhalten, Table-Top-, Red Teaming-Übungen usw."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kap-iv.d",
+            "title": "Management der Risiken kritischer Daten",
+            "controls": [
+              {
+                "id": "rz-71",
+                "title": "rz-71",
+                "parts": [
+                  {
+                    "id": "rz-71_smt",
+                    "name": "statement",
+                    "prose": "Die grundsätzlichen Erwartungen an die Strategie, Governance und Stärkung des Bewusstseins in Bezug auf die Risiken kritischer Daten sind in Rz 23–26 festgehalten."
+                  }
+                ]
+              },
+              {
+                "id": "rz-72",
+                "title": "rz-72",
+                "parts": [
+                  {
+                    "id": "rz-72_smt",
+                    "name": "statement",
+                    "prose": "Die Geschäftsleitung definiert geeignete Prozesse, Verfahren und Kontrollen sowie eindeutige AKV zum Umgang mit den vom Institut identifizierten kritischen Daten. Darüber hinaus beauftragt die Geschäftsleitung eine Einheit, um Rahmenbedingungen zur Sicherstellung der Vertraulichkeit, Integrität und Verfügbarkeit von kritischen Daten zu schaffen und ihre Einhaltung zu überwachen."
+                  }
+                ]
+              },
+              {
+                "id": "rz-73",
+                "title": "rz-73",
+                "parts": [
+                  {
+                    "id": "rz-73_smt",
+                    "name": "statement",
+                    "prose": "Das Institut identifiziert seine kritischen Daten systematisch und vollständig, kategorisiert diese nach ihrer Kritikalität und definiert eindeutige Datenverantwortlichkeiten."
+                  }
+                ]
+              },
+              {
+                "id": "rz-74",
+                "title": "rz-74",
+                "parts": [
+                  {
+                    "id": "rz-74_smt",
+                    "name": "statement",
+                    "prose": "Die vom Institut definierten kritischen Daten werden entlang ihres gesamten Lebenszyklus verwaltet."
+                  }
+                ]
+              },
+              {
+                "id": "rz-75",
+                "title": "rz-75",
+                "parts": [
+                  {
+                    "id": "rz-75_smt",
+                    "name": "statement",
+                    "prose": "Dabei wird insbesondere die Einhaltung der Vertraulichkeit, Integrität und Verfügbarkeit bei der Verwaltung von kritischen Daten durch geeignete Prozesse, Verfahren und Kontrollen gewährleistet."
+                  }
+                ]
+              },
+              {
+                "id": "rz-76",
+                "title": "rz-76",
+                "parts": [
+                  {
+                    "id": "rz-76_smt",
+                    "name": "statement",
+                    "prose": "Kritische Daten sind im Betrieb und während der Entwicklung, Veränderung und Migration von IKT vor dem Zugriff und der Nutzung durch Unberechtigte angemessen zu schützen. Dies gilt auch für kritische Daten in Testumgebungen."
+                  }
+                ]
+              },
+              {
+                "id": "rz-77",
+                "title": "rz-77",
+                "parts": [
+                  {
+                    "id": "rz-77_smt",
+                    "name": "statement",
+                    "prose": "Die Bestandteile der IKT, die kritische Daten speichern oder verarbeiten, sind besonders zu schützen. Dabei ist der Zugriff auf diese Daten systematisch zu regeln und laufend zu überwachen."
+                  }
+                ]
+              },
+              {
+                "id": "rz-78",
+                "title": "rz-78",
+                "parts": [
+                  {
+                    "id": "rz-78_smt",
+                    "name": "statement",
+                    "prose": "Der Zugriff auf kritische Daten und verarbeitende Funktionalitäten ist auf Personen beschränkt, welche diesen zur Erfüllung ihrer Aufgaben benötigen. Dabei muss das Institut über ein Autorisierungssystem verfügen. Der Zugang zu diesem Autorisierungssystem ist besonders zu schützen und regelmässig zu überprüfen. Die im Autorisierungssystem enthaltenen Berechtigungen sind regelmässig zu überprüfen."
+                  },
+                  {
+                    "id": "rz-78_fn-18",
+                    "name": "guidance",
+                    "prose": "Bspw. Need-to-know- und Least Privilege-Prinzip"
+                  }
+                ]
+              },
+              {
+                "id": "rz-79",
+                "title": "rz-79",
+                "parts": [
+                  {
+                    "id": "rz-79_smt",
+                    "name": "statement",
+                    "prose": "Falls kritische Daten ausserhalb der Schweiz gespeichert werden oder vom Ausland aus auf sie zugegriffen werden kann, sind die damit verbundenen erhöhten Risiken angemessen zu begrenzen und mit geeigneten Massnahmen zu überwachen sowie die Daten besonders zu schützen."
+                  },
+                  {
+                    "id": "rz-79_fn-19",
+                    "name": "guidance",
+                    "prose": "Bspw. im Rahmen von Cloud- oder Hosting-Lösungen"
+                  }
+                ]
+              },
+              {
+                "id": "rz-80",
+                "title": "rz-80",
+                "parts": [
+                  {
+                    "id": "rz-80_smt",
+                    "name": "statement",
+                    "prose": "Sowohl interne wie externe Personen, die auf kritische Daten zugreifen oder diese verändern können, sind sorgfältig auszuwählen. Diese Personen sind mit geeigneten Massnahmen zu überwachen und regelmässig im Umgang mit diesen Daten zu schulen. Für Personen mit erhöhten Privilegien gelten erhöhte Sicherheitsanforderungen. Es ist zudem eine Liste aller Personen mit erhöhten Privilegien zu führen und laufend zu aktualisieren."
+                  },
+                  {
+                    "id": "rz-80_fn-20",
+                    "name": "guidance",
+                    "prose": "Bspw. Auswertung von Log-Dateien, Vier-Augen-Prinzip usw."
+                  },
+                  {
+                    "id": "rz-80_fn-21",
+                    "name": "guidance",
+                    "prose": "Bspw. Personen mit Administratorenrechten, Anwender mit funktionalem Zugriff auf eine grosse Menge an kritischen Daten usw."
+                  }
+                ]
+              },
+              {
+                "id": "rz-81",
+                "title": "rz-81",
+                "parts": [
+                  {
+                    "id": "rz-81_smt",
+                    "name": "statement",
+                    "prose": "Vorfälle, die die Vertraulichkeit, Integrität oder Verfügbarkeit von kritischen Daten wesentlich beeinträchtigen, müssen der FINMA unverzüglich gemeldet werden."
+                  }
+                ]
+              },
+              {
+                "id": "rz-82",
+                "title": "rz-82",
+                "parts": [
+                  {
+                    "id": "rz-82_smt",
+                    "name": "statement",
+                    "prose": "Bei der Auswahl von Dienstleistern, die kritische Daten bearbeiten oder einsehen können, ist der Sorgfaltsprüfung (Due Diligence) eine hohe Bedeutung beizumessen. Es sind klare Kriterien für die Beurteilung des Umgangs der Dienstleister mit kritischen Daten zu definieren und vor Vertragsvereinbarung zu prüfen. Die Dienstleister sind im Rahmen des internen Kontrollsystems des Instituts risikoorientiert periodisch zu überwachen und zu kontrollieren."
+                  },
+                  {
+                    "id": "rz-82_fn-22",
+                    "name": "guidance",
+                    "prose": "Bearbeiten: jeder Umgang mit kritischen Daten, unabhängig von den angewandten Mitteln und Verfahren, insbesondere das Beschaffen, Speichern, Aufbewahren, Verwenden, Verändern, Bekanntgeben, Archivieren, Löschen oder Vernichten von Daten."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kap-iv.e",
+            "title": "Business Continuity Management (BCM)",
+            "controls": [
+              {
+                "id": "rz-83",
+                "title": "rz-83",
+                "parts": [
+                  {
+                    "id": "rz-83_smt",
+                    "name": "statement",
+                    "prose": "Die grundsätzlichen Erwartungen an die Strategie, Governance und Stärkung des Bewusstseins in Bezug auf Risiken aus der Ausgestaltung und Implementierung des BCM sind in Rz 23–26 festgehalten."
+                  }
+                ]
+              },
+              {
+                "id": "rz-84",
+                "title": "rz-84",
+                "parts": [
+                  {
+                    "id": "rz-84_smt",
+                    "name": "statement",
+                    "prose": "Jeder relevante Geschäfts- und Organisationsbereich hat im Rahmen der Business Impact Analyse (BIA) seine kritischen Prozesse und die dafür benötigten Ressourcen zu identifizieren."
+                  },
+                  {
+                    "id": "rz-84_fn-23",
+                    "name": "guidance",
+                    "prose": "Personal, Einrichtungen (bspw. Gebäude, Arbeitsplatzinfrastruktur), Informationen, IT-Systeme oder IT-Infrastruktur (inkl. Kommunikationssysteme), Abhängigkeiten zu andern Bereichen des Instituts und zu Drittparteien, bspw. externen Dienstleistern und Lieferanten (Outsourcing), Zentralbanken oder Clearinghäusern."
+                  }
+                ]
+              },
+              {
+                "id": "rz-85",
+                "title": "rz-85",
+                "parts": [
+                  {
+                    "id": "rz-85_smt",
+                    "name": "statement",
+                    "prose": "Für die kritischen Prozesse definiert das Institut die RTO und RPO nach Rz 10. Diese sind mit den dafür erforderlichen Leistungserbringern abgestimmt und die Einhaltung der RTO und RPO wird durch Service Level Agreements oder Verträge geregelt oder durch andere geeignete Verfahren, Prozesse und Kontrollen sichergestellt."
+                  },
+                  {
+                    "id": "rz-85_fn-24",
+                    "name": "guidance",
+                    "prose": "Bspw. mit der IT-Abteilung, anderen Bereichen des Instituts oder Externen"
+                  }
+                ]
+              },
+              {
+                "id": "rz-86",
+                "title": "rz-86",
+                "parts": [
+                  {
+                    "id": "rz-86_smt",
+                    "name": "statement",
+                    "prose": "Das Institut definiert mindestens einen BCP nach Rz 11, der auch die den Plan auslösenden Gegebenheiten und Entscheidungsprozesse beschreibt und den Verlust der Ressourcen nach Rz 84 berücksichtigt. Die Akzeptanz von residualen Risiken wird angemessen dokumentiert."
+                  }
+                ]
+              },
+              {
+                "id": "rz-87",
+                "title": "rz-87",
+                "parts": [
+                  {
+                    "id": "rz-87_smt",
+                    "name": "statement",
+                    "prose": "Die BIA und BCP werden einer institutsweiten Vorgabe folgend auf konsistente Art erstellt und dokumentiert. Sie sind jährlich sowie ad hoc im Falle wesentlicher Änderungen im Geschäftsbetrieb (Reorganisationen, Aufbau eines neuen Geschäftsfelds, usw.) zu überprüfen und zu aktualisieren."
+                  }
+                ]
+              },
+              {
+                "id": "rz-88",
+                "title": "rz-88",
+                "parts": [
+                  {
+                    "id": "rz-88_smt",
+                    "name": "statement",
+                    "prose": "Das Institut definiert als Teil des BCP mindestens einen DRP. Wenn kritische Prozesse oder Teile davon ausgelagert sind, berücksichtigt der DRP die externen Abhängigkeiten und vertraglichen Regelungen sowie alternative Lösungen. Der DRP wird ad hoc im Falle wesentlicher Änderungen und mindestens jährlich überprüft und aktualisiert."
+                  }
+                ]
+              },
+              {
+                "id": "rz-89",
+                "title": "rz-89",
+                "parts": [
+                  {
+                    "id": "rz-89_smt",
+                    "name": "statement",
+                    "prose": "In Krisensituationen hat ein Krisenstab die Aufgabe der Krisenbewältigung bis zur Wiederherstellung eines ordnungsgemässen Zustands zu übernehmen. Die eine Krise auslösenden Gegebenheiten und die AKV des Krisenstabs sind vorgängig zu regeln, und die Krisenorganisation auf die Geschäftstätigkeit und geographische Struktur des Instituts auszurichten. Die Erreichbarkeit der Verantwortungsträger in Krisensituationen ist sicherzustellen."
+                  }
+                ]
+              },
+              {
+                "id": "rz-90",
+                "title": "rz-90",
+                "parts": [
+                  {
+                    "id": "rz-90_smt",
+                    "name": "statement",
+                    "prose": "Das Institut definiert eine Kommunikationsstrategie für die interne und externe Kommunikation in Krisensituationen."
+                  }
+                ]
+              },
+              {
+                "id": "rz-91",
+                "title": "rz-91",
+                "parts": [
+                  {
+                    "id": "rz-91_smt",
+                    "name": "statement",
+                    "prose": "Mit Tests wird die Umsetzung der BCP und des DRP sowie die Funktionsfähigkeit der Krisenorganisation regelmässig beurteilt. Dafür wird eine systematische Planung erstellt, die die regelmässige Abdeckung sicherstellt. Es können verschiedene Vorgehen zum Testen von unterschiedlicher Intensität und Effektivität gewählt werden, so auch bspw. Table-Top-Übungen."
+                  }
+                ]
+              },
+              {
+                "id": "rz-92",
+                "title": "rz-92",
+                "parts": [
+                  {
+                    "id": "rz-92_smt",
+                    "name": "statement",
+                    "prose": "Die gemäss BCP und DRP wichtigsten Massnahmen und die Krisenorganisation werden mindestens einmal jährlich getestet."
+                  }
+                ]
+              },
+              {
+                "id": "rz-93",
+                "title": "rz-93",
+                "parts": [
+                  {
+                    "id": "rz-93_smt",
+                    "name": "statement",
+                    "prose": "Relevante Anspruchsgruppen, einschliesslich diejenigen in Fach- und IT-Funktionen, nehmen an den Tests teil, um sich mit den Wiederherstellungsprozessen vertraut zu machen."
+                  }
+                ]
+              },
+              {
+                "id": "rz-94",
+                "title": "rz-94",
+                "parts": [
+                  {
+                    "id": "rz-94_smt",
+                    "name": "statement",
+                    "prose": "Die Tests umfassen verschiedene schwerwiegende, aber plausible Szenarien und berücksichtigen Wiederherstellungsabhängigkeiten, einschliesslich solcher, die zu internen oder externen Drittparteien bestehen."
+                  }
+                ]
+              },
+              {
+                "id": "rz-95",
+                "title": "rz-95",
+                "parts": [
+                  {
+                    "id": "rz-95_smt",
+                    "name": "statement",
+                    "prose": "Eine regelmässige Berichterstattung an das Oberleitungsorgan und die Geschäftsleitung informiert über die durchgeführten Test- und Überprüfungsaktivitäten und deren Ergebnisse. Sie zeigt vorgenommene Priorisierungen (bspw. Priorisierung der für die Erbringung der kritischen Funktionen nach Rz 14 benötigten kritischen Prozesse) und erkannte Lücken in der Abdeckung anderer kritischer Prozesse klar auf."
+                  }
+                ]
+              },
+              {
+                "id": "rz-96",
+                "title": "rz-96",
+                "parts": [
+                  {
+                    "id": "rz-96_smt",
+                    "name": "statement",
+                    "prose": "Die Mitarbeitenden sowie die Mitglieder der Krisenorganisation werden hinsichtlich ihrer AKV, die sich aus den diversen BCM Aktivitäten ergeben, ausreichend geschult, sowohl bei Neueintritt von Mitarbeitenden als auch als Teil regelmässiger Schulungen."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kap-iv.f",
+            "title": "Management der Risiken aus dem grenzüberschreitenden Dienstleistungsgeschäft",
+            "controls": [
+              {
+                "id": "rz-97",
+                "title": "rz-97",
+                "parts": [
+                  {
+                    "id": "rz-97_smt",
+                    "name": "statement",
+                    "prose": "Wenn Institute oder ihre Gruppengesellschaften grenzüberschreitend Dienstleistungen erbringen oder Finanzprodukte vertreiben, sind auch die aus einer Anwendung ausländischer Rechtsvorschriften (Steuer-, Straf-, Geldwäschereirecht usw.) resultierenden Risiken angemessen zu erfassen, begrenzen und kontrollieren."
+                  }
+                ]
+              },
+              {
+                "id": "rz-98",
+                "title": "rz-98",
+                "parts": [
+                  {
+                    "id": "rz-98_smt",
+                    "name": "statement",
+                    "prose": "Die Institute unterziehen ihr grenzüberschreitendes Dienstleistungsgeschäft sowie den grenzüberschreitenden Vertrieb von Finanzprodukten einer vertieften Analyse der rechtlichen Rahmenbedingungen und der damit verbundenen Risiken. Gestützt auf diese Analyse treffen die Institute die erforderlichen strategischen und organisatorischen Massnahmen zur Risikoeliminierung und -minimierung und passen diese laufend geänderten Bedingungen an. Insbesondere verfügen sie über das notwendige länderspezifische Fachwissen, definieren spezifische Dienstleistungsmodelle für die bedienten Länder, schulen die Mitarbeitenden und stellen durch entsprechende organisatorische Massnahmen, Weisungen, Vergütungs- und Sanktionsmodelle die Einhaltung der Vorgaben sicher."
+                  }
+                ]
+              },
+              {
+                "id": "rz-99",
+                "title": "rz-99",
+                "parts": [
+                  {
+                    "id": "rz-99_smt",
+                    "name": "statement",
+                    "prose": "Auch die durch externe Vermögensverwalter, Vermittler und andere Dienstleister generierten Risiken sind zu berücksichtigen. Entsprechend ist bei der Auswahl und Instruktion dieser Partner sorgfältig vorzugehen."
+                  }
+                ]
+              },
+              {
+                "id": "rz-100",
+                "title": "rz-100",
+                "parts": [
+                  {
+                    "id": "rz-100_smt",
+                    "name": "statement",
+                    "prose": "Von diesem Grundsatz werden auch Konstellationen erfasst, in denen eine im Ausland ansässige Tochtergesellschaft, Zweigniederlassung oder dergleichen eines Schweizer Finanzinstituts Kunden grenzüberschreitend bedient."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kap-v",
+        "title": "Sicherstellung der operationellen Resilienz",
+        "controls": [
+          {
+            "id": "rz-101",
+            "title": "rz-101",
+            "parts": [
+              {
+                "id": "rz-101_smt",
+                "name": "statement",
+                "prose": "Das Institut identifiziert seine kritischen Funktionen und deren Unterbrechungstoleranzen. Diese werden vom Oberleitungsorgan genehmigt. Ausserdem genehmigt und überwacht das Oberleitungsorgan regelmässig das Vorgehen zur Sicherstellung der operationellen Resilienz."
+              }
+            ]
+          },
+          {
+            "id": "rz-102",
+            "title": "rz-102",
+            "parts": [
+              {
+                "id": "rz-102_smt",
+                "name": "statement",
+                "prose": "Das Institut trifft Massnahmen zur Sicherstellung der operationellen Resilienz unter Berücksichtigung schwerwiegender, aber plausibler Szenarien."
+              },
+              {
+                "id": "rz-102_fn-25",
+                "name": "guidance",
+                "prose": "Es kann nicht ausgeschlossen werden, dass manche Szenarien nicht ohne Einbezug des Staates bewältigt werden können (bspw. Pandemien, Kriege, langanhaltende Strommangellage). Für solche Szenarien sind durch das Institut Vorarbeiten zwecks Stärkung seiner operationellen Resilienz gegenüber diesen Szenarien im Rahmen seiner Möglichkeiten zu leisten."
+              }
+            ]
+          },
+          {
+            "id": "rz-103",
+            "title": "rz-103",
+            "parts": [
+              {
+                "id": "rz-103_smt",
+                "name": "statement",
+                "prose": "Die kritischen Funktionen und die damit verbundenen Unterbrechungstoleranzen nach Rz 14 sind mindestens jährlich durch das Oberleitungsorgan zu genehmigen."
+              }
+            ]
+          },
+          {
+            "id": "rz-104",
+            "title": "rz-104",
+            "parts": [
+              {
+                "id": "rz-104_smt",
+                "name": "statement",
+                "prose": "Das Institut koordiniert die relevanten Bestandteile eines umfassenden Risikomanagements wie beispielsweise das Management der operationellen Risiken, inklusive das Management der IKT- und Cyber-Risiken, das Business Continuity Management, das Management von Auslagerungen (Outsourcing; vgl. das FINMA-Rundschreiben 2018/3 „Outsourcing“), und die Notfallplanung (Kapitel VI) dahingehend, dass diese zu einer Stärkung der operationellen Resilienz des Instituts beitragen. Dies beinhaltet einen angemessenen Austausch relevanter Informationen zwischen diesen verschiedenen Bereichen."
+              }
+            ]
+          },
+          {
+            "id": "rz-105",
+            "title": "rz-105",
+            "parts": [
+              {
+                "id": "rz-105_smt",
+                "name": "statement",
+                "prose": "Zur operationellen Resilienz hat mindestens jährlich eine Berichterstattung an das Oberleitungsorgan und die Geschäftsleitung zu erfolgen, sowie bei wesentlichen Kontrollschwächen oder Vorfällen, die die operationelle Resilienz gefährden."
+              }
+            ]
+          },
+          {
+            "id": "rz-106",
+            "title": "rz-106",
+            "parts": [
+              {
+                "id": "rz-106_smt",
+                "name": "statement",
+                "prose": "Für die kritischen Funktionen werden interne und externe Bedrohungen sowie die entsprechende Ausnützung von Verwundbarkeiten identifiziert und beurteilt. Die daraus resultierenden operationellen Risiken werden im Rahmen des Managements der operationellen Risiken identifiziert, beurteilt, begrenzt und überwacht."
+              }
+            ]
+          },
+          {
+            "id": "rz-107",
+            "title": "rz-107",
+            "parts": [
+              {
+                "id": "rz-107_smt",
+                "name": "statement",
+                "prose": "Das Institut führt ein Inventar seiner kritischen Funktionen, das mindestens jährlich überprüft und aktualisiert wird. Dieses Inventar beinhaltet die Unterbrechungstoleranzen der kritischen Funktionen, sowie die Verbindungen und Abhängigkeiten zwischen den benötigten kritischen Prozessen und deren Ressourcen zur Erbringung der kritischen Funktionen."
+              },
+              {
+                "id": "rz-107_fn-26",
+                "name": "guidance",
+                "prose": "Inklusive die für die kritischen Funktionen relevanten Bestandteile des Inventars nach Rz 53"
+              }
+            ]
+          },
+          {
+            "id": "rz-108",
+            "title": "rz-108",
+            "parts": [
+              {
+                "id": "rz-108_smt",
+                "name": "statement",
+                "prose": "Für die kritischen Funktionen werden mindestens die wesentlichen operationellen Risiken und die Schlüsselkontrollen dokumentiert."
+              }
+            ]
+          },
+          {
+            "id": "rz-109",
+            "title": "rz-109",
+            "parts": [
+              {
+                "id": "rz-109_smt",
+                "name": "statement",
+                "prose": "Die kritischen Funktionen und die dafür benötigten kritischen Prozesse und Ressourcen sind durch BCPs nach Kapitel IV Bst. E abgedeckt."
+              }
+            ]
+          },
+          {
+            "id": "rz-110",
+            "title": "rz-110",
+            "parts": [
+              {
+                "id": "rz-110_smt",
+                "name": "statement",
+                "prose": "Die Fähigkeit, kritische Funktionen innerhalb ihrer Unterbrechungstoleranz unter schwerwiegenden, aber plausiblen Szenarien erbringen zu können, wird regelmässig getestet oder geübt. Dazu gehören auch Szenarien, die sich von kürzeren und eher begrenzt wirkenden Unterbrechungen unterscheiden und sich durch eine längere Zeitdauer (bspw. über Monate hinweg) und einen Ausfall grundlegender Ressourcen auszeichnen. Die Tests bzw. Übungen werden dabei so gestaltet sein, dass sie das Institut nicht grundlegend gefährden."
+              },
+              {
+                "id": "rz-110_fn-27",
+                "name": "guidance",
+                "prose": "Beispiele sind eine Pandemie, eine Strommangellage, ein längerer Ausfall durch die Insolvenz eines wichtigen Dienstleisters (als Beispiel für einen Stressed Exit eines Dienstleisters) oder ein längeranhaltendes Verbot ausländischer Regierungen, gemäss dem auslandsbasierte Cloud-Anbieter oder andere Dienstleister schweizerische Firmen nicht mehr bedienen dürfen."
+              }
+            ]
+          },
+          {
+            "id": "rz-111",
+            "title": "rz-111",
+            "parts": [
+              {
+                "id": "rz-111_smt",
+                "name": "statement",
+                "prose": "Für systemrelevante Banken sind die für die Weiterführung der kritischen Funktionen nach Rz 14 relevanten BCP, DRP und die Krisenorganisation nach Kapitel IV Bst. E. mit der Notfallplanung nach Kapitel VI abzustimmen."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kap-vi",
+        "title": "Weiterführung von kritischen Dienstleistungen bei der Abwicklung und Sanierung von systemrelevanten Banken",
+        "controls": [
+          {
+            "id": "rz-112",
+            "title": "rz-112",
+            "parts": [
+              {
+                "id": "rz-112_smt",
+                "name": "statement",
+                "prose": "Systemrelevante Banken treffen im Rahmen ihrer Notfallplanung die für die unterbruchsfreie Weiterführung von systemrelevanten Funktionen nötigen Massnahmen (Art. 9 Abs. 2 Bst. d BankG i.V.m. Art. 60 ff. BankV). Sie identifizieren die zur Fortführung der systemrelevanten Funktionen im Fall der Abwicklung, Sanierung oder Restrukturierung notwendigen Dienstleistungen („kritische Dienstleistungen“) und ergreifen die für deren Weiterführung nötigen Massnahmen. Dabei berücksichtigen sie die in diesem Zusammenhang von internationalen Standardsettern erlassenen Vorgaben."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kap-vii",
+        "title": "Übergangsbestimmungen",
+        "groups": [
+          {
+            "id": "kap-vii.a",
+            "title": "Betreffend die Sicherstellung der operationellen Resilienz",
+            "controls": [
+              {
+                "id": "rz-113",
+                "title": "rz-113",
+                "parts": [
+                  {
+                    "id": "rz-113_smt",
+                    "name": "statement",
+                    "prose": "Die Identifikation der kritischen Funktionen, die Definition der Unterbrechungstoleranzen und erste Genehmigungen nach Rz 101 und 103, sowie eine erste Berichterstattung nach Rz 105, werden ab Inkrafttreten des Rundschreibens erwartet. Für die Erfüllung der Anforderungen nach den Rz 106–109 sowie erste Tests nach Rz 110 gilt eine Übergangsfrist von einem Jahr ab Inkrafttreten. Die Sicherstellung der operationellen Resilienz nach Rz 102 sowie die Erfüllung der Anforderungen nach den Rz 104 und 111 werden innert einer Übergangsfrist von zwei Jahren erwartet."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kap-vii.b",
+            "title": "Betreffend die Eigenmittelanforderungen für operationelle Risiken",
+            "controls": [
+              {
+                "id": "rz-114",
+                "title": "rz-114",
+                "parts": [
+                  {
+                    "id": "rz-114_smt",
+                    "name": "statement",
+                    "prose": "Die Eigenmittelanforderungen für operationelle Risiken nach Art. 89 ff. ERV richten sich bis zum Inkrafttreten der im Rahmen des Revisionspakets „Basel III final“ revidierten ERV und der ausführenden FINMA-Verordnung dazu nach den Rz 3–116 des FINMA-Rundschreibens 2008/21 „Operationelle Risiken – Banken“."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "back-matter": {
+      "resources": [
+        {
+          "uuid": "33c51a1c-3d84-5c0d-a2b4-6a7694887382",
+          "title": "FINMA-Rundschreiben 2023/1 „Operationelle Risiken und Resilienz – Banken“",
+          "rlinks": [
+            {
+              "href": "https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinma/rundschreiben/finma-rs-2023-01-20221207.pdf"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

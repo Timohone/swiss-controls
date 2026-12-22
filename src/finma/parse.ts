@@ -4,15 +4,21 @@ import type { PdfLine, RawPdf } from './extract.js';
 const KEEP_HYPHEN_WORDS = new Set(['und', 'oder', 'bzw.', 'sowie', 'bis']);
 
 /** Joins PDF lines into running text, resolving end-of-line hyphenation. Bullet lines start a new line. */
-export function joinLines(lines: string[]): string {
+export function joinLines(lines: string[], onJoin?: (left: string, right: string) => void): string {
   let out = '';
   for (const line of lines) {
     if (!out) out = line;
     else if (line.startsWith('•')) out += `\n${line}`;
     else if (out.endsWith('-') && !KEEP_HYPHEN_WORDS.has(line.split(' ')[0]!)) {
-      if (/^\p{Ll}/u.test(line)) out = out.slice(0, -1) + line;
-      else if (/^\p{Lu}/u.test(line)) out += line;
-      else out += ` ${line}`;
+      const left = out.split(/\s/).at(-1)!;
+      const right = line.split(' ')[0]!;
+      if (/^\p{Ll}/u.test(line)) {
+        onJoin?.(left, right);
+        out = out.slice(0, -1) + line;
+      } else if (/^\p{Lu}/u.test(line)) {
+        onJoin?.(left, right);
+        out += line;
+      } else out += ` ${line}`;
     } else out += ` ${line}`;
   }
   return out
@@ -33,7 +39,7 @@ interface Draft {
   titleLines: string[];
 }
 
-export function parseFinma(raw: RawPdf, meta: ActMeta): ParsedAct {
+export function parseFinma(raw: RawPdf, meta: ActMeta, onJoin?: (where: string, left: string, right: string) => void): ParsedAct {
   const anchorPages = raw.anchors.map((a) => a.page);
   const first = Math.min(...anchorPages);
   const last = Math.max(...anchorPages);
@@ -104,13 +110,13 @@ export function parseFinma(raw: RawPdf, meta: ActMeta): ParsedAct {
     for (const s of l.superscripts) noteRz.set(s.text, n);
   }
 
-  for (const d of drafts) d.group.title = joinLines(d.titleLines);
-  for (const [n, c] of controls) c.text = joinLines(rzLines.get(n)!);
+  for (const d of drafts) d.group.title = joinLines(d.titleLines, (l, r) => onJoin?.(d.group.id, l, r));
+  for (const [n, c] of controls) c.text = joinLines(rzLines.get(n)!, (l, r) => onJoin?.(c.id, l, r));
   for (const note of notes) {
     const target = noteRz.get(note.n);
     if (target === undefined) throw new Error(`footnote ${note.n} has no marker`);
     const c = controls.get(target)!;
-    (c.notes ??= []).push({ n: note.n, text: joinLines(note.lines) } satisfies Note);
+    (c.notes ??= []).push({ n: note.n, text: joinLines(note.lines, (l, r) => onJoin?.(`${c.id} fn${note.n}`, l, r)) } satisfies Note);
   }
   return act;
 }
