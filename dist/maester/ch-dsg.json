@@ -1,0 +1,1464 @@
+{
+  "Framework": "ch-dsg",
+  "Name": "DSG",
+  "Version": "2025-07-07",
+  "Url": "https://fedlex.data.admin.ch/eli/cc/2022/491/20250707/de",
+  "Notes": "Requirement ids of Bundesgesetz vom 25. September 2020 über den Datenschutz (Datenschutzgesetz, DSG). Full text: https://raw.githubusercontent.com/Timohone/swiss-controls/main/dist/oscal/ch-dsg.json",
+  "Requirements": [
+    {
+      "Id": "art-1"
+    },
+    {
+      "Id": "art-2"
+    },
+    {
+      "Id": "art-2.abs-1"
+    },
+    {
+      "Id": "art-2.abs-1.lit-a"
+    },
+    {
+      "Id": "art-2.abs-1.lit-b"
+    },
+    {
+      "Id": "art-2.abs-2"
+    },
+    {
+      "Id": "art-2.abs-2.lit-a"
+    },
+    {
+      "Id": "art-2.abs-2.lit-b"
+    },
+    {
+      "Id": "art-2.abs-2.lit-c"
+    },
+    {
+      "Id": "art-2.abs-3"
+    },
+    {
+      "Id": "art-2.abs-4"
+    },
+    {
+      "Id": "art-3"
+    },
+    {
+      "Id": "art-3.abs-1"
+    },
+    {
+      "Id": "art-3.abs-2"
+    },
+    {
+      "Id": "art-4"
+    },
+    {
+      "Id": "art-4.abs-1"
+    },
+    {
+      "Id": "art-4.abs-2"
+    },
+    {
+      "Id": "art-4.abs-2.lit-a"
+    },
+    {
+      "Id": "art-4.abs-2.lit-b"
+    },
+    {
+      "Id": "art-4.abs-2.lit-c"
+    },
+    {
+      "Id": "art-4.abs-2.lit-d"
+    },
+    {
+      "Id": "art-4.abs-2.lit-e"
+    },
+    {
+      "Id": "art-5"
+    },
+    {
+      "Id": "art-5.lit-a"
+    },
+    {
+      "Id": "art-5.lit-b"
+    },
+    {
+      "Id": "art-5.lit-c"
+    },
+    {
+      "Id": "art-5.lit-c.ziff-1"
+    },
+    {
+      "Id": "art-5.lit-c.ziff-2"
+    },
+    {
+      "Id": "art-5.lit-c.ziff-3"
+    },
+    {
+      "Id": "art-5.lit-c.ziff-4"
+    },
+    {
+      "Id": "art-5.lit-c.ziff-5"
+    },
+    {
+      "Id": "art-5.lit-c.ziff-6"
+    },
+    {
+      "Id": "art-5.lit-d"
+    },
+    {
+      "Id": "art-5.lit-e"
+    },
+    {
+      "Id": "art-5.lit-f"
+    },
+    {
+      "Id": "art-5.lit-g"
+    },
+    {
+      "Id": "art-5.lit-h"
+    },
+    {
+      "Id": "art-5.lit-i"
+    },
+    {
+      "Id": "art-5.lit-j"
+    },
+    {
+      "Id": "art-5.lit-k"
+    },
+    {
+      "Id": "art-6"
+    },
+    {
+      "Id": "art-6.abs-1"
+    },
+    {
+      "Id": "art-6.abs-2"
+    },
+    {
+      "Id": "art-6.abs-3"
+    },
+    {
+      "Id": "art-6.abs-4"
+    },
+    {
+      "Id": "art-6.abs-5"
+    },
+    {
+      "Id": "art-6.abs-6"
+    },
+    {
+      "Id": "art-6.abs-7"
+    },
+    {
+      "Id": "art-6.abs-7.lit-a"
+    },
+    {
+      "Id": "art-6.abs-7.lit-b"
+    },
+    {
+      "Id": "art-6.abs-7.lit-c"
+    },
+    {
+      "Id": "art-7"
+    },
+    {
+      "Id": "art-7.abs-1"
+    },
+    {
+      "Id": "art-7.abs-2"
+    },
+    {
+      "Id": "art-7.abs-3"
+    },
+    {
+      "Id": "art-8"
+    },
+    {
+      "Id": "art-8.abs-1"
+    },
+    {
+      "Id": "art-8.abs-2"
+    },
+    {
+      "Id": "art-8.abs-3"
+    },
+    {
+      "Id": "art-9"
+    },
+    {
+      "Id": "art-9.abs-1"
+    },
+    {
+      "Id": "art-9.abs-1.lit-a"
+    },
+    {
+      "Id": "art-9.abs-1.lit-b"
+    },
+    {
+      "Id": "art-9.abs-2"
+    },
+    {
+      "Id": "art-9.abs-3"
+    },
+    {
+      "Id": "art-9.abs-4"
+    },
+    {
+      "Id": "art-10"
+    },
+    {
+      "Id": "art-10.abs-1"
+    },
+    {
+      "Id": "art-10.abs-2"
+    },
+    {
+      "Id": "art-10.abs-2.lit-a"
+    },
+    {
+      "Id": "art-10.abs-2.lit-b"
+    },
+    {
+      "Id": "art-10.abs-3"
+    },
+    {
+      "Id": "art-10.abs-3.lit-a"
+    },
+    {
+      "Id": "art-10.abs-3.lit-b"
+    },
+    {
+      "Id": "art-10.abs-3.lit-c"
+    },
+    {
+      "Id": "art-10.abs-3.lit-d"
+    },
+    {
+      "Id": "art-10.abs-4"
+    },
+    {
+      "Id": "art-11"
+    },
+    {
+      "Id": "art-11.abs-1"
+    },
+    {
+      "Id": "art-11.abs-2"
+    },
+    {
+      "Id": "art-12"
+    },
+    {
+      "Id": "art-12.abs-1"
+    },
+    {
+      "Id": "art-12.abs-2"
+    },
+    {
+      "Id": "art-12.abs-2.lit-a"
+    },
+    {
+      "Id": "art-12.abs-2.lit-b"
+    },
+    {
+      "Id": "art-12.abs-2.lit-c"
+    },
+    {
+      "Id": "art-12.abs-2.lit-d"
+    },
+    {
+      "Id": "art-12.abs-2.lit-e"
+    },
+    {
+      "Id": "art-12.abs-2.lit-f"
+    },
+    {
+      "Id": "art-12.abs-2.lit-g"
+    },
+    {
+      "Id": "art-12.abs-3"
+    },
+    {
+      "Id": "art-12.abs-4"
+    },
+    {
+      "Id": "art-12.abs-5"
+    },
+    {
+      "Id": "art-13"
+    },
+    {
+      "Id": "art-13.abs-1"
+    },
+    {
+      "Id": "art-13.abs-2"
+    },
+    {
+      "Id": "art-14"
+    },
+    {
+      "Id": "art-14.abs-1"
+    },
+    {
+      "Id": "art-14.abs-1.lit-a"
+    },
+    {
+      "Id": "art-14.abs-1.lit-b"
+    },
+    {
+      "Id": "art-14.abs-1.lit-c"
+    },
+    {
+      "Id": "art-14.abs-1.lit-d"
+    },
+    {
+      "Id": "art-14.abs-2"
+    },
+    {
+      "Id": "art-14.abs-3"
+    },
+    {
+      "Id": "art-15"
+    },
+    {
+      "Id": "art-15.abs-1"
+    },
+    {
+      "Id": "art-15.abs-2"
+    },
+    {
+      "Id": "art-15.abs-3"
+    },
+    {
+      "Id": "art-16"
+    },
+    {
+      "Id": "art-16.abs-1"
+    },
+    {
+      "Id": "art-16.abs-2"
+    },
+    {
+      "Id": "art-16.abs-2.lit-a"
+    },
+    {
+      "Id": "art-16.abs-2.lit-b"
+    },
+    {
+      "Id": "art-16.abs-2.lit-c"
+    },
+    {
+      "Id": "art-16.abs-2.lit-d"
+    },
+    {
+      "Id": "art-16.abs-2.lit-e"
+    },
+    {
+      "Id": "art-16.abs-3"
+    },
+    {
+      "Id": "art-17"
+    },
+    {
+      "Id": "art-17.abs-1"
+    },
+    {
+      "Id": "art-17.abs-1.lit-a"
+    },
+    {
+      "Id": "art-17.abs-1.lit-b"
+    },
+    {
+      "Id": "art-17.abs-1.lit-b.ziff-1"
+    },
+    {
+      "Id": "art-17.abs-1.lit-b.ziff-2"
+    },
+    {
+      "Id": "art-17.abs-1.lit-c"
+    },
+    {
+      "Id": "art-17.abs-1.lit-c.ziff-1"
+    },
+    {
+      "Id": "art-17.abs-1.lit-c.ziff-2"
+    },
+    {
+      "Id": "art-17.abs-1.lit-d"
+    },
+    {
+      "Id": "art-17.abs-1.lit-e"
+    },
+    {
+      "Id": "art-17.abs-1.lit-f"
+    },
+    {
+      "Id": "art-17.abs-2"
+    },
+    {
+      "Id": "art-18"
+    },
+    {
+      "Id": "art-19"
+    },
+    {
+      "Id": "art-19.abs-1"
+    },
+    {
+      "Id": "art-19.abs-2"
+    },
+    {
+      "Id": "art-19.abs-2.lit-a"
+    },
+    {
+      "Id": "art-19.abs-2.lit-b"
+    },
+    {
+      "Id": "art-19.abs-2.lit-c"
+    },
+    {
+      "Id": "art-19.abs-3"
+    },
+    {
+      "Id": "art-19.abs-4"
+    },
+    {
+      "Id": "art-19.abs-5"
+    },
+    {
+      "Id": "art-20"
+    },
+    {
+      "Id": "art-20.abs-1"
+    },
+    {
+      "Id": "art-20.abs-1.lit-a"
+    },
+    {
+      "Id": "art-20.abs-1.lit-b"
+    },
+    {
+      "Id": "art-20.abs-1.lit-c"
+    },
+    {
+      "Id": "art-20.abs-1.lit-d"
+    },
+    {
+      "Id": "art-20.abs-2"
+    },
+    {
+      "Id": "art-20.abs-2.lit-a"
+    },
+    {
+      "Id": "art-20.abs-2.lit-b"
+    },
+    {
+      "Id": "art-20.abs-3"
+    },
+    {
+      "Id": "art-20.abs-3.lit-a"
+    },
+    {
+      "Id": "art-20.abs-3.lit-b"
+    },
+    {
+      "Id": "art-20.abs-3.lit-c"
+    },
+    {
+      "Id": "art-20.abs-3.lit-c.ziff-1"
+    },
+    {
+      "Id": "art-20.abs-3.lit-c.ziff-2"
+    },
+    {
+      "Id": "art-20.abs-3.lit-d"
+    },
+    {
+      "Id": "art-20.abs-3.lit-d.ziff-1"
+    },
+    {
+      "Id": "art-20.abs-3.lit-d.ziff-2"
+    },
+    {
+      "Id": "art-20.abs-4"
+    },
+    {
+      "Id": "art-21"
+    },
+    {
+      "Id": "art-21.abs-1"
+    },
+    {
+      "Id": "art-21.abs-2"
+    },
+    {
+      "Id": "art-21.abs-3"
+    },
+    {
+      "Id": "art-21.abs-3.lit-a"
+    },
+    {
+      "Id": "art-21.abs-3.lit-b"
+    },
+    {
+      "Id": "art-21.abs-4"
+    },
+    {
+      "Id": "art-22"
+    },
+    {
+      "Id": "art-22.abs-1"
+    },
+    {
+      "Id": "art-22.abs-2"
+    },
+    {
+      "Id": "art-22.abs-2.lit-a"
+    },
+    {
+      "Id": "art-22.abs-2.lit-b"
+    },
+    {
+      "Id": "art-22.abs-3"
+    },
+    {
+      "Id": "art-22.abs-4"
+    },
+    {
+      "Id": "art-22.abs-5"
+    },
+    {
+      "Id": "art-22.abs-5.lit-a"
+    },
+    {
+      "Id": "art-22.abs-5.lit-b"
+    },
+    {
+      "Id": "art-22.abs-5.lit-c"
+    },
+    {
+      "Id": "art-23"
+    },
+    {
+      "Id": "art-23.abs-1"
+    },
+    {
+      "Id": "art-23.abs-2"
+    },
+    {
+      "Id": "art-23.abs-3"
+    },
+    {
+      "Id": "art-23.abs-4"
+    },
+    {
+      "Id": "art-24"
+    },
+    {
+      "Id": "art-24.abs-1"
+    },
+    {
+      "Id": "art-24.abs-2"
+    },
+    {
+      "Id": "art-24.abs-3"
+    },
+    {
+      "Id": "art-24.abs-4"
+    },
+    {
+      "Id": "art-24.abs-5"
+    },
+    {
+      "Id": "art-24.abs-5.lit-a"
+    },
+    {
+      "Id": "art-24.abs-5.lit-b"
+    },
+    {
+      "Id": "art-24.abs-5.lit-c"
+    },
+    {
+      "Id": "art-24.abs-5bis"
+    },
+    {
+      "Id": "art-24.abs-6"
+    },
+    {
+      "Id": "art-25"
+    },
+    {
+      "Id": "art-25.abs-1"
+    },
+    {
+      "Id": "art-25.abs-2"
+    },
+    {
+      "Id": "art-25.abs-2.lit-a"
+    },
+    {
+      "Id": "art-25.abs-2.lit-b"
+    },
+    {
+      "Id": "art-25.abs-2.lit-c"
+    },
+    {
+      "Id": "art-25.abs-2.lit-d"
+    },
+    {
+      "Id": "art-25.abs-2.lit-e"
+    },
+    {
+      "Id": "art-25.abs-2.lit-f"
+    },
+    {
+      "Id": "art-25.abs-2.lit-g"
+    },
+    {
+      "Id": "art-25.abs-3"
+    },
+    {
+      "Id": "art-25.abs-4"
+    },
+    {
+      "Id": "art-25.abs-5"
+    },
+    {
+      "Id": "art-25.abs-6"
+    },
+    {
+      "Id": "art-25.abs-7"
+    },
+    {
+      "Id": "art-26"
+    },
+    {
+      "Id": "art-26.abs-1"
+    },
+    {
+      "Id": "art-26.abs-1.lit-a"
+    },
+    {
+      "Id": "art-26.abs-1.lit-b"
+    },
+    {
+      "Id": "art-26.abs-1.lit-c"
+    },
+    {
+      "Id": "art-26.abs-2"
+    },
+    {
+      "Id": "art-26.abs-2.lit-a"
+    },
+    {
+      "Id": "art-26.abs-2.lit-a.ziff-1"
+    },
+    {
+      "Id": "art-26.abs-2.lit-a.ziff-2"
+    },
+    {
+      "Id": "art-26.abs-2.lit-b"
+    },
+    {
+      "Id": "art-26.abs-2.lit-b.ziff-1"
+    },
+    {
+      "Id": "art-26.abs-2.lit-b.ziff-2"
+    },
+    {
+      "Id": "art-26.abs-3"
+    },
+    {
+      "Id": "art-26.abs-4"
+    },
+    {
+      "Id": "art-27"
+    },
+    {
+      "Id": "art-27.abs-1"
+    },
+    {
+      "Id": "art-27.abs-1.lit-a"
+    },
+    {
+      "Id": "art-27.abs-1.lit-b"
+    },
+    {
+      "Id": "art-27.abs-1.lit-c"
+    },
+    {
+      "Id": "art-27.abs-2"
+    },
+    {
+      "Id": "art-28"
+    },
+    {
+      "Id": "art-28.abs-1"
+    },
+    {
+      "Id": "art-28.abs-1.lit-a"
+    },
+    {
+      "Id": "art-28.abs-1.lit-b"
+    },
+    {
+      "Id": "art-28.abs-2"
+    },
+    {
+      "Id": "art-28.abs-3"
+    },
+    {
+      "Id": "art-29"
+    },
+    {
+      "Id": "art-29.abs-1"
+    },
+    {
+      "Id": "art-29.abs-2"
+    },
+    {
+      "Id": "art-30"
+    },
+    {
+      "Id": "art-30.abs-1"
+    },
+    {
+      "Id": "art-30.abs-2"
+    },
+    {
+      "Id": "art-30.abs-2.lit-a"
+    },
+    {
+      "Id": "art-30.abs-2.lit-b"
+    },
+    {
+      "Id": "art-30.abs-2.lit-c"
+    },
+    {
+      "Id": "art-30.abs-3"
+    },
+    {
+      "Id": "art-31"
+    },
+    {
+      "Id": "art-31.abs-1"
+    },
+    {
+      "Id": "art-31.abs-2"
+    },
+    {
+      "Id": "art-31.abs-2.lit-a"
+    },
+    {
+      "Id": "art-31.abs-2.lit-b"
+    },
+    {
+      "Id": "art-31.abs-2.lit-c"
+    },
+    {
+      "Id": "art-31.abs-2.lit-c.ziff-1"
+    },
+    {
+      "Id": "art-31.abs-2.lit-c.ziff-2"
+    },
+    {
+      "Id": "art-31.abs-2.lit-c.ziff-3"
+    },
+    {
+      "Id": "art-31.abs-2.lit-c.ziff-4"
+    },
+    {
+      "Id": "art-31.abs-2.lit-d"
+    },
+    {
+      "Id": "art-31.abs-2.lit-e"
+    },
+    {
+      "Id": "art-31.abs-2.lit-e.ziff-1"
+    },
+    {
+      "Id": "art-31.abs-2.lit-e.ziff-2"
+    },
+    {
+      "Id": "art-31.abs-2.lit-e.ziff-3"
+    },
+    {
+      "Id": "art-31.abs-2.lit-f"
+    },
+    {
+      "Id": "art-32"
+    },
+    {
+      "Id": "art-32.abs-1"
+    },
+    {
+      "Id": "art-32.abs-1.lit-a"
+    },
+    {
+      "Id": "art-32.abs-1.lit-b"
+    },
+    {
+      "Id": "art-32.abs-2"
+    },
+    {
+      "Id": "art-32.abs-2.lit-a"
+    },
+    {
+      "Id": "art-32.abs-2.lit-b"
+    },
+    {
+      "Id": "art-32.abs-2.lit-c"
+    },
+    {
+      "Id": "art-32.abs-3"
+    },
+    {
+      "Id": "art-32.abs-4"
+    },
+    {
+      "Id": "art-33"
+    },
+    {
+      "Id": "art-34"
+    },
+    {
+      "Id": "art-34.abs-1"
+    },
+    {
+      "Id": "art-34.abs-2"
+    },
+    {
+      "Id": "art-34.abs-2.lit-a"
+    },
+    {
+      "Id": "art-34.abs-2.lit-b"
+    },
+    {
+      "Id": "art-34.abs-2.lit-c"
+    },
+    {
+      "Id": "art-34.abs-3"
+    },
+    {
+      "Id": "art-34.abs-3.lit-a"
+    },
+    {
+      "Id": "art-34.abs-3.lit-b"
+    },
+    {
+      "Id": "art-34.abs-4"
+    },
+    {
+      "Id": "art-34.abs-4.lit-a"
+    },
+    {
+      "Id": "art-34.abs-4.lit-b"
+    },
+    {
+      "Id": "art-34.abs-4.lit-c"
+    },
+    {
+      "Id": "art-35"
+    },
+    {
+      "Id": "art-35.abs-1"
+    },
+    {
+      "Id": "art-35.abs-1.lit-a"
+    },
+    {
+      "Id": "art-35.abs-1.lit-b"
+    },
+    {
+      "Id": "art-35.abs-1.lit-c"
+    },
+    {
+      "Id": "art-35.abs-2"
+    },
+    {
+      "Id": "art-35.abs-3"
+    },
+    {
+      "Id": "art-35.abs-4"
+    },
+    {
+      "Id": "art-36"
+    },
+    {
+      "Id": "art-36.abs-1"
+    },
+    {
+      "Id": "art-36.abs-2"
+    },
+    {
+      "Id": "art-36.abs-2.lit-a"
+    },
+    {
+      "Id": "art-36.abs-2.lit-b"
+    },
+    {
+      "Id": "art-36.abs-2.lit-c"
+    },
+    {
+      "Id": "art-36.abs-2.lit-d"
+    },
+    {
+      "Id": "art-36.abs-2.lit-e"
+    },
+    {
+      "Id": "art-36.abs-3"
+    },
+    {
+      "Id": "art-36.abs-3.lit-a"
+    },
+    {
+      "Id": "art-36.abs-3.lit-b"
+    },
+    {
+      "Id": "art-36.abs-4"
+    },
+    {
+      "Id": "art-36.abs-5"
+    },
+    {
+      "Id": "art-36.abs-6"
+    },
+    {
+      "Id": "art-36.abs-6.lit-a"
+    },
+    {
+      "Id": "art-36.abs-6.lit-b"
+    },
+    {
+      "Id": "art-37"
+    },
+    {
+      "Id": "art-37.abs-1"
+    },
+    {
+      "Id": "art-37.abs-2"
+    },
+    {
+      "Id": "art-37.abs-2.lit-a"
+    },
+    {
+      "Id": "art-37.abs-2.lit-b"
+    },
+    {
+      "Id": "art-37.abs-3"
+    },
+    {
+      "Id": "art-38"
+    },
+    {
+      "Id": "art-38.abs-1"
+    },
+    {
+      "Id": "art-38.abs-2"
+    },
+    {
+      "Id": "art-38.abs-2.lit-a"
+    },
+    {
+      "Id": "art-38.abs-2.lit-b"
+    },
+    {
+      "Id": "art-39"
+    },
+    {
+      "Id": "art-39.abs-1"
+    },
+    {
+      "Id": "art-39.abs-1.lit-a"
+    },
+    {
+      "Id": "art-39.abs-1.lit-b"
+    },
+    {
+      "Id": "art-39.abs-1.lit-c"
+    },
+    {
+      "Id": "art-39.abs-1.lit-d"
+    },
+    {
+      "Id": "art-39.abs-2"
+    },
+    {
+      "Id": "art-40"
+    },
+    {
+      "Id": "art-41"
+    },
+    {
+      "Id": "art-41.abs-1"
+    },
+    {
+      "Id": "art-41.abs-1.lit-a"
+    },
+    {
+      "Id": "art-41.abs-1.lit-b"
+    },
+    {
+      "Id": "art-41.abs-1.lit-c"
+    },
+    {
+      "Id": "art-41.abs-2"
+    },
+    {
+      "Id": "art-41.abs-2.lit-a"
+    },
+    {
+      "Id": "art-41.abs-2.lit-b"
+    },
+    {
+      "Id": "art-41.abs-3"
+    },
+    {
+      "Id": "art-41.abs-3.lit-a"
+    },
+    {
+      "Id": "art-41.abs-3.lit-b"
+    },
+    {
+      "Id": "art-41.abs-3.lit-c"
+    },
+    {
+      "Id": "art-41.abs-3.lit-d"
+    },
+    {
+      "Id": "art-41.abs-4"
+    },
+    {
+      "Id": "art-41.abs-5"
+    },
+    {
+      "Id": "art-41.abs-6"
+    },
+    {
+      "Id": "art-42"
+    },
+    {
+      "Id": "art-43"
+    },
+    {
+      "Id": "art-43.abs-1"
+    },
+    {
+      "Id": "art-43.abs-2"
+    },
+    {
+      "Id": "art-43.abs-3"
+    },
+    {
+      "Id": "art-43.abs-3bis"
+    },
+    {
+      "Id": "art-43.abs-4"
+    },
+    {
+      "Id": "art-43.abs-5"
+    },
+    {
+      "Id": "art-43.abs-6"
+    },
+    {
+      "Id": "art-44"
+    },
+    {
+      "Id": "art-44.abs-1"
+    },
+    {
+      "Id": "art-44.abs-2"
+    },
+    {
+      "Id": "art-44.abs-3"
+    },
+    {
+      "Id": "art-44.abs-3.lit-a"
+    },
+    {
+      "Id": "art-44.abs-3.lit-b"
+    },
+    {
+      "Id": "art-44a"
+    },
+    {
+      "Id": "art-45"
+    },
+    {
+      "Id": "art-46"
+    },
+    {
+      "Id": "art-47"
+    },
+    {
+      "Id": "art-47.abs-1"
+    },
+    {
+      "Id": "art-47.abs-2"
+    },
+    {
+      "Id": "art-47a"
+    },
+    {
+      "Id": "art-48"
+    },
+    {
+      "Id": "art-49"
+    },
+    {
+      "Id": "art-49.abs-1"
+    },
+    {
+      "Id": "art-49.abs-2"
+    },
+    {
+      "Id": "art-49.abs-3"
+    },
+    {
+      "Id": "art-49.abs-4"
+    },
+    {
+      "Id": "art-50"
+    },
+    {
+      "Id": "art-50.abs-1"
+    },
+    {
+      "Id": "art-50.abs-1.lit-a"
+    },
+    {
+      "Id": "art-50.abs-1.lit-b"
+    },
+    {
+      "Id": "art-50.abs-1.lit-c"
+    },
+    {
+      "Id": "art-50.abs-1.lit-d"
+    },
+    {
+      "Id": "art-50.abs-2"
+    },
+    {
+      "Id": "art-50.abs-3"
+    },
+    {
+      "Id": "art-51"
+    },
+    {
+      "Id": "art-51.abs-1"
+    },
+    {
+      "Id": "art-51.abs-2"
+    },
+    {
+      "Id": "art-51.abs-3"
+    },
+    {
+      "Id": "art-51.abs-3.lit-a"
+    },
+    {
+      "Id": "art-51.abs-3.lit-b"
+    },
+    {
+      "Id": "art-51.abs-3.lit-c"
+    },
+    {
+      "Id": "art-51.abs-3.lit-d"
+    },
+    {
+      "Id": "art-51.abs-3.lit-e"
+    },
+    {
+      "Id": "art-51.abs-3.lit-f"
+    },
+    {
+      "Id": "art-51.abs-3.lit-g"
+    },
+    {
+      "Id": "art-51.abs-4"
+    },
+    {
+      "Id": "art-51.abs-5"
+    },
+    {
+      "Id": "art-52"
+    },
+    {
+      "Id": "art-52.abs-1"
+    },
+    {
+      "Id": "art-52.abs-2"
+    },
+    {
+      "Id": "art-52.abs-3"
+    },
+    {
+      "Id": "art-53"
+    },
+    {
+      "Id": "art-53.abs-1"
+    },
+    {
+      "Id": "art-53.abs-2"
+    },
+    {
+      "Id": "art-54"
+    },
+    {
+      "Id": "art-54.abs-1"
+    },
+    {
+      "Id": "art-54.abs-2"
+    },
+    {
+      "Id": "art-54.abs-2.lit-a"
+    },
+    {
+      "Id": "art-54.abs-2.lit-b"
+    },
+    {
+      "Id": "art-54.abs-2.lit-c"
+    },
+    {
+      "Id": "art-55"
+    },
+    {
+      "Id": "art-55.abs-1"
+    },
+    {
+      "Id": "art-55.abs-1.lit-a"
+    },
+    {
+      "Id": "art-55.abs-1.lit-b"
+    },
+    {
+      "Id": "art-55.abs-1.lit-c"
+    },
+    {
+      "Id": "art-55.abs-1.lit-d"
+    },
+    {
+      "Id": "art-55.abs-1.lit-e"
+    },
+    {
+      "Id": "art-55.abs-2"
+    },
+    {
+      "Id": "art-55.abs-2.lit-a"
+    },
+    {
+      "Id": "art-55.abs-2.lit-b"
+    },
+    {
+      "Id": "art-55.abs-2.lit-c"
+    },
+    {
+      "Id": "art-55.abs-2.lit-c.ziff-1"
+    },
+    {
+      "Id": "art-55.abs-2.lit-c.ziff-2"
+    },
+    {
+      "Id": "art-55.abs-2.lit-d"
+    },
+    {
+      "Id": "art-55.abs-2.lit-e"
+    },
+    {
+      "Id": "art-55.abs-2.lit-f"
+    },
+    {
+      "Id": "art-55.abs-2.lit-g"
+    },
+    {
+      "Id": "art-55.abs-3"
+    },
+    {
+      "Id": "art-56"
+    },
+    {
+      "Id": "art-57"
+    },
+    {
+      "Id": "art-57.abs-1"
+    },
+    {
+      "Id": "art-57.abs-2"
+    },
+    {
+      "Id": "art-58"
+    },
+    {
+      "Id": "art-58.abs-1"
+    },
+    {
+      "Id": "art-58.abs-1.lit-a"
+    },
+    {
+      "Id": "art-58.abs-1.lit-b"
+    },
+    {
+      "Id": "art-58.abs-1.lit-c"
+    },
+    {
+      "Id": "art-58.abs-1.lit-d"
+    },
+    {
+      "Id": "art-58.abs-1.lit-e"
+    },
+    {
+      "Id": "art-58.abs-1.lit-f"
+    },
+    {
+      "Id": "art-58.abs-1.lit-g"
+    },
+    {
+      "Id": "art-58.abs-2"
+    },
+    {
+      "Id": "art-58.abs-3"
+    },
+    {
+      "Id": "art-59"
+    },
+    {
+      "Id": "art-59.abs-1"
+    },
+    {
+      "Id": "art-59.abs-1.lit-a"
+    },
+    {
+      "Id": "art-59.abs-1.lit-b"
+    },
+    {
+      "Id": "art-59.abs-1.lit-c"
+    },
+    {
+      "Id": "art-59.abs-1.lit-d"
+    },
+    {
+      "Id": "art-59.abs-1.lit-e"
+    },
+    {
+      "Id": "art-59.abs-2"
+    },
+    {
+      "Id": "art-59.abs-3"
+    },
+    {
+      "Id": "art-60"
+    },
+    {
+      "Id": "art-60.abs-1"
+    },
+    {
+      "Id": "art-60.abs-1.lit-a"
+    },
+    {
+      "Id": "art-60.abs-1.lit-b"
+    },
+    {
+      "Id": "art-60.abs-1.lit-b.ziff-1"
+    },
+    {
+      "Id": "art-60.abs-1.lit-b.ziff-2"
+    },
+    {
+      "Id": "art-60.abs-2"
+    },
+    {
+      "Id": "art-61"
+    },
+    {
+      "Id": "art-61.lit-a"
+    },
+    {
+      "Id": "art-61.lit-b"
+    },
+    {
+      "Id": "art-61.lit-c"
+    },
+    {
+      "Id": "art-62"
+    },
+    {
+      "Id": "art-62.abs-1"
+    },
+    {
+      "Id": "art-62.abs-2"
+    },
+    {
+      "Id": "art-62.abs-3"
+    },
+    {
+      "Id": "art-63"
+    },
+    {
+      "Id": "art-64"
+    },
+    {
+      "Id": "art-64.abs-1"
+    },
+    {
+      "Id": "art-64.abs-2"
+    },
+    {
+      "Id": "art-65"
+    },
+    {
+      "Id": "art-65.abs-1"
+    },
+    {
+      "Id": "art-65.abs-2"
+    },
+    {
+      "Id": "art-66"
+    },
+    {
+      "Id": "art-67"
+    },
+    {
+      "Id": "art-67.lit-a"
+    },
+    {
+      "Id": "art-67.lit-b"
+    },
+    {
+      "Id": "art-68"
+    },
+    {
+      "Id": "art-69"
+    },
+    {
+      "Id": "art-70"
+    },
+    {
+      "Id": "art-71"
+    },
+    {
+      "Id": "art-72"
+    },
+    {
+      "Id": "art-72.abs-1"
+    },
+    {
+      "Id": "art-72.abs-2"
+    },
+    {
+      "Id": "art-72a"
+    },
+    {
+      "Id": "art-73"
+    },
+    {
+      "Id": "art-74"
+    },
+    {
+      "Id": "art-74.abs-1"
+    },
+    {
+      "Id": "art-74.abs-2"
+    }
+  ]
+}

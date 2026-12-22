@@ -1,0 +1,2668 @@
+{
+  "catalog": {
+    "uuid": "245a7d5a-45a4-5086-bc56-91411686bc09",
+    "metadata": {
+      "title": "Verordnung vom 31. August 2022 über den Datenschutz (Datenschutzverordnung, DSV)",
+      "last-modified": "2025-12-01T00:00:00Z",
+      "version": "2025-12-01",
+      "oscal-version": "1.2.3",
+      "remarks": "Official text: not protected by copyright under Art. 5 URG. Source: https://fedlex.data.admin.ch/eli/cc/2022/568/20251201/de. Structure, identifiers and annotations: CC BY 4.0."
+    },
+    "groups": [
+      {
+        "id": "kap-1",
+        "title": "Allgemeine Bestimmungen",
+        "groups": [
+          {
+            "id": "kap-1.abschn-1",
+            "title": "Datensicherheit",
+            "controls": [
+              {
+                "id": "art-1",
+                "title": "Grundsätze",
+                "controls": [
+                  {
+                    "id": "art-1.abs-1",
+                    "title": "Abs. 1",
+                    "parts": [
+                      {
+                        "id": "art-1.abs-1_smt",
+                        "name": "statement",
+                        "prose": "Zur Gewährleistung einer angemessenen Datensicherheit müssen der Verantwortliche und der Auftragsbearbeiter den Schutzbedarf der Personendaten bestimmen und die im Hinblick auf das Risiko geeigneten technischen und organisatorischen Massnahmen festlegen."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "art-1.abs-2",
+                    "title": "Abs. 2",
+                    "parts": [
+                      {
+                        "id": "art-1.abs-2_smt",
+                        "name": "statement",
+                        "prose": "Der Schutzbedarf der Personendaten wird nach den folgenden Kriterien beurteilt:"
+                      }
+                    ],
+                    "controls": [
+                      {
+                        "id": "art-1.abs-2.lit-a",
+                        "title": "lit. a",
+                        "parts": [
+                          {
+                            "id": "art-1.abs-2.lit-a_smt",
+                            "name": "statement",
+                            "prose": "Art der bearbeiteten Daten;"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "art-1.abs-2.lit-b",
+                        "title": "lit. b",
+                        "parts": [
+                          {
+                            "id": "art-1.abs-2.lit-b_smt",
+                            "name": "statement",
+                            "prose": "Zweck, Art, Umfang und Umstände der Bearbeitung."
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "art-1.abs-3",
+                    "title": "Abs. 3",
+                    "parts": [
+                      {
+                        "id": "art-1.abs-3_smt",
+                        "name": "statement",
+                        "prose": "Das Risiko für die Persönlichkeit oder die Grundrechte der betroffenen Person wird nach den folgenden Kriterien beurteilt:"
+                      }
+                    ],
+                    "controls": [
+                      {
+                        "id": "art-1.abs-3.lit-a",
+                        "title": "lit. a",
+                        "parts": [
+                          {
+                            "id": "art-1.abs-3.lit-a_smt",
+                            "name": "statement",
+                            "prose": "Ursachen des Risikos;"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "art-1.abs-3.lit-b",
+                        "title": "lit. b",
+                        "parts": [
+                          {
+                            "id": "art-1.abs-3.lit-b_smt",
+                            "name": "statement",
+                            "prose": "hauptsächliche Gefahren;"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "art-1.abs-3.lit-c",
+                        "title": "lit. c",
+                        "parts": [
+                          {
+                            "id": "art-1.abs-3.lit-c_smt",
+                            "name": "statement",
+                            "prose": "ergriffene oder vorgesehene Massnahmen, um das Risiko zu verringern;"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "art-1.abs-3.lit-d",
+                        "title": "lit. d",
+                        "parts": [
+                          {
+                            "id": "art-1.abs-3.lit-d_smt",
+                            "name": "statement",
+                            "prose": "Wahrscheinlichkeit und Schwere einer Verletzung der Datensicherheit trotz der ergriffenen oder vorgesehenen Massnahmen."
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "art-1.abs-4",
+                    "title": "Abs. 4",
+                    "parts": [
+                      {
+                        "id": "art-1.abs-4_smt",
+                        "name": "statement",
+                        "prose": "Bei der Festlegung der technischen und organisatorischen Massnahmen werden zudem die folgenden Kriterien berücksichtigt:"
+                      }
+                    ],
+                    "controls": [
+                      {
+                        "id": "art-1.abs-4.lit-a",
+                        "title": "lit. a",
+                        "parts": [
+                          {
+                            "id": "art-1.abs-4.lit-a_smt",
+                            "name": "statement",
+                            "prose": "Stand der Technik;"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "art-1.abs-4.lit-b",
+                        "title": "lit. b",
+                        "parts": [
+                          {
+                            "id": "art-1.abs-4.lit-b_smt",
+                            "name": "statement",
+                            "prose": "Implementierungskosten."
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "art-1.abs-5",
+                    "title": "Abs. 5",
+                    "parts": [
+                      {
+                        "id": "art-1.abs-5_smt",
+                        "name": "statement",
+                        "prose": "Der Schutzbedarf der Personendaten, das Risiko und die technischen und organisatorischen Massnahmen sind über die gesamte Bearbeitungsdauer hinweg zu überprüfen. Die Massnahmen sind nötigenfalls anzupassen."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "art-2",
+                "title": "Ziele",
+                "parts": [
+                  {
+                    "id": "art-2_smt",
+                    "name": "statement",
+                    "prose": "Der Verantwortliche und der Auftragsbearbeiter müssen technische und organisatorische Massnahmen treffen, damit die bearbeiteten Daten ihrem Schutzbedarf entsprechend:"
+                  }
+                ],
+                "controls": [
+                  {
+                    "id": "art-2.lit-a",
+                    "title": "lit. a",
+                    "parts": [
+                      {
+                        "id": "art-2.lit-a_smt",
+                        "name": "statement",
+                        "prose": "nur Berechtigten zugänglich sind (Vertraulichkeit);"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "art-2.lit-b",
+                    "title": "lit. b",
+                    "parts": [
+                      {
+                        "id": "art-2.lit-b_smt",
+                        "name": "statement",
+                        "prose": "verfügbar sind, wenn sie benötigt werden (Verfügbarkeit);"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "art-2.lit-c",
+                    "title": "lit. c",
+                    "parts": [
+                      {
+                        "id": "art-2.lit-c_smt",
+                        "name": "statement",
+                        "prose": "nicht unberechtigt oder unbeabsichtigt verändert werden (Integrität);"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "art-2.lit-d",
+                    "title": "lit. d",
+                    "parts": [
+                      {
+                        "id": "art-2.lit-d_smt",
+                        "name": "statement",
+                        "prose": "nachvollziehbar bearbeitet werden (Nachvollziehbarkeit)."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "art-3",
+                "title": "Technische und organisatorische Massnahmen",
+                "controls": [
+                  {
+                    "id": "art-3.abs-1",
+                    "title": "Abs. 1",
+                    "parts": [
+                      {
+                        "id": "art-3.abs-1_smt",
+                        "name": "statement",
+                        "prose": "Um die Vertraulichkeit zu gewährleisten, müssen der Verantwortliche und der Auftragsbearbeiter geeignete Massnahmen treffen, damit:"
+                      }
+                    ],
+                    "controls": [
+                      {
+                        "id": "art-3.abs-1.lit-a",
+                        "title": "lit. a",
+                        "parts": [
+                          {
+                            "id": "art-3.abs-1.lit-a_smt",
+                            "name": "statement",
+                            "prose": "berechtigte Personen nur auf diejenigen Personendaten Zugriff haben, die sie zur Erfüllung ihrer Aufgaben benötigen (Zugriffskontrolle);"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "art-3.abs-1.lit-b",
+                        "title": "lit. b",
+                        "parts": [
+                          {
+                            "id": "art-3.abs-1.lit-b_smt",
+                            "name": "statement",
+                            "prose": "nur berechtigte Personen Zugang zu den Räumlichkeiten und Anlagen haben, in denen Personendaten bearbeitet werden (Zugangskontrolle);"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "art-3.abs-1.lit-c",
+                        "title": "lit. c",
+                        "parts": [
+                          {
+                            "id": "art-3.abs-1.lit-c_smt",
+                            "name": "statement",
+                            "prose": "unbefugte Personen automatisierte Datenbearbeitungssysteme nicht mittels Einrichtungen zur Datenübertragung benutzen können (Benutzerkontrolle)."
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "art-3.abs-2",
+                    "title": "Abs. 2",
+                    "parts": [
+                      {
+                        "id": "art-3.abs-2_smt",
+                        "name": "statement",
+                        "prose": "Um die Verfügbarkeit und Integrität zu gewährleisten, müssen der Verantwortliche und der Auftragsbearbeiter geeignete Massnahmen treffen, damit:"
+                      }
+                    ],
+                    "controls": [
+                      {
+                        "id": "art-3.abs-2.lit-a",
+                        "title": "lit. a",
+                        "parts": [
+                          {
+                            "id": "art-3.abs-2.lit-a_smt",
+                            "name": "statement",
+                            "prose": "unbefugte Personen Datenträger nicht lesen, kopieren, verändern, verschieben, löschen oder vernichten können (Datenträgerkontrolle);"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "art-3.abs-2.lit-b",
+                        "title": "lit. b",
+                        "parts": [
+                          {
+                            "id": "art-3.abs-2.lit-b_smt",
+                            "name": "statement",
+                            "prose": "unbefugte Personen Personendaten im Speicher nicht speichern, lesen, ändern, löschen oder vernichten können (Speicherkontrolle);"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "art-3.abs-2.lit-c",
+                        "title": "lit. c",
+                        "parts": [
+                          {
+                            "id": "art-3.abs-2.lit-c_smt",
+                            "name": "statement",
+                            "prose": "unbefugte Personen bei der Bekanntgabe von Personendaten oder beim Transport von Datenträgern Personendaten nicht lesen, kopieren, verändern, löschen oder vernichten können (Transportkontrolle);"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "art-3.abs-2.lit-d",
+                        "title": "lit. d",
+                        "parts": [
+                          {
+                            "id": "art-3.abs-2.lit-d_smt",
+                            "name": "statement",
+                            "prose": "die Verfügbarkeit der Personendaten und der Zugang zu ihnen bei einem physischen oder technischen Zwischenfall rasch wiederhergestellt werden können (Wiederherstellung);"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "art-3.abs-2.lit-e",
+                        "title": "lit. e",
+                        "parts": [
+                          {
+                            "id": "art-3.abs-2.lit-e_smt",
+                            "name": "statement",
+                            "prose": "alle Funktionen des automatisierten Datenbearbeitungssystems zur Verfügung stehen (Verfügbarkeit), Fehlfunktionen gemeldet werden (Zuverlässigkeit) und gespeicherte Personendaten nicht durch Fehlfunktionen des Systems beschädigt werden können (Datenintegrität);"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "art-3.abs-2.lit-f",
+                        "title": "lit. f",
+                        "parts": [
+                          {
+                            "id": "art-3.abs-2.lit-f_smt",
+                            "name": "statement",
+                            "prose": "Betriebssysteme und Anwendungssoftware stets auf dem neusten Sicherheitsstand gehalten und bekannte kritische Lücken geschlossen werden (Systemsicherheit)."
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "art-3.abs-3",
+                    "title": "Abs. 3",
+                    "parts": [
+                      {
+                        "id": "art-3.abs-3_smt",
+                        "name": "statement",
+                        "prose": "Um die Nachvollziehbarkeit zu gewährleisten, müssen der Verantwortliche und der Auftragsbearbeiter geeignete Massnahmen treffen, damit:"
+                      }
+                    ],
+                    "controls": [
+                      {
+                        "id": "art-3.abs-3.lit-a",
+                        "title": "lit. a",
+                        "parts": [
+                          {
+                            "id": "art-3.abs-3.lit-a_smt",
+                            "name": "statement",
+                            "prose": "überprüft werden kann, welche Personendaten zu welcher Zeit und von welcher Person im automatisierten Datenbearbeitungssystem eingegeben oder verändert werden (Eingabekontrolle);"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "art-3.abs-3.lit-b",
+                        "title": "lit. b",
+                        "parts": [
+                          {
+                            "id": "art-3.abs-3.lit-b_smt",
+                            "name": "statement",
+                            "prose": "überprüft werden kann, wem Personendaten mit Hilfe von Einrichtungen zur Datenübertragung bekanntgegeben werden (Bekanntgabekontrolle);"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "art-3.abs-3.lit-c",
+                        "title": "lit. c",
+                        "parts": [
+                          {
+                            "id": "art-3.abs-3.lit-c_smt",
+                            "name": "statement",
+                            "prose": "Verletzungen der Datensicherheit rasch erkannt (Erkennung) und Massnahmen zur Minderung oder Beseitigung der Folgen ergriffen werden können (Beseitigung)."
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "art-4",
+                "title": "Protokollierung",
+                "controls": [
+                  {
+                    "id": "art-4.abs-1",
+                    "title": "Abs. 1",
+                    "parts": [
+                      {
+                        "id": "art-4.abs-1_smt",
+                        "name": "statement",
+                        "prose": "Werden besonders schützenswerte Personendaten in grossem Umfang automatisiert bearbeitet oder wird ein Profiling mit hohem Risiko durchgeführt und können die präventiven Massnahmen den Datenschutz nicht gewährleisten, so müssen der private Verantwortliche und sein privater Auftragsbearbeiter zumindest das Speichern, Verändern, Bekanntgeben, Löschen und Vernichten der Daten sowie das Zugreifen auf die Daten protokollieren. Eine Protokollierung muss insbesondere dann erfolgen, wenn sonst nachträglich nicht festgestellt werden kann, ob die Daten für diejenigen Zwecke bearbeitet wurden, für die sie beschafft oder bekanntgegeben wurden."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "art-4.abs-2",
+                    "title": "Abs. 2",
+                    "parts": [
+                      {
+                        "id": "art-4.abs-2_smt",
+                        "name": "statement",
+                        "prose": "Das verantwortliche Bundesorgan und sein Auftragsbearbeiter protokollieren bei der automatisierten Bearbeitung von besonders schützenswerten Personendaten, bei der Durchführung von Profilings und bei automatisierten Datenbearbeitungen, die in den Anwendungsbereich der Richtlinie (EU) 2016/680 fallen, zumindest das Speichern, Verändern, Bekanntgeben, Löschen und Vernichten der Daten sowie das Zugreifen auf die Daten. Bei den übrigen automatisierten Datenbearbeitungen beurteilen sie vorgängig das Risiko für die Grundrechte der betroffenen Personen. Sie legen gestützt darauf sowie unter Berücksichtigung des Stands der Technik und der Implementierungskosten fest, ob und in welchem Umfang sie die genannten Vorgänge protokollieren. Bei der Risikobeurteilung berücksichtigen sie insbesondere die Art der bearbeiteten Daten sowie den Zweck, die Art, den Umfang und die Umstände der Bearbeitung."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "art-4.abs-2bis",
+                    "title": "Abs. 2bis",
+                    "parts": [
+                      {
+                        "id": "art-4.abs-2bis_smt",
+                        "name": "statement",
+                        "prose": "Die Prüfung der Protokollierung nach Absatz 2 erfolgt schriftlich. Resultat und Inhalt der Prüfung werden dem Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten (EDÖB) auf Anfrage mitgeteilt."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "art-4.abs-3",
+                    "title": "Abs. 3",
+                    "parts": [
+                      {
+                        "id": "art-4.abs-3_smt",
+                        "name": "statement",
+                        "prose": "Bei Personendaten, die allgemein zugänglich sind, sind in den Fällen der Absätze 1 und 2 erster Satz zumindest das Speichern, Verändern, Löschen und Vernichten der Daten zu protokollieren."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "art-4.abs-4",
+                    "title": "Abs. 4",
+                    "parts": [
+                      {
+                        "id": "art-4.abs-4_smt",
+                        "name": "statement",
+                        "prose": "Die Protokollierung muss Aufschluss geben über die Identität der Person, die die Bearbeitung vorgenommen hat, die Art, das Datum und die Uhrzeit der Bearbeitung sowie gegebenenfalls die Identität der Empfängerin oder des Empfängers der Daten."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "art-4.abs-5",
+                    "title": "Abs. 5",
+                    "parts": [
+                      {
+                        "id": "art-4.abs-5_smt",
+                        "name": "statement",
+                        "prose": "Die Protokolle müssen während mindestens einem Jahr getrennt vom System, in welchem die Personendaten bearbeitet werden, aufbewahrt werden. Sie dürfen ausschliesslich den Organen und Personen zugänglich sein, denen die Überprüfung der Anwendung der Datenschutzvorschriften oder die Wahrung oder Wiederherstellung der Vertraulichkeit, Integrität, Verfügbarkeit und Nachvollziehbarkeit der Daten obliegt, und dürfen nur für diesen Zweck verwendet werden."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "art-5",
+                "title": "Bearbeitungsreglement von privaten Personen",
+                "controls": [
+                  {
+                    "id": "art-5.abs-1",
+                    "title": "Abs. 1",
+                    "parts": [
+                      {
+                        "id": "art-5.abs-1_smt",
+                        "name": "statement",
+                        "prose": "Der private Verantwortliche und sein privater Auftragsbearbeiter müssen ein Reglement für automatisierte Bearbeitungen erstellen, wenn sie:"
+                      }
+                    ],
+                    "controls": [
+                      {
+                        "id": "art-5.abs-1.lit-a",
+                        "title": "lit. a",
+                        "parts": [
+                          {
+                            "id": "art-5.abs-1.lit-a_smt",
+                            "name": "statement",
+                            "prose": "besonders schützenswerte Personendaten in grossem Umfang bearbeiten; oder"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "art-5.abs-1.lit-b",
+                        "title": "lit. b",
+                        "parts": [
+                          {
+                            "id": "art-5.abs-1.lit-b_smt",
+                            "name": "statement",
+                            "prose": "ein Profiling mit hohem Risiko durchführen."
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "art-5.abs-2",
+                    "title": "Abs. 2",
+                    "parts": [
+                      {
+                        "id": "art-5.abs-2_smt",
+                        "name": "statement",
+                        "prose": "Das Reglement muss insbesondere Angaben zur internen Organisation, zum Datenbearbeitungs- und Kontrollverfahren sowie zu den Massnahmen zur Gewährleistung der Datensicherheit enthalten."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "art-5.abs-3",
+                    "title": "Abs. 3",
+                    "parts": [
+                      {
+                        "id": "art-5.abs-3_smt",
+                        "name": "statement",
+                        "prose": "Der private Verantwortliche und sein privater Auftragsbearbeiter müssen das Reglement regelmässig aktualisieren. Wurde eine Datenschutzberaterin oder ein Datenschutzberater ernannt, so muss dieser oder diesem das Reglement zur Verfügung gestellt werden."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "art-6",
+                "title": "Bearbeitungsreglement von Bundesorganen",
+                "controls": [
+                  {
+                    "id": "art-6.abs-1",
+                    "title": "Abs. 1",
+                    "parts": [
+                      {
+                        "id": "art-6.abs-1_smt",
+                        "name": "statement",
+                        "prose": "Das verantwortliche Bundesorgan und sein Auftragsbearbeiter erstellen ein Bearbeitungsreglement für automatisierte Bearbeitungen, wenn sie:"
+                      }
+                    ],
+                    "controls": [
+                      {
+                        "id": "art-6.abs-1.lit-a",
+                        "title": "lit. a",
+                        "parts": [
+                          {
+                            "id": "art-6.abs-1.lit-a_smt",
+                            "name": "statement",
+                            "prose": "besonders schützenswerte Personendaten bearbeiten;"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "art-6.abs-1.lit-b",
+                        "title": "lit. b",
+                        "parts": [
+                          {
+                            "id": "art-6.abs-1.lit-b_smt",
+                            "name": "statement",
+                            "prose": "ein Profiling durchführen;"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "art-6.abs-1.lit-c",
+                        "title": "lit. c",
+                        "parts": [
+                          {
+                            "id": "art-6.abs-1.lit-c_smt",
+                            "name": "statement",
+                            "prose": "nach Artikel 34 Absatz 2 Buchstabe c DSG Personendaten bearbeiten;"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "art-6.abs-1.lit-d",
+                        "title": "lit. d",
+                        "parts": [
+                          {
+                            "id": "art-6.abs-1.lit-d_smt",
+                            "name": "statement",
+                            "prose": "Kantonen, ausländischen Behörden, internationalen Organisationen oder privaten Personen Personendaten zugänglich machen;"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "art-6.abs-1.lit-e",
+                        "title": "lit. e",
+                        "parts": [
+                          {
+                            "id": "art-6.abs-1.lit-e_smt",
+                            "name": "statement",
+                            "prose": "Datenbestände miteinander verknüpfen; oder"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "art-6.abs-1.lit-f",
+                        "title": "lit. f",
+                        "parts": [
+                          {
+                            "id": "art-6.abs-1.lit-f_smt",
+                            "name": "statement",
+                            "prose": "mit anderen Bundesorganen zusammen ein Informationssystem betreiben oder Datenbestände bewirtschaften."
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "art-6.abs-2",
+                    "title": "Abs. 2",
+                    "parts": [
+                      {
+                        "id": "art-6.abs-2_smt",
+                        "name": "statement",
+                        "prose": "Das Reglement muss insbesondere Angaben zur internen Organisation, zum Datenbearbeitungs- und Kontrollverfahren sowie zu den Massnahmen zur Gewährleistung der Datensicherheit enthalten."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "art-6.abs-3",
+                    "title": "Abs. 3",
+                    "parts": [
+                      {
+                        "id": "art-6.abs-3_smt",
+                        "name": "statement",
+                        "prose": "Das verantwortliche Bundesorgan und sein Auftragsbearbeiter müssen das Reglement regelmässig aktualisieren und der Datenschutzberaterin oder dem Datenschutzberater zur Verfügung stellen."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kap-1.abschn-2",
+            "title": "Bearbeitung durch Auftragsbearbeiter",
+            "controls": [
+              {
+                "id": "art-7",
+                "title": "Art. 7",
+                "controls": [
+                  {
+                    "id": "art-7.abs-1",
+                    "title": "Abs. 1",
+                    "parts": [
+                      {
+                        "id": "art-7.abs-1_smt",
+                        "name": "statement",
+                        "prose": "Die vorgängige Genehmigung des Verantwortlichen, die dem Auftragsbearbeiter erlaubt, die Datenbearbeitung einem Dritten zu übertragen, kann spezifischer oder allgemeiner Art sein."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "art-7.abs-2",
+                    "title": "Abs. 2",
+                    "parts": [
+                      {
+                        "id": "art-7.abs-2_smt",
+                        "name": "statement",
+                        "prose": "Bei einer allgemeinen Genehmigung informiert der Auftragsbearbeiter den Verantwortlichen über jede beabsichtigte Änderung in Bezug auf die Hinzuziehung oder die Ersetzung anderer Dritter. Der Verantwortliche kann Widerspruch gegen diese Änderung erheben."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kap-1.abschn-3",
+            "title": "Bekanntgabe von Personendaten ins Ausland",
+            "controls": [
+              {
+                "id": "art-8",
+                "title": "Beurteilung der Angemessenheit des Datenschutzes eines Staates, eines Gebiets, eines spezifischen Sektors in einem Staat oder eines internationalen Organs",
+                "controls": [
+                  {
+                    "id": "art-8.abs-1",
+                    "title": "Abs. 1",
+                    "parts": [
+                      {
+                        "id": "art-8.abs-1_smt",
+                        "name": "statement",
+                        "prose": "Die Staaten, Gebiete, spezifischen Sektoren in einem Staat und internationalen Organe mit einem angemessenen Datenschutz werden in Anhang 1 aufgeführt."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "art-8.abs-2",
+                    "title": "Abs. 2",
+                    "parts": [
+                      {
+                        "id": "art-8.abs-2_smt",
+                        "name": "statement",
+                        "prose": "Bei der Beurteilung, ob ein Staat, ein Gebiet, ein spezifischer Sektor in einem Staat oder ein internationales Organ einen angemessenen Datenschutz gewährleistet, werden insbesondere die folgenden Kriterien berücksichtigt:"
+                      }
+                    ],
+                    "controls": [
+                      {
+                        "id": "art-8.abs-2.lit-a",
+                        "title": "lit. a",
+                        "parts": [
+                          {
+                            "id": "art-8.abs-2.lit-a_smt",
+                            "name": "statement",
+                            "prose": "die internationalen Verpflichtungen des Staates oder internationalen Organs, insbesondere im Bereich des Datenschutzes;"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "art-8.abs-2.lit-b",
+                        "title": "lit. b",
+                        "parts": [
+                          {
+                            "id": "art-8.abs-2.lit-b_smt",
+                            "name": "statement",
+                            "prose": "die Rechtsstaatlichkeit und die Achtung der Menschenrechte;"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "art-8.abs-2.lit-c",
+                        "title": "lit. c",
+                        "parts": [
+                          {
+                            "id": "art-8.abs-2.lit-c_smt",
+                            "name": "statement",
+                            "prose": "die geltende Gesetzgebung insbesondere zum Datenschutz sowie deren Umsetzung und die einschlägige Rechtsprechung;"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "art-8.abs-2.lit-d",
+                        "title": "lit. d",
+                        "parts": [
+                          {
+                            "id": "art-8.abs-2.lit-d_smt",
+                            "name": "statement",
+                            "prose": "die wirksame Gewährleistung der Rechte der betroffenen Personen und des Rechtsschutzes;"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "art-8.abs-2.lit-e",
+                        "title": "lit. e",
+                        "parts": [
+                          {
+                            "id": "art-8.abs-2.lit-e_smt",
+                            "name": "statement",
+                            "prose": "das wirksame Funktionieren einer oder mehrerer unabhängiger Behörden, die im betreffenden Staat für den Datenschutz zuständig sind oder denen ein internationales Organ untersteht und die über ausreichende Befugnisse und Kompetenzen verfügen."
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "art-8.abs-3",
+                    "title": "Abs. 3",
+                    "parts": [
+                      {
+                        "id": "art-8.abs-3_smt",
+                        "name": "statement",
+                        "prose": "Der EDÖB wird bei jeder Beurteilung konsultiert. Die Einschätzungen von internationalen Organen oder ausländischen Behörden, die für den Datenschutz zuständig sind, können berücksichtigt werden."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "art-8.abs-4",
+                    "title": "Abs. 4",
+                    "parts": [
+                      {
+                        "id": "art-8.abs-4_smt",
+                        "name": "statement",
+                        "prose": "Die Angemessenheit des Datenschutzes wird periodisch neu beurteilt."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "art-8.abs-5",
+                    "title": "Abs. 5",
+                    "parts": [
+                      {
+                        "id": "art-8.abs-5_smt",
+                        "name": "statement",
+                        "prose": "Die Beurteilungen werden veröffentlicht."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "art-8.abs-6",
+                    "title": "Abs. 6",
+                    "parts": [
+                      {
+                        "id": "art-8.abs-6_smt",
+                        "name": "statement",
+                        "prose": "Wenn die Beurteilung nach Absatz 4 oder andere Informationen zeigen, dass kein angemessener Datenschutz mehr gewährleistet ist, wird Anhang 1 geändert; dies hat keine Auswirkungen auf die bereits erfolgten Datenbekanntgaben."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "art-9",
+                "title": "Datenschutzklauseln und spezifische Garantien",
+                "controls": [
+                  {
+                    "id": "art-9.abs-1",
+                    "title": "Abs. 1",
+                    "parts": [
+                      {
+                        "id": "art-9.abs-1_smt",
+                        "name": "statement",
+                        "prose": "Die Datenschutzklauseln in einem Vertrag nach Artikel 16 Absatz 2 Buchstabe b DSG und die spezifischen Garantien nach Artikel 16 Absatz 2 Buchstabe c DSG müssen mindestens die folgenden Punkte enthalten:"
+                      }
+                    ],
+                    "controls": [
+                      {
+                        "id": "art-9.abs-1.lit-a",
+                        "title": "lit. a",
+                        "parts": [
+                          {
+                            "id": "art-9.abs-1.lit-a_smt",
+                            "name": "statement",
+                            "prose": "die Anwendung der Grundsätze der Rechtmässigkeit, von Treu und Glauben, der Verhältnismässigkeit, der Transparenz, der Zweckbindung und der Richtigkeit;"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "art-9.abs-1.lit-b",
+                        "title": "lit. b",
+                        "parts": [
+                          {
+                            "id": "art-9.abs-1.lit-b_smt",
+                            "name": "statement",
+                            "prose": "die Kategorien der bekanntgegebenen Personendaten sowie der betroffenen Personen;"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "art-9.abs-1.lit-c",
+                        "title": "lit. c",
+                        "parts": [
+                          {
+                            "id": "art-9.abs-1.lit-c_smt",
+                            "name": "statement",
+                            "prose": "die Art und den Zweck der Bekanntgabe von Personendaten;"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "art-9.abs-1.lit-d",
+                        "title": "lit. d",
+                        "parts": [
+                          {
+                            "id": "art-9.abs-1.lit-d_smt",
+                            "name": "statement",
+                            "prose": "gegebenenfalls die Namen der Staaten oder internationalen Organe, in die oder denen Personendaten bekanntgegeben werden, sowie die Anforderungen an die Bekanntgabe;"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "art-9.abs-1.lit-e",
+                        "title": "lit. e",
+                        "parts": [
+                          {
+                            "id": "art-9.abs-1.lit-e_smt",
+                            "name": "statement",
+                            "prose": "die Anforderungen an die Aufbewahrung, die Löschung und die Vernichtung von Personendaten;"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "art-9.abs-1.lit-f",
+                        "title": "lit. f",
+                        "parts": [
+                          {
+                            "id": "art-9.abs-1.lit-f_smt",
+                            "name": "statement",
+                            "prose": "die Empfängerinnen und Empfänger oder die Kategorien der Empfängerinnen und Empfänger;"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "art-9.abs-1.lit-g",
+                        "title": "lit. g",
+                        "parts": [
+                          {
+                            "id": "art-9.abs-1.lit-g_smt",
+                            "name": "statement",
+                            "prose": "die Massnahmen zur Gewährleistung der Datensicherheit;"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "art-9.abs-1.lit-h",
+                        "title": "lit. h",
+                        "parts": [
+                          {
+                            "id": "art-9.abs-1.lit-h_smt",
+                            "name": "statement",
+                            "prose": "die Pflicht, Verletzungen der Datensicherheit zu melden;"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "art-9.abs-1.lit-i",
+                        "title": "lit. i",
+                        "parts": [
+                          {
+                            "id": "art-9.abs-1.lit-i_smt",
+                            "name": "statement",
+                            "prose": "falls die Empfängerinnen und Empfänger Verantwortliche sind: die Pflicht, die betroffenen Personen über die Bearbeitung zu informieren;"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "art-9.abs-1.lit-j",
+                        "title": "lit. j",
+                        "parts": [
+                          {
+                            "id": "art-9.abs-1.lit-j_smt",
+                            "name": "statement",
+                            "prose": "die Rechte der betroffenen Person, insbesondere:"
+                          }
+                        ],
+                        "controls": [
+                          {
+                            "id": "art-9.abs-1.lit-j.ziff-1",
+                            "title": "Ziff. 1",
+                            "parts": [
+                              {
+                                "id": "art-9.abs-1.lit-j.ziff-1_smt",
+                                "name": "statement",
+                                "prose": "das Auskunftsrecht und das Recht auf Datenherausgabe oder -übertragung,"
+                              }
+                            ]
+                          },
+                          {
+                            "id": "art-9.abs-1.lit-j.ziff-2",
+                            "title": "Ziff. 2",
+                            "parts": [
+                              {
+                                "id": "art-9.abs-1.lit-j.ziff-2_smt",
+                                "name": "statement",
+                                "prose": "das Recht, der Datenbekanntgabe zu widersprechen,"
+                              }
+                            ]
+                          },
+                          {
+                            "id": "art-9.abs-1.lit-j.ziff-3",
+                            "title": "Ziff. 3",
+                            "parts": [
+                              {
+                                "id": "art-9.abs-1.lit-j.ziff-3_smt",
+                                "name": "statement",
+                                "prose": "das Recht auf Berichtigung, Löschung oder Vernichtung ihrer Daten,"
+                              }
+                            ]
+                          },
+                          {
+                            "id": "art-9.abs-1.lit-j.ziff-4",
+                            "title": "Ziff. 4",
+                            "parts": [
+                              {
+                                "id": "art-9.abs-1.lit-j.ziff-4_smt",
+                                "name": "statement",
+                                "prose": "das Recht, eine unabhängige Behörde um Rechtsschutz zu ersuchen."
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "art-9.abs-2",
+                    "title": "Abs. 2",
+                    "parts": [
+                      {
+                        "id": "art-9.abs-2_smt",
+                        "name": "statement",
+                        "prose": "Der Verantwortliche und im Fall von Datenschutzklauseln in einem Vertrag der Auftragsbearbeiter müssen angemessene Massnahmen treffen, um sicherzustellen, dass die Empfängerin oder der Empfänger diese Klauseln oder die spezifischen Garantien einhält."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "art-9.abs-3",
+                    "title": "Abs. 3",
+                    "parts": [
+                      {
+                        "id": "art-9.abs-3_smt",
+                        "name": "statement",
+                        "prose": "Wurde der EDÖB über die Datenschutzklauseln in einem Vertrag oder die spezifischen Garantien informiert, so gilt die Informationspflicht für alle weiteren Bekanntgaben als erfüllt, die:"
+                      }
+                    ],
+                    "controls": [
+                      {
+                        "id": "art-9.abs-3.lit-a",
+                        "title": "lit. a",
+                        "parts": [
+                          {
+                            "id": "art-9.abs-3.lit-a_smt",
+                            "name": "statement",
+                            "prose": "unter denselben Datenschutzklauseln oder Garantien erfolgen, sofern die Kategorien der Empfängerinnen und Empfänger, der Zweck der Bearbeitung und die Datenkategorien im Wesentlichen unverändert bleiben; oder"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "art-9.abs-3.lit-b",
+                        "title": "lit. b",
+                        "parts": [
+                          {
+                            "id": "art-9.abs-3.lit-b_smt",
+                            "name": "statement",
+                            "prose": "innerhalb derselben juristischen Person oder Gesellschaft oder zwischen Unternehmen, die zum selben Konzern gehören, stattfinden."
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "art-10",
+                "title": "Standarddatenschutzklauseln",
+                "controls": [
+                  {
+                    "id": "art-10.abs-1",
+                    "title": "Abs. 1",
+                    "parts": [
+                      {
+                        "id": "art-10.abs-1_smt",
+                        "name": "statement",
+                        "prose": "Gibt der Verantwortliche oder der Auftragsbearbeiter Personendaten mittels Standarddatenschutzklauseln nach Artikel 16 Absatz 2 Buchstabe d DSG ins Ausland bekannt, so trifft er angemessene Massnahmen, um sicherzustellen, dass die Empfängerin oder der Empfänger diese beachtet."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "art-10.abs-2",
+                    "title": "Abs. 2",
+                    "parts": [
+                      {
+                        "id": "art-10.abs-2_smt",
+                        "name": "statement",
+                        "prose": "Der EDÖB veröffentlicht eine Liste von Standarddatenschutzklauseln, die er genehmigt, ausgestellt oder anerkannt hat. Er teilt das Ergebnis der Prüfung der Standarddatenschutzklauseln, die ihm unterbreitet werden, innerhalb von 90 Tagen mit."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "art-11",
+                "title": "Verbindliche unternehmensinterne Datenschutzvorschriften",
+                "controls": [
+                  {
+                    "id": "art-11.abs-1",
+                    "title": "Abs. 1",
+                    "parts": [
+                      {
+                        "id": "art-11.abs-1_smt",
+                        "name": "statement",
+                        "prose": "Verbindliche unternehmensinterne Datenschutzvorschriften nach Artikel 16 Absatz 2 Buchstabe e DSG gelten für alle Unternehmen, die zum selben Konzern gehören."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "art-11.abs-2",
+                    "title": "Abs. 2",
+                    "parts": [
+                      {
+                        "id": "art-11.abs-2_smt",
+                        "name": "statement",
+                        "prose": "Sie umfassen mindestens die in Artikel 9 Absatz 1 genannten Punkte sowie die folgenden Angaben:"
+                      }
+                    ],
+                    "controls": [
+                      {
+                        "id": "art-11.abs-2.lit-a",
+                        "title": "lit. a",
+                        "parts": [
+                          {
+                            "id": "art-11.abs-2.lit-a_smt",
+                            "name": "statement",
+                            "prose": "die Organisation und die Kontaktdaten des Konzerns und seiner Unternehmen;"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "art-11.abs-2.lit-b",
+                        "title": "lit. b",
+                        "parts": [
+                          {
+                            "id": "art-11.abs-2.lit-b_smt",
+                            "name": "statement",
+                            "prose": "die innerhalb des Konzerns getroffenen Massnahmen zur Einhaltung der verbindlichen unternehmensinternen Datenschutzvorschriften."
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "art-11.abs-3",
+                    "title": "Abs. 3",
+                    "parts": [
+                      {
+                        "id": "art-11.abs-3_smt",
+                        "name": "statement",
+                        "prose": "Der EDÖB teilt das Ergebnis der Prüfung der verbindlichen unternehmensinternen Datenschutzvorschriften, die ihm unterbreitet werden, innerhalb von 90 Tagen mit."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "art-12",
+                "title": "Verhaltenskodizes und Zertifizierungen",
+                "controls": [
+                  {
+                    "id": "art-12.abs-1",
+                    "title": "Abs. 1",
+                    "parts": [
+                      {
+                        "id": "art-12.abs-1_smt",
+                        "name": "statement",
+                        "prose": "Personendaten dürfen ins Ausland bekanntgegeben werden, wenn ein Verhaltenskodex oder eine Zertifizierung einen geeigneten Datenschutz gewährleistet."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "art-12.abs-2",
+                    "title": "Abs. 2",
+                    "parts": [
+                      {
+                        "id": "art-12.abs-2_smt",
+                        "name": "statement",
+                        "prose": "Der Verhaltenskodex muss vorgängig dem EDÖB zur Genehmigung unterbreitet werden."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "art-12.abs-3",
+                    "title": "Abs. 3",
+                    "parts": [
+                      {
+                        "id": "art-12.abs-3_smt",
+                        "name": "statement",
+                        "prose": "Der Verhaltenskodex oder die Zertifizierung muss mit einer verbindlichen und durchsetzbaren Verpflichtung des Verantwortlichen oder des Auftragsbearbeiters im Drittstaat verbunden werden, die darin enthaltenen Massnahmen anzuwenden."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kap-2",
+        "title": "Pflichten des Verantwortlichen",
+        "controls": [
+          {
+            "id": "art-13",
+            "title": "Modalitäten der Informationspflicht",
+            "parts": [
+              {
+                "id": "art-13_smt",
+                "name": "statement",
+                "prose": "Der Verantwortliche muss der betroffenen Person die Information über die Beschaffung von Personendaten in präziser, transparenter, verständlicher und leicht zugänglicher Form mitteilen."
+              }
+            ]
+          },
+          {
+            "id": "art-14",
+            "title": "Aufbewahrung der Datenschutz-Folgenabschätzung",
+            "parts": [
+              {
+                "id": "art-14_smt",
+                "name": "statement",
+                "prose": "Der Verantwortliche muss die Datenschutz-Folgenabschätzung nach Beendigung der Datenbearbeitung mindestens zwei Jahren aufbewahren."
+              }
+            ]
+          },
+          {
+            "id": "art-15",
+            "title": "Meldung von Verletzungen der Datensicherheit",
+            "controls": [
+              {
+                "id": "art-15.abs-1",
+                "title": "Abs. 1",
+                "parts": [
+                  {
+                    "id": "art-15.abs-1_smt",
+                    "name": "statement",
+                    "prose": "Die Meldung einer Verletzung der Datensicherheit an den EDÖB muss folgende Angaben enthalten:"
+                  }
+                ],
+                "controls": [
+                  {
+                    "id": "art-15.abs-1.lit-a",
+                    "title": "lit. a",
+                    "parts": [
+                      {
+                        "id": "art-15.abs-1.lit-a_smt",
+                        "name": "statement",
+                        "prose": "die Art der Verletzung;"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "art-15.abs-1.lit-b",
+                    "title": "lit. b",
+                    "parts": [
+                      {
+                        "id": "art-15.abs-1.lit-b_smt",
+                        "name": "statement",
+                        "prose": "soweit möglich den Zeitpunkt und die Dauer;"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "art-15.abs-1.lit-c",
+                    "title": "lit. c",
+                    "parts": [
+                      {
+                        "id": "art-15.abs-1.lit-c_smt",
+                        "name": "statement",
+                        "prose": "soweit möglich die Kategorien und die ungefähre Anzahl der betroffenen Personendaten;"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "art-15.abs-1.lit-d",
+                    "title": "lit. d",
+                    "parts": [
+                      {
+                        "id": "art-15.abs-1.lit-d_smt",
+                        "name": "statement",
+                        "prose": "soweit möglich die Kategorien und die ungefähre Anzahl der betroffenen Personen;"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "art-15.abs-1.lit-e",
+                    "title": "lit. e",
+                    "parts": [
+                      {
+                        "id": "art-15.abs-1.lit-e_smt",
+                        "name": "statement",
+                        "prose": "die Folgen, einschliesslich der allfälligen Risiken, für die betroffenen Personen;"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "art-15.abs-1.lit-f",
+                    "title": "lit. f",
+                    "parts": [
+                      {
+                        "id": "art-15.abs-1.lit-f_smt",
+                        "name": "statement",
+                        "prose": "welche Massnahmen getroffen wurden oder vorgesehen sind, um den Mangel zu beheben und die Folgen, einschliesslich der allfälligen Risiken, zu mindern;"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "art-15.abs-1.lit-g",
+                    "title": "lit. g",
+                    "parts": [
+                      {
+                        "id": "art-15.abs-1.lit-g_smt",
+                        "name": "statement",
+                        "prose": "den Namen und die Kontaktdaten einer Ansprechperson."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "art-15.abs-2",
+                "title": "Abs. 2",
+                "parts": [
+                  {
+                    "id": "art-15.abs-2_smt",
+                    "name": "statement",
+                    "prose": "Ist es dem Verantwortlichen nicht möglich, alle Angaben gleichzeitig zu melden, so liefert er die fehlenden Angaben so rasch als möglich nach."
+                  }
+                ]
+              },
+              {
+                "id": "art-15.abs-3",
+                "title": "Abs. 3",
+                "parts": [
+                  {
+                    "id": "art-15.abs-3_smt",
+                    "name": "statement",
+                    "prose": "Ist der Verantwortliche verpflichtet, die betroffene Person zu informieren, so teilt er ihr in einfacher und verständlicher Sprache mindestens die Angaben nach Absatz 1 Buchstaben a und e–g mit."
+                  }
+                ]
+              },
+              {
+                "id": "art-15.abs-4",
+                "title": "Abs. 4",
+                "parts": [
+                  {
+                    "id": "art-15.abs-4_smt",
+                    "name": "statement",
+                    "prose": "Der Verantwortliche muss die Verletzungen dokumentieren. Die Dokumentation muss die mit den Vorfällen zusammenhängenden Tatsachen, deren Auswirkungen und die ergriffenen Massnahmen enthalten. Sie ist ab dem Zeitpunkt der Meldung nach Absatz 1 mindestens zwei Jahre aufzubewahren."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kap-3",
+        "title": "Rechte der betroffenen Person",
+        "groups": [
+          {
+            "id": "kap-3.abschn-1",
+            "title": "Auskunftsrecht",
+            "controls": [
+              {
+                "id": "art-16",
+                "title": "Modalitäten",
+                "controls": [
+                  {
+                    "id": "art-16.abs-1",
+                    "title": "Abs. 1",
+                    "parts": [
+                      {
+                        "id": "art-16.abs-1_smt",
+                        "name": "statement",
+                        "prose": "Wer vom Verantwortlichen Auskunft darüber verlangt, ob Personendaten über sie oder ihn bearbeitet werden, muss dies schriftlich tun. Ist der Verantwortliche einverstanden, so kann das Begehren auch mündlich mitgeteilt werden."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "art-16.abs-2",
+                    "title": "Abs. 2",
+                    "parts": [
+                      {
+                        "id": "art-16.abs-2_smt",
+                        "name": "statement",
+                        "prose": "Die Auskunftserteilung erfolgt schriftlich oder in der Form, in der die Daten vorliegen. Im Einvernehmen mit dem Verantwortlichen kann die betroffene Person ihre Daten an Ort und Stelle einsehen. Die Auskunft kann mündlich erteilt werden, wenn die betroffene Person einverstanden ist."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "art-16.abs-3",
+                    "title": "Abs. 3",
+                    "parts": [
+                      {
+                        "id": "art-16.abs-3_smt",
+                        "name": "statement",
+                        "prose": "Das Auskunftsbegehren und die Auskunftserteilung können auf elektronischem Weg erfolgen."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "art-16.abs-4",
+                    "title": "Abs. 4",
+                    "parts": [
+                      {
+                        "id": "art-16.abs-4_smt",
+                        "name": "statement",
+                        "prose": "Die Auskunft muss der betroffenen Person in einer verständlichen Form erteilt werden."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "art-16.abs-5",
+                    "title": "Abs. 5",
+                    "parts": [
+                      {
+                        "id": "art-16.abs-5_smt",
+                        "name": "statement",
+                        "prose": "Der Verantwortliche muss angemessene Massnahmen treffen, um die betroffene Person zu identifizieren. Diese ist zur Mitwirkung verpflichtet."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "art-17",
+                "title": "Zuständigkeit",
+                "controls": [
+                  {
+                    "id": "art-17.abs-1",
+                    "title": "Abs. 1",
+                    "parts": [
+                      {
+                        "id": "art-17.abs-1_smt",
+                        "name": "statement",
+                        "prose": "Bearbeiten mehrere Verantwortliche Personendaten gemeinsam, so kann die betroffene Person ihr Auskunftsrecht bei jedem Verantwortlichen geltend machen."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "art-17.abs-2",
+                    "title": "Abs. 2",
+                    "parts": [
+                      {
+                        "id": "art-17.abs-2_smt",
+                        "name": "statement",
+                        "prose": "Betrifft das Begehren Daten, die von einem Auftragsbearbeiter bearbeitet werden, so unterstützt der Auftragsbearbeiter den Verantwortlichen bei der Erteilung der Auskunft, sofern er das Begehren nicht im Auftrag des Verantwortlichen beantwortet."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "art-18",
+                "title": "Frist",
+                "controls": [
+                  {
+                    "id": "art-18.abs-1",
+                    "title": "Abs. 1",
+                    "parts": [
+                      {
+                        "id": "art-18.abs-1_smt",
+                        "name": "statement",
+                        "prose": "Die Auskunft muss innerhalb von 30 Tagen seit dem Eingang des Begehrens erteilt werden."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "art-18.abs-2",
+                    "title": "Abs. 2",
+                    "parts": [
+                      {
+                        "id": "art-18.abs-2_smt",
+                        "name": "statement",
+                        "prose": "Kann die Auskunft nicht innerhalb von 30 Tagen erteilt werden, so muss der Verantwortliche die betroffene Person darüber informieren und ihr mitteilen, innerhalb welcher Frist die Auskunft erfolgt."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "art-18.abs-3",
+                    "title": "Abs. 3",
+                    "parts": [
+                      {
+                        "id": "art-18.abs-3_smt",
+                        "name": "statement",
+                        "prose": "Verweigert der Verantwortliche die Auskunft, schränkt er sie ein oder schiebt er sie auf, so muss er dies innerhalb derselben Frist mitteilen."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "art-19",
+                "title": "Ausnahme von der Kostenlosigkeit",
+                "controls": [
+                  {
+                    "id": "art-19.abs-1",
+                    "title": "Abs. 1",
+                    "parts": [
+                      {
+                        "id": "art-19.abs-1_smt",
+                        "name": "statement",
+                        "prose": "Ist die Erteilung der Auskunft mit einem unverhältnismässigen Aufwand verbunden, so kann der Verantwortliche von der betroffenen Person verlangen, dass sie sich an den Kosten angemessen beteiligt."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "art-19.abs-2",
+                    "title": "Abs. 2",
+                    "parts": [
+                      {
+                        "id": "art-19.abs-2_smt",
+                        "name": "statement",
+                        "prose": "Die Beteiligung beträgt maximal 300 Franken."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "art-19.abs-3",
+                    "title": "Abs. 3",
+                    "parts": [
+                      {
+                        "id": "art-19.abs-3_smt",
+                        "name": "statement",
+                        "prose": "Der Verantwortliche muss der betroffenen Person die Höhe der Beteiligung vor der Auskunftserteilung mitteilen. Bestätigt die betroffene Person das Gesuch nicht innerhalb von zehn Tagen, so gilt es als ohne Kostenfolge zurückgezogen. Die Frist nach Artikel 18 Absatz 1 beginnt nach Ablauf der zehntägigen Bedenkzeit zu laufen."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kap-3.abschn-2",
+            "title": "Recht auf Datenherausgabe oder -übertragung",
+            "controls": [
+              {
+                "id": "art-20",
+                "title": "Umfang des Anspruchs",
+                "controls": [
+                  {
+                    "id": "art-20.abs-1",
+                    "title": "Abs. 1",
+                    "parts": [
+                      {
+                        "id": "art-20.abs-1_smt",
+                        "name": "statement",
+                        "prose": "Als Personendaten, die die betroffene Person dem Verantwortlichen bekanntgegeben hat, gelten:"
+                      }
+                    ],
+                    "controls": [
+                      {
+                        "id": "art-20.abs-1.lit-a",
+                        "title": "lit. a",
+                        "parts": [
+                          {
+                            "id": "art-20.abs-1.lit-a_smt",
+                            "name": "statement",
+                            "prose": "Daten, die sie diesem wissentlich und willentlich zur Verfügung stellt;"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "art-20.abs-1.lit-b",
+                        "title": "lit. b",
+                        "parts": [
+                          {
+                            "id": "art-20.abs-1.lit-b_smt",
+                            "name": "statement",
+                            "prose": "Daten, die der Verantwortliche über die betroffene Person und ihr Verhalten im Rahmen der Nutzung eines Diensts oder Geräts erhoben hat."
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "art-20.abs-2",
+                    "title": "Abs. 2",
+                    "parts": [
+                      {
+                        "id": "art-20.abs-2_smt",
+                        "name": "statement",
+                        "prose": "Personendaten, die vom Verantwortlichen durch eigene Auswertung der bereitgestellten oder beobachteten Personendaten erzeugt werden, gelten nicht als Personendaten, die die betroffene Person dem Verantwortlichen bekannt gegeben hat."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "art-21",
+                "title": "Technische Anforderungen an die Umsetzung",
+                "controls": [
+                  {
+                    "id": "art-21.abs-1",
+                    "title": "Abs. 1",
+                    "parts": [
+                      {
+                        "id": "art-21.abs-1_smt",
+                        "name": "statement",
+                        "prose": "Als gängiges elektronisches Format gelten Formate, die es ermöglichen, dass die Personendaten mit verhältnismässigem Aufwand übertragen und von der betroffenen Person oder einem anderen Verantwortlichen weiterverwendet werden."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "art-21.abs-2",
+                    "title": "Abs. 2",
+                    "parts": [
+                      {
+                        "id": "art-21.abs-2_smt",
+                        "name": "statement",
+                        "prose": "Das Recht auf Datenherausgabe oder -übertragung begründet für den Verantwortlichen nicht die Pflicht, technisch kompatible Datenbearbeitungssysteme zu übernehmen oder beizubehalten."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "art-21.abs-3",
+                    "title": "Abs. 3",
+                    "parts": [
+                      {
+                        "id": "art-21.abs-3_smt",
+                        "name": "statement",
+                        "prose": "Ein unverhältnismässiger Aufwand für die Übertragung von Personendaten auf einen anderen Verantwortlichen liegt vor, wenn die Übertragung technisch nicht möglich ist."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "art-22",
+                "title": "Frist, Modalitäten und Zuständigkeit",
+                "parts": [
+                  {
+                    "id": "art-22_smt",
+                    "name": "statement",
+                    "prose": "Die Artikel 16 Absätze 1 und 5 sowie 17–19 gelten sinngemäss für das Recht auf Datenherausgabe oder -übertragung."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kap-4",
+        "title": "Besondere Bestimmungen zur Datenbearbeitung durch private Personen",
+        "controls": [
+          {
+            "id": "art-23",
+            "title": "Datenschutzberaterin oder Datenschutzberater",
+            "parts": [
+              {
+                "id": "art-23_smt",
+                "name": "statement",
+                "prose": "Der Verantwortliche muss der Datenschutzberaterin oder dem Datenschutzberater:"
+              }
+            ],
+            "controls": [
+              {
+                "id": "art-23.lit-a",
+                "title": "lit. a",
+                "parts": [
+                  {
+                    "id": "art-23.lit-a_smt",
+                    "name": "statement",
+                    "prose": "die notwendigen Ressourcen zur Verfügung stellen;"
+                  }
+                ]
+              },
+              {
+                "id": "art-23.lit-b",
+                "title": "lit. b",
+                "parts": [
+                  {
+                    "id": "art-23.lit-b_smt",
+                    "name": "statement",
+                    "prose": "Zugang zu allen Auskünften, Unterlagen, Verzeichnissen der Bearbeitungstätigkeiten und Personendaten gewähren, die die Beraterin oder der Berater zur Erfüllung ihrer oder seiner Aufgaben benötigt;"
+                  }
+                ]
+              },
+              {
+                "id": "art-23.lit-c",
+                "title": "lit. c",
+                "parts": [
+                  {
+                    "id": "art-23.lit-c_smt",
+                    "name": "statement",
+                    "prose": "das Recht einräumen, in wichtigen Fällen das oberste Leitungs- oder Verwaltungsorgan zu informieren."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "art-24",
+            "title": "Ausnahme von der Pflicht zur Führung eines Verzeichnisses der Bearbeitungstätigkeiten",
+            "parts": [
+              {
+                "id": "art-24_smt",
+                "name": "statement",
+                "prose": "Unternehmen und andere privatrechtliche Organisationen, die am 1. Januar eines Jahres weniger als 250 Mitarbeiterinnen und Mitarbeiter beschäftigen, sowie natürliche Personen sind von der Pflicht befreit, ein Verzeichnis der Bearbeitungstätigkeiten zu führen, ausser eine der folgenden Voraussetzungen ist erfüllt:"
+              }
+            ],
+            "controls": [
+              {
+                "id": "art-24.lit-a",
+                "title": "lit. a",
+                "parts": [
+                  {
+                    "id": "art-24.lit-a_smt",
+                    "name": "statement",
+                    "prose": "Es werden besonders schützenswerte Personendaten in grossem Umfang bearbeitet."
+                  }
+                ]
+              },
+              {
+                "id": "art-24.lit-b",
+                "title": "lit. b",
+                "parts": [
+                  {
+                    "id": "art-24.lit-b_smt",
+                    "name": "statement",
+                    "prose": "Es wird ein Profiling mit hohem Risiko durchgeführt."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kap-5",
+        "title": "Besondere Bestimmungen zur Datenbearbeitung durch Bundesorgane",
+        "groups": [
+          {
+            "id": "kap-5.abschn-1",
+            "title": "Datenschutzberaterin oder -berater",
+            "controls": [
+              {
+                "id": "art-25",
+                "title": "Ernennung",
+                "parts": [
+                  {
+                    "id": "art-25_smt",
+                    "name": "statement",
+                    "prose": "Jedes Bundesorgan ernennt eine Datenschutzberaterin oder einen Datenschutzberater. Mehrere Bundesorgane können gemeinsam eine Datenschutzberaterin oder einen Datenschutzberater ernennen."
+                  }
+                ]
+              },
+              {
+                "id": "art-26",
+                "title": "Anforderungen und Aufgaben",
+                "controls": [
+                  {
+                    "id": "art-26.abs-1",
+                    "title": "Abs. 1",
+                    "parts": [
+                      {
+                        "id": "art-26.abs-1_smt",
+                        "name": "statement",
+                        "prose": "Die Datenschutzberaterin oder der Datenschutzberater muss die folgenden Anforderungen erfüllen:"
+                      }
+                    ],
+                    "controls": [
+                      {
+                        "id": "art-26.abs-1.lit-a",
+                        "title": "lit. a",
+                        "parts": [
+                          {
+                            "id": "art-26.abs-1.lit-a_smt",
+                            "name": "statement",
+                            "prose": "Sie oder er verfügt über die erforderlichen Fachkenntnisse."
+                          }
+                        ]
+                      },
+                      {
+                        "id": "art-26.abs-1.lit-b",
+                        "title": "lit. b",
+                        "parts": [
+                          {
+                            "id": "art-26.abs-1.lit-b_smt",
+                            "name": "statement",
+                            "prose": "Sie oder er übt ihre oder seine Funktion gegenüber dem Bundesorgan fachlich unabhängig und weisungsungebunden aus."
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "art-26.abs-2",
+                    "title": "Abs. 2",
+                    "parts": [
+                      {
+                        "id": "art-26.abs-2_smt",
+                        "name": "statement",
+                        "prose": "Sie oder er muss folgende Aufgaben wahrnehmen:"
+                      }
+                    ],
+                    "controls": [
+                      {
+                        "id": "art-26.abs-2.lit-a",
+                        "title": "lit. a",
+                        "parts": [
+                          {
+                            "id": "art-26.abs-2.lit-a_smt",
+                            "name": "statement",
+                            "prose": "Sie oder er wirkt bei der Anwendung der Datenschutzvorschriften mit, indem sie oder er insbesondere:"
+                          }
+                        ],
+                        "controls": [
+                          {
+                            "id": "art-26.abs-2.lit-a.ziff-1",
+                            "title": "Ziff. 1",
+                            "parts": [
+                              {
+                                "id": "art-26.abs-2.lit-a.ziff-1_smt",
+                                "name": "statement",
+                                "prose": "die Bearbeitung von Personendaten prüft und Korrekturmassnahmen empfiehlt, wenn eine Verletzung der Datenschutzvorschriften festgestellt wird,"
+                              }
+                            ]
+                          },
+                          {
+                            "id": "art-26.abs-2.lit-a.ziff-2",
+                            "title": "Ziff. 2",
+                            "parts": [
+                              {
+                                "id": "art-26.abs-2.lit-a.ziff-2_smt",
+                                "name": "statement",
+                                "prose": "den Verantwortlichen bei der Erstellung der Datenschutz-Folgenabschätzung berät und deren Ausführung überprüft."
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "id": "art-26.abs-2.lit-b",
+                        "title": "lit. b",
+                        "parts": [
+                          {
+                            "id": "art-26.abs-2.lit-b_smt",
+                            "name": "statement",
+                            "prose": "Sie oder er dient als Anlaufstelle für die betroffenen Personen."
+                          }
+                        ]
+                      },
+                      {
+                        "id": "art-26.abs-2.lit-c",
+                        "title": "lit. c",
+                        "parts": [
+                          {
+                            "id": "art-26.abs-2.lit-c_smt",
+                            "name": "statement",
+                            "prose": "Sie oder er schult und berät die Mitarbeitenden des Bundesorgans in Fragen des Datenschutzes."
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "art-27",
+                "title": "Pflichten des Bundesorgans",
+                "controls": [
+                  {
+                    "id": "art-27.abs-1",
+                    "title": "Abs. 1",
+                    "parts": [
+                      {
+                        "id": "art-27.abs-1_smt",
+                        "name": "statement",
+                        "prose": "Das Bundesorgan hat gegenüber der Datenschutzberaterin oder dem Datenschutzberater folgende Pflichten:"
+                      }
+                    ],
+                    "controls": [
+                      {
+                        "id": "art-27.abs-1.lit-a",
+                        "title": "lit. a",
+                        "parts": [
+                          {
+                            "id": "art-27.abs-1.lit-a_smt",
+                            "name": "statement",
+                            "prose": "Es gewährt ihr oder ihm Zugang zu allen Auskünften, Unterlagen, Verzeichnissen der Bearbeitungstätigkeiten und Personendaten, die sie oder er zur Erfüllung ihrer oder seiner Aufgaben benötigt."
+                          }
+                        ]
+                      },
+                      {
+                        "id": "art-27.abs-1.lit-b",
+                        "title": "lit. b",
+                        "parts": [
+                          {
+                            "id": "art-27.abs-1.lit-b_smt",
+                            "name": "statement",
+                            "prose": "Es sorgt dafür, dass sie oder er über eine Verletzung der Datensicherheit informiert wird."
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "art-27.abs-2",
+                    "title": "Abs. 2",
+                    "parts": [
+                      {
+                        "id": "art-27.abs-2_smt",
+                        "name": "statement",
+                        "prose": "Es veröffentlicht die Kontaktdaten der Datenschutzberaterin oder des Datenschutzberaters im Internet und teilt diese dem EDÖB mit."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "art-28",
+                "title": "Anlaufstelle des EDÖB",
+                "parts": [
+                  {
+                    "id": "art-28_smt",
+                    "name": "statement",
+                    "prose": "Die Datenschutzberaterin oder der Datenschutzberater dient dem EDÖB als Anlaufstelle für Fragen im Zusammenhang mit der Bearbeitung von Personendaten durch das betreffende Bundesorgan."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kap-5.abschn-2",
+            "title": "Informationspflichten",
+            "controls": [
+              {
+                "id": "art-29",
+                "title": "Informationspflicht bei der Bekanntgabe von Personendaten",
+                "parts": [
+                  {
+                    "id": "art-29_smt",
+                    "name": "statement",
+                    "prose": "Das Bundesorgan informiert die Empfängerin oder den Empfänger über die Aktualität, Zuverlässigkeit und Vollständigkeit der von ihm bekanntgegebenen Personendaten, soweit sich diese Informationen nicht aus den Daten selbst oder aus den Umständen ergeben."
+                  }
+                ]
+              },
+              {
+                "id": "art-30",
+                "title": "Informationspflicht bei der systematischen Beschaffung von Personendaten",
+                "parts": [
+                  {
+                    "id": "art-30_smt",
+                    "name": "statement",
+                    "prose": "Ist die betroffene Person nicht zur Auskunft verpflichtet, so weist das verantwortliche Bundesorgan sie bei einer systematischen Beschaffung von Personendaten darauf hin."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kap-5.abschn-3",
+            "title": "Meldung der Projekte zur automatisierten Bearbeitung von Personendaten an den EDÖB",
+            "controls": [
+              {
+                "id": "art-31",
+                "title": "Art. 31",
+                "controls": [
+                  {
+                    "id": "art-31.abs-1",
+                    "title": "Abs. 1",
+                    "parts": [
+                      {
+                        "id": "art-31.abs-1_smt",
+                        "name": "statement",
+                        "prose": "Das verantwortliche Bundesorgan meldet dem EDÖB die geplanten automatisierten Bearbeitungstätigkeiten im Zeitpunkt des Entscheids zur Projektentwicklung oder der Projektfreigabe."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "art-31.abs-2",
+                    "title": "Abs. 2",
+                    "parts": [
+                      {
+                        "id": "art-31.abs-2_smt",
+                        "name": "statement",
+                        "prose": "Die Meldung muss die Angaben nach Artikel 12 Absatz 2 Buchstaben a–d DSG sowie das voraussichtliche Datum des Beginns der Bearbeitungstätigkeiten enthalten."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "art-31.abs-3",
+                    "title": "Abs. 3",
+                    "parts": [
+                      {
+                        "id": "art-31.abs-3_smt",
+                        "name": "statement",
+                        "prose": "Der EDÖB nimmt diese Meldung in das Register der Bearbeitungstätigkeiten auf."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "art-31.abs-4",
+                    "title": "Abs. 4",
+                    "parts": [
+                      {
+                        "id": "art-31.abs-4_smt",
+                        "name": "statement",
+                        "prose": "Das verantwortliche Bundesorgan aktualisiert die Meldung beim Übergang in den produktiven Betrieb oder bei der Projekteinstellung."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kap-5.abschn-4",
+            "title": "Pilotversuche",
+            "controls": [
+              {
+                "id": "art-32",
+                "title": "Unentbehrlichkeit des Pilotversuchs",
+                "parts": [
+                  {
+                    "id": "art-32_smt",
+                    "name": "statement",
+                    "prose": "Ein Pilotversuch ist unentbehrlich, wenn eine der folgenden Bedingungen erfüllt ist:"
+                  }
+                ],
+                "controls": [
+                  {
+                    "id": "art-32.lit-a",
+                    "title": "lit. a",
+                    "parts": [
+                      {
+                        "id": "art-32.lit-a_smt",
+                        "name": "statement",
+                        "prose": "Die Erfüllung einer Aufgabe erfordert technische Neuerungen, deren Auswirkungen zunächst evaluiert werden müssen."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "art-32.lit-b",
+                    "title": "lit. b",
+                    "parts": [
+                      {
+                        "id": "art-32.lit-b_smt",
+                        "name": "statement",
+                        "prose": "Die Erfüllung einer Aufgabe erfordert bedeutende organisatorische oder technische Massnahmen, deren Wirksamkeit zunächst geprüft werden muss, insbesondere bei der Zusammenarbeit zwischen Organen des Bundes und der Kantone."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "art-32.lit-c",
+                    "title": "lit. c",
+                    "parts": [
+                      {
+                        "id": "art-32.lit-c_smt",
+                        "name": "statement",
+                        "prose": "Die Erfüllung einer Aufgabe erfordert, dass die Personendaten im Abrufverfahren zugänglich sind."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "art-33",
+                "title": "Verfahren bei der Bewilligung des Pilotversuchs",
+                "controls": [
+                  {
+                    "id": "art-33.abs-1",
+                    "title": "Abs. 1",
+                    "parts": [
+                      {
+                        "id": "art-33.abs-1_smt",
+                        "name": "statement",
+                        "prose": "Vor der Konsultation der interessierten Verwaltungseinheiten legt das für den Pilotversuch zuständige Bundesorgan dar, wie die Einhaltung der Voraussetzungen nach Artikel 35 DSG erfüllt werden soll, und lädt den EDÖB zur Stellungnahme ein."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "art-33.abs-2",
+                    "title": "Abs. 2",
+                    "parts": [
+                      {
+                        "id": "art-33.abs-2_smt",
+                        "name": "statement",
+                        "prose": "Der EDÖB nimmt zur Frage Stellung, ob die Bewilligungsvoraussetzungen nach Artikel 35 DSG erfüllt sind. Das Bundesorgan stellt ihm alle dazu notwendigen Unterlagen zur Verfügung, insbesondere:"
+                      }
+                    ],
+                    "controls": [
+                      {
+                        "id": "art-33.abs-2.lit-a",
+                        "title": "lit. a",
+                        "parts": [
+                          {
+                            "id": "art-33.abs-2.lit-a_smt",
+                            "name": "statement",
+                            "prose": "eine allgemeine Beschreibung des Pilotversuchs;"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "art-33.abs-2.lit-b",
+                        "title": "lit. b",
+                        "parts": [
+                          {
+                            "id": "art-33.abs-2.lit-b_smt",
+                            "name": "statement",
+                            "prose": "einen Bericht, der nachweist, dass die Erfüllung der gesetzlich vorgesehenen Aufgaben eine Bearbeitung nach Artikel 34 Absatz 2 DSG erfordert und dass eine Testphase vor dem Inkrafttreten des Gesetzes im formellen Sinn unentbehrlich ist;"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "art-33.abs-2.lit-c",
+                        "title": "lit. c",
+                        "parts": [
+                          {
+                            "id": "art-33.abs-2.lit-c_smt",
+                            "name": "statement",
+                            "prose": "eine Beschreibung der internen Organisation sowie der Datenbearbeitungs- und Kontrollverfahren;"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "art-33.abs-2.lit-d",
+                        "title": "lit. d",
+                        "parts": [
+                          {
+                            "id": "art-33.abs-2.lit-d_smt",
+                            "name": "statement",
+                            "prose": "eine Beschreibung der Sicherheits- und Datenschutzmassnahmen;"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "art-33.abs-2.lit-e",
+                        "title": "lit. e",
+                        "parts": [
+                          {
+                            "id": "art-33.abs-2.lit-e_smt",
+                            "name": "statement",
+                            "prose": "den Entwurf einer Verordnung, welche die Einzelheiten der Bearbeitung regelt, oder das Konzept einer Verordnung;"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "art-33.abs-2.lit-f",
+                        "title": "lit. f",
+                        "parts": [
+                          {
+                            "id": "art-33.abs-2.lit-f_smt",
+                            "name": "statement",
+                            "prose": "die Planung der verschiedenen Phasen des Pilotversuchs."
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "art-33.abs-3",
+                    "title": "Abs. 3",
+                    "parts": [
+                      {
+                        "id": "art-33.abs-3_smt",
+                        "name": "statement",
+                        "prose": "Der EDÖB kann weitere Dokumente anfordern und zusätzliche Abklärungen vornehmen."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "art-33.abs-4",
+                    "title": "Abs. 4",
+                    "parts": [
+                      {
+                        "id": "art-33.abs-4_smt",
+                        "name": "statement",
+                        "prose": "Das Bundesorgan informiert den EDÖB über jede wichtige Änderung, welche die Einhaltung der Voraussetzungen nach Artikel 35 DSG betrifft. Der EDÖB nimmt, falls erforderlich, erneut Stellung."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "art-33.abs-5",
+                    "title": "Abs. 5",
+                    "parts": [
+                      {
+                        "id": "art-33.abs-5_smt",
+                        "name": "statement",
+                        "prose": "Die Stellungnahme des EDÖB ist dem Antrag an den Bundesrat beizufügen."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "art-33.abs-6",
+                    "title": "Abs. 6",
+                    "parts": [
+                      {
+                        "id": "art-33.abs-6_smt",
+                        "name": "statement",
+                        "prose": "Die automatisierte Datenbearbeitung wird in einer Verordnung geregelt."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "art-34",
+                "title": "Evaluationsbericht",
+                "controls": [
+                  {
+                    "id": "art-34.abs-1",
+                    "title": "Abs. 1",
+                    "parts": [
+                      {
+                        "id": "art-34.abs-1_smt",
+                        "name": "statement",
+                        "prose": "Das zuständige Bundesorgan unterbreitet dem EDÖB den Entwurf des Evaluationsberichts an den Bundesrat zur Stellungnahme."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "art-34.abs-2",
+                    "title": "Abs. 2",
+                    "parts": [
+                      {
+                        "id": "art-34.abs-2_smt",
+                        "name": "statement",
+                        "prose": "Es unterbreitet dem Bundesrat den Evaluationsbericht mit der Stellungnahme des EDÖB."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kap-5.abschn-5",
+            "title": "Datenbearbeitung für nicht personenbezogene Zwecke",
+            "controls": [
+              {
+                "id": "art-35",
+                "title": "Art. 35",
+                "parts": [
+                  {
+                    "id": "art-35_smt",
+                    "name": "statement",
+                    "prose": "Werden Personendaten zu nicht personenbezogenen Zwecken, insbesondere der Forschung, der Planung und der Statistik, und gleichzeitig zu einem anderen Zweck bearbeitet, so sind die Ausnahmen nach Artikel 39 Absatz 2 DSG nur für die Bearbeitung zu den nicht personenbezogenen Zwecken anwendbar."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kap-6",
+        "title": "Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter",
+        "controls": [
+          {
+            "id": "art-36",
+            "title": "Sitz und ständiges Sekretariat",
+            "controls": [
+              {
+                "id": "art-36.abs-1",
+                "title": "Abs. 1",
+                "parts": [
+                  {
+                    "id": "art-36.abs-1_smt",
+                    "name": "statement",
+                    "prose": "Der Sitz des EDÖB befindet sich in Bern."
+                  }
+                ]
+              },
+              {
+                "id": "art-36.abs-2",
+                "title": "Abs. 2",
+                "parts": [
+                  {
+                    "id": "art-36.abs-2_smt",
+                    "name": "statement",
+                    "prose": "Auf die Arbeitsverhältnisse der Angestellten des ständigen Sekretariats des EDÖB ist die Bundespersonalgesetzgebung anwendbar. Die Angestellten sind im Rahmen des Vorsorgewerks Bund bei der Pensionskasse des Bundes versichert."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "art-37",
+            "title": "Kommunikationsweg",
+            "controls": [
+              {
+                "id": "art-37.abs-1",
+                "title": "Abs. 1",
+                "parts": [
+                  {
+                    "id": "art-37.abs-1_smt",
+                    "name": "statement",
+                    "prose": "Der EDÖB kommuniziert mit dem Bundesrat über die Bundeskanzlerin oder den Bundeskanzler. Diese oder dieser leitet die Vorschläge, Stellungnahmen und Berichte unverändert an den Bundesrat weiter."
+                  }
+                ]
+              },
+              {
+                "id": "art-37.abs-2",
+                "title": "Abs. 2",
+                "parts": [
+                  {
+                    "id": "art-37.abs-2_smt",
+                    "name": "statement",
+                    "prose": "Der EDÖB reicht Berichte zuhanden der Bundesversammlung über die Parlamentsdienste ein."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "art-37a",
+            "title": "Abschluss und Änderung von Absichtserklärungen",
+            "parts": [
+              {
+                "id": "art-37a_smt",
+                "name": "statement",
+                "prose": "Der EDÖB erstattet dem Bundesrat jährlich Bericht über die von ihm abgeschlossenen und geänderten Absichtserklärungen über seine Zusammenarbeit mit ausländischen Datenschutzbehörden."
+              }
+            ]
+          },
+          {
+            "id": "art-38",
+            "title": "Mitteilung von Entscheiden, Richtlinien und Projekten",
+            "controls": [
+              {
+                "id": "art-38.abs-1",
+                "title": "Abs. 1",
+                "parts": [
+                  {
+                    "id": "art-38.abs-1_smt",
+                    "name": "statement",
+                    "prose": "Die Departemente und die Bundeskanzlei teilen dem EDÖB im Bereich des Datenschutzes ihre Entscheide in anonymisierter Form sowie ihre Richtlinien mit."
+                  }
+                ]
+              },
+              {
+                "id": "art-38.abs-2",
+                "title": "Abs. 2",
+                "parts": [
+                  {
+                    "id": "art-38.abs-2_smt",
+                    "name": "statement",
+                    "prose": "Die Bundesorgane legen dem EDÖB alle Rechtsetzungsentwürfe vor, welche die Bearbeitung von Personendaten, den Datenschutz sowie den Zugang zu amtlichen Dokumenten betreffen."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "art-39",
+            "title": "Bearbeitung von Personendaten",
+            "parts": [
+              {
+                "id": "art-39_smt",
+                "name": "statement",
+                "prose": "Der EDÖB kann Personendaten, einschliesslich besonders schützenswerter Personendaten, insbesondere zu folgenden Zwecken bearbeiten:"
+              }
+            ],
+            "controls": [
+              {
+                "id": "art-39.lit-a",
+                "title": "lit. a",
+                "parts": [
+                  {
+                    "id": "art-39.lit-a_smt",
+                    "name": "statement",
+                    "prose": "zur Ausübung seiner Aufsichtstätigkeiten;"
+                  }
+                ]
+              },
+              {
+                "id": "art-39.lit-b",
+                "title": "lit. b",
+                "parts": [
+                  {
+                    "id": "art-39.lit-b_smt",
+                    "name": "statement",
+                    "prose": "zur Ausübung seiner Beratungstätigkeiten;"
+                  }
+                ]
+              },
+              {
+                "id": "art-39.lit-c",
+                "title": "lit. c",
+                "parts": [
+                  {
+                    "id": "art-39.lit-c_smt",
+                    "name": "statement",
+                    "prose": "zur Zusammenarbeit mit Bundesbehörden, kantonalen und ausländischen Behörden;"
+                  }
+                ]
+              },
+              {
+                "id": "art-39.lit-d",
+                "title": "lit. d",
+                "parts": [
+                  {
+                    "id": "art-39.lit-d_smt",
+                    "name": "statement",
+                    "prose": "zur Aufgabenerfüllung im Rahmen der Strafbestimmungen nach dem DSG;"
+                  }
+                ]
+              },
+              {
+                "id": "art-39.lit-e",
+                "title": "lit. e",
+                "parts": [
+                  {
+                    "id": "art-39.lit-e_smt",
+                    "name": "statement",
+                    "prose": "zur Durchführung von Schlichtungsverfahren und zum Erlass von Empfehlungen nach dem Öffentlichkeitsgesetz vom 17. Dezember 2004 (BGÖ);"
+                  }
+                ]
+              },
+              {
+                "id": "art-39.lit-f",
+                "title": "lit. f",
+                "parts": [
+                  {
+                    "id": "art-39.lit-f_smt",
+                    "name": "statement",
+                    "prose": "zur Durchführung von Evaluationen nach dem BGÖ;"
+                  }
+                ]
+              },
+              {
+                "id": "art-39.lit-g",
+                "title": "lit. g",
+                "parts": [
+                  {
+                    "id": "art-39.lit-g_smt",
+                    "name": "statement",
+                    "prose": "zur Durchführung von Verfahren für den Zugang zu amtlichen Dokumenten nach dem BGÖ;"
+                  }
+                ]
+              },
+              {
+                "id": "art-39.lit-h",
+                "title": "lit. h",
+                "parts": [
+                  {
+                    "id": "art-39.lit-h_smt",
+                    "name": "statement",
+                    "prose": "zur Information der parlamentarischen Aufsicht;"
+                  }
+                ]
+              },
+              {
+                "id": "art-39.lit-i",
+                "title": "lit. i",
+                "parts": [
+                  {
+                    "id": "art-39.lit-i_smt",
+                    "name": "statement",
+                    "prose": "zur Information der Öffentlichkeit;"
+                  }
+                ]
+              },
+              {
+                "id": "art-39.lit-j",
+                "title": "lit. j",
+                "parts": [
+                  {
+                    "id": "art-39.lit-j_smt",
+                    "name": "statement",
+                    "prose": "zur Ausübung seiner Schulungstätigkeiten."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "art-40",
+            "title": "Selbstkontrolle",
+            "parts": [
+              {
+                "id": "art-40_smt",
+                "name": "statement",
+                "prose": "Der EDÖB erstellt ein Bearbeitungsreglement für sämtliche automatisierten Bearbeitungen; Artikel 6 Absatz 1 ist nicht anwendbar."
+              }
+            ]
+          },
+          {
+            "id": "art-41",
+            "title": "Zusammenarbeit mit dem Bundesamt für Cybersicherheit",
+            "controls": [
+              {
+                "id": "art-41.abs-1",
+                "title": "Abs. 1",
+                "props": [
+                  {
+                    "name": "status",
+                    "value": "withdrawn"
+                  }
+                ]
+              },
+              {
+                "id": "art-41.abs-2",
+                "title": "Abs. 2",
+                "parts": [
+                  {
+                    "id": "art-41.abs-2_smt",
+                    "name": "statement",
+                    "prose": "Der EDÖB lädt das Bundesamt für Cybersicherheit zur Stellungnahme ein, bevor er anordnet, dass das Bundesorgan die Vorkehren nach Artikel 8 DSG trifft."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "art-42",
+            "title": "Register der Bearbeitungstätigkeiten der Bundesorgane",
+            "controls": [
+              {
+                "id": "art-42.abs-1",
+                "title": "Abs. 1",
+                "parts": [
+                  {
+                    "id": "art-42.abs-1_smt",
+                    "name": "statement",
+                    "prose": "Das Register der Bearbeitungstätigkeiten der Bundesorgane enthält die von den Bundesorganen gemachten Angaben nach Artikel 12 Absatz 2 DSG sowie nach Artikel 31 Absatz 2 dieser Verordnung."
+                  }
+                ]
+              },
+              {
+                "id": "art-42.abs-2",
+                "title": "Abs. 2",
+                "parts": [
+                  {
+                    "id": "art-42.abs-2_smt",
+                    "name": "statement",
+                    "prose": "Es ist im Internet zu veröffentlichen. Nicht veröffentlicht werden die Registereinträge über geplante automatisierte Bearbeitungstätigkeiten nach Artikel 31."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "art-43",
+            "title": "Verhaltenskodizes",
+            "parts": [
+              {
+                "id": "art-43_smt",
+                "name": "statement",
+                "prose": "Wird dem EDÖB ein Verhaltenskodex vorgelegt, so teilt dieser in seiner Stellungnahme mit, ob der Verhaltenskodex die Voraussetzungen nach Artikel 22 Absatz 5 Buchstaben a und b DSG erfüllt."
+              }
+            ]
+          },
+          {
+            "id": "art-44",
+            "title": "Gebühren",
+            "controls": [
+              {
+                "id": "art-44.abs-1",
+                "title": "Abs. 1",
+                "parts": [
+                  {
+                    "id": "art-44.abs-1_smt",
+                    "name": "statement",
+                    "prose": "Die vom EDÖB in Rechnung gestellten Gebühren bemessen sich nach dem Zeitaufwand."
+                  }
+                ]
+              },
+              {
+                "id": "art-44.abs-2",
+                "title": "Abs. 2",
+                "parts": [
+                  {
+                    "id": "art-44.abs-2_smt",
+                    "name": "statement",
+                    "prose": "Es gilt ein Stundenansatz von 150 bis 250 Franken, je nach Funktion des ausführenden Personals."
+                  }
+                ]
+              },
+              {
+                "id": "art-44.abs-3",
+                "title": "Abs. 3",
+                "parts": [
+                  {
+                    "id": "art-44.abs-3_smt",
+                    "name": "statement",
+                    "prose": "Bei Dienstleistungen von aussergewöhnlichem Umfang, besonderer Schwierigkeit oder Dringlichkeit können Zuschläge bis zu 50 Prozent der Gebühr nach Absatz 2 erhoben werden."
+                  }
+                ]
+              },
+              {
+                "id": "art-44.abs-4",
+                "title": "Abs. 4",
+                "parts": [
+                  {
+                    "id": "art-44.abs-4_smt",
+                    "name": "statement",
+                    "prose": "Kann die Dienstleistung des EDÖB von der gebührenpflichtigen Person zu kommerziellen Zwecken weiterverwendet werden, so können Zuschläge bis zu 100 Prozent der Gebühr nach Absatz 2 erhoben werden."
+                  }
+                ]
+              },
+              {
+                "id": "art-44.abs-5",
+                "title": "Abs. 5",
+                "parts": [
+                  {
+                    "id": "art-44.abs-5_smt",
+                    "name": "statement",
+                    "prose": "Im Übrigen gilt die Allgemeine Gebührenverordnung vom 8. September 2004."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kap-7",
+        "title": "Schlussbestimmungen",
+        "controls": [
+          {
+            "id": "art-45",
+            "title": "Aufhebung und Änderung anderer Erlasse",
+            "parts": [
+              {
+                "id": "art-45_smt",
+                "name": "statement",
+                "prose": "Die Aufhebung und die Änderung anderer Erlasse werden in Anhang 2 geregelt."
+              }
+            ]
+          },
+          {
+            "id": "art-46",
+            "title": "Übergangsbestimmungen",
+            "controls": [
+              {
+                "id": "art-46.abs-1",
+                "title": "Abs. 1",
+                "parts": [
+                  {
+                    "id": "art-46.abs-1_smt",
+                    "name": "statement",
+                    "prose": "Bei automatisierten Bearbeitungen von Personendaten, die vor Inkrafttreten der Änderung vom 29. Oktober 2025 geplant oder begonnen wurden, muss die Prüfung der Protokollierung nach Artikel 4 Absatz 2 bis am 31. Dezember 2026 vorgenommen werden. Erweist sich eine Protokollierung als nötig, so muss diese bis am 31. Dezember 2029 implementiert werden. Ausgenommen sind die automatisierte Bearbeitung von besonders schützenswerten Personendaten, die Durchführung von Profilings und automatisierte Datenbearbeitungen, die in den Anwendungsbereich der Richtlinie (EU) 2016/680 fallen."
+                  }
+                ]
+              },
+              {
+                "id": "art-46.abs-2",
+                "title": "Abs. 2",
+                "parts": [
+                  {
+                    "id": "art-46.abs-2_smt",
+                    "name": "statement",
+                    "prose": "Artikel 8 Absatz 5 gilt nicht für Beurteilungen, die vor dem Inkrafttreten dieser Verordnung durchgeführt wurden."
+                  }
+                ]
+              },
+              {
+                "id": "art-46.abs-3",
+                "title": "Abs. 3",
+                "parts": [
+                  {
+                    "id": "art-46.abs-3_smt",
+                    "name": "statement",
+                    "prose": "Artikel 31 gilt nicht für geplante automatisierte Bearbeitungstätigkeiten, bei welchen im Zeitpunkt des Inkrafttretens dieser Verordnung die Projektfreigabe oder der Entscheid zur Projektentwicklung bereits erfolgt ist."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "art-47",
+            "title": "Inkrafttreten",
+            "parts": [
+              {
+                "id": "art-47_smt",
+                "name": "statement",
+                "prose": "Diese Verordnung tritt am 1. September 2023 in Kraft."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "back-matter": {
+      "resources": [
+        {
+          "uuid": "7f8a2f31-6677-5c25-b570-50a35ef98821",
+          "title": "Verordnung vom 31. August 2022 über den Datenschutz (Datenschutzverordnung, DSV)",
+          "rlinks": [
+            {
+              "href": "https://fedlex.data.admin.ch/eli/cc/2022/568/20251201/de"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
