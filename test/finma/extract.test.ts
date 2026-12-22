@@ -21,3 +21,20 @@ test('lines carry text, height and bold', () => {
   ).toEqual(['1']);
   expect(raw.lines.some((l) => l.text === '3/16')).toBe(false);
 });
+
+test('footnote blocks stay lines, numbers merged into the text', () => {
+  const small = raw.lines.filter((l) => l.page === 3 && l.height < 9);
+  const starts = small.filter((l) => /^\d+ /.test(l.text));
+  expect(starts.map((l) => l.text.split(' ')[0])).toEqual(['1', '2', '3']);
+  expect(starts[0]!.text).toBe('1 BCBS Revisions to the Principles for the Sound Management of Operational Risk (31 March 2021)');
+  expect(small).toHaveLength(5);
+  expect(small.every((l) => l.superscripts.length === 0)).toBe(true);
+});
+
+test('body superscript numbers match footnote line numbers', () => {
+  const sups = new Set(raw.lines.flatMap((l) => l.superscripts.map((s) => Number(s.text))));
+  const notes = new Set(raw.lines.filter((l) => l.height < 9 && /^\d+ /.test(l.text)).map((l) => Number(l.text.split(' ')[0])));
+  const all = Array.from({ length: 27 }, (_, i) => i + 1);
+  expect([...sups].sort((a, b) => a - b)).toEqual(all);
+  expect([...notes].sort((a, b) => a - b)).toEqual(all);
+});

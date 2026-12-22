@@ -76,17 +76,23 @@ export async function extractPdf(data: Uint8Array): Promise<RawPdf> {
       });
     }
 
-    // group by baseline: superscripts attach to the nearest normal line below them
-    const normal = items.filter((i) => i.height >= 8).sort((a, b) => b.y - a.y || a.x - b.x);
+    // a small item is a superscript only if a body line (height >= 8) sits just below it
+    const body = items.filter((i) => i.height >= 8);
+    const isSup = (i: Item): boolean => i.height < 8 && body.some((b) => b.y < i.y && i.y - b.y < 8);
+    const sups = items.filter((i) => i.str.trim() && isSup(i));
+    // footnote numbers (height < 6) sit ~2.5pt above their text baseline, so they match with a wider tolerance
+    const rest = items.filter((i) => !isSup(i)).sort((a, b) => Number(a.height < 6) - Number(b.height < 6) || b.y - a.y || a.x - b.x);
     const groups: Item[][] = [];
-    for (const it of normal) {
-      const g = groups.find((g) => Math.abs(g[0]!.y - it.y) < 1);
+    for (const it of rest) {
+      const tol = it.height < 6 ? 3 : 1;
+      const g = groups.find((g) => Math.abs(g[0]!.y - it.y) < tol);
       if (g) g.push(it);
       else groups.push([it]);
     }
-    const sups = items.filter((i) => i.height < 8 && i.str.trim());
+    groups.sort((a, b) => b[0]!.y - a[0]!.y);
     const pageLines: PdfLine[] = [];
     for (const g of groups) {
+      const y = g[0]!.y;
       g.sort((a, b) => a.x - b.x);
       let text = '';
       let end = g[0]!.x;
@@ -95,7 +101,6 @@ export async function extractPdf(data: Uint8Array): Promise<RawPdf> {
         text += it.str;
         end = it.x + it.w;
       }
-      const y = g[0]!.y;
       const first = g[0]!;
       pageLines.push({
         page: p,
@@ -113,10 +118,9 @@ export async function extractPdf(data: Uint8Array): Promise<RawPdf> {
         .sort((a, b) => b.y - a.y)
         .at(-1);
       if (line) line.superscripts.push({ x: s.x, text: s.str });
-      // else: page footer or stray small text, dropped
     }
     for (const l of pageLines) l.superscripts.sort((a, b) => a.x - b.x);
-    lines.push(...pageLines.filter((l) => l.y >= 50));
+    lines.push(...pageLines.filter((l) => l.y >= 50 && l.text));
   }
   return { lines, anchors };
 }
