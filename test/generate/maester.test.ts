@@ -16,6 +16,16 @@ test('only active ids, all levels, no text', () => {
   expect(ids).toContain('art-3.abs-1.lit-a');
   expect(ids).not.toContain('art-41.abs-1');
   expect(ids.indexOf('art-3')).toBeLessThan(ids.indexOf('art-3.abs-1'));
-  expect(Object.keys(fw.Requirements[0])).toEqual(['Id']);
+  expect(Object.keys(fw.Requirements[0])).toEqual(['Id', 'Section']);
   expect(JSON.stringify(fw)).not.toMatch(/Zugriffskontrolle/);
+});
+
+// Rule: Section = title of the nearest enclosing group; nested controls inherit their article's group.
+// Ids of the standard itself (upper case) are prefixed to the title, because IKT titles carry no number.
+test('Section is the nearest group title', () => {
+  const sec = (f: typeof fw, id: string): string | undefined => f.Requirements.find((r) => r.Id === id)?.Section;
+  expect(sec(fw, 'art-3')).toBe(sec(fw, 'art-3.abs-1.lit-a'));
+  expect(sec(fw, 'art-3')).toMatch(/\S/);
+  const ikt = toMaesterFramework(readSource('sources/ch-ikt-ms'), 'x');
+  expect(sec(ikt, 'PR.AC-1')).toBe('PR.AC Zugriffsmanagement und -steuerung (Access Control)');
 });

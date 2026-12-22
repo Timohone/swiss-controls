@@ -6,16 +6,20 @@ export interface MaesterFramework {
   Version: string;
   Url: string;
   Notes: string;
-  Requirements: { Id: string }[];
+  Requirements: { Id: string; Section?: string }[];
 }
 
-function controlIds(c: Control): string[] {
+type Requirement = MaesterFramework['Requirements'][number];
+
+function controlReqs(c: Control, Section?: string): Requirement[] {
   if (c.status === 'withdrawn') return [];
-  return [c.id, ...c.controls.flatMap(controlIds)];
+  return [{ Id: c.id, ...(Section && { Section }) }, ...c.controls.flatMap((x) => controlReqs(x, Section))];
 }
 
-function groupIds(g: Group): string[] {
-  return [...g.groups.flatMap(groupIds), ...g.controls.flatMap(controlIds)];
+// Section is the nearest group's title; ids of the standard itself (upper case, e.g. PR.AC) are prefixed because their titles carry no number.
+function groupReqs(g: Group): Requirement[] {
+  const Section = /^[A-Z]/.test(g.id) ? `${g.id} ${g.title}` : g.title;
+  return [...g.groups.flatMap(groupReqs), ...g.controls.flatMap((c) => controlReqs(c, Section))];
 }
 
 export function toMaesterFramework(act: ParsedAct, oscalUrl: string): MaesterFramework {
@@ -26,6 +30,6 @@ export function toMaesterFramework(act: ParsedAct, oscalUrl: string): MaesterFra
     Version: meta.version,
     Url: meta.sourceUrl,
     Notes: `Requirement ids of ${meta.name}. Full text: ${oscalUrl}`,
-    Requirements: [...act.groups.flatMap(groupIds), ...act.controls.flatMap(controlIds)].map((Id) => ({ Id })),
+    Requirements: [...act.groups.flatMap(groupReqs), ...act.controls.flatMap((c) => controlReqs(c))],
   };
 }
