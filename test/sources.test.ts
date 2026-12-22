@@ -87,4 +87,32 @@ describe('mergeReimport', () => {
     expect(report.added).toEqual(['art-999']);
     expect(report.newlyWithdrawn).toEqual(['art-3.abs-1.lit-a']);
   });
+
+  test('a moved article exists once, active, at its new place', () => {
+    const next = clone(dsv);
+    const parent = (function hit(gs: Group[]): Group | undefined {
+      for (const g of gs) {
+        if (g.controls.some((c) => c.id === 'art-3')) return g;
+        const h = hit(g.groups);
+        if (h) return h;
+      }
+    })(next.groups)!;
+    const art = parent.controls.splice(parent.controls.findIndex((c) => c.id === 'art-3'), 1)[0];
+    parent.groups.push({ id: 'abschn-new', title: 'Neu', groups: [], controls: [art] });
+    const { act, report } = mergeReimport(dsv, next);
+    const all: string[] = [];
+    eachControl(act, (c) => all.push(c.id));
+    expect(all.filter((id) => id === 'art-3')).toHaveLength(1);
+    expect(find(act, 'art-3').status).toBe('active');
+    expect(find(act, 'art-3.abs-1').status).toBe('active');
+    expect(act).toEqual(next);
+    expect(report.moved).toEqual(['art-3']);
+    expect(report.removed).toEqual([]);
+  });
+
+  test('merging an act with itself changes nothing', () => {
+    const { act, report } = mergeReimport(dsv, clone(dsv));
+    expect(act).toEqual(dsv);
+    expect(report).toEqual({ added: [], removed: [], textChanged: [], newlyWithdrawn: [], moved: [] });
+  });
 });

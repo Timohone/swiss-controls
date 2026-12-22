@@ -30,6 +30,7 @@ for (const key of keys) {
       ...r.added.map((x) => `added ${x}`),
       ...r.removed.map((x) => `removed ${x}`),
       ...r.textChanged.map((x) => `text changed ${x}`),
+      ...r.moved.map((x) => `moved ${x}`),
       ...r.newlyWithdrawn.map((x) => `withdrawn ${x}`),
     ];
     console.log(`${key}: ${lines.length ? `\n${lines.join('\n')}` : 'no changes'}`);

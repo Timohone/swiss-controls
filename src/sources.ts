@@ -3,7 +3,7 @@ import { join } from 'node:path';
 import { parse, stringify } from 'yaml';
 import type { ActMeta, Control, Group, ParsedAct } from './model.js';
 
-export interface ChangeReport { added: string[]; removed: string[]; textChanged: string[]; newlyWithdrawn: string[] }
+export interface ChangeReport { added: string[]; removed: string[]; textChanged: string[]; newlyWithdrawn: string[]; moved: string[] }
 
 type TextMap = Record<string, { title?: string; text?: string }>;
 interface CatControl { id: string; status: Control['status']; controls: CatControl[] }
@@ -74,16 +74,27 @@ function index(act: ParsedAct): Map<string, Control | Group> {
 
 const isControl = (n: Control | Group): n is Control => 'status' in n;
 
-function withdraw(c: Control): Control {
-  return { id: c.id, status: 'withdrawn', controls: c.controls.map(withdraw) };
+function parents(act: ParsedAct): Map<string, string> {
+  const m = new Map<string, string>();
+  const cs = (l: Control[], parent: string): void => l.forEach((c) => { m.set(c.id, parent); cs(c.controls, c.id); });
+  const gs = (l: Group[], parent: string): void => l.forEach((g) => { m.set(g.id, parent); cs(g.controls, g.id); gs(g.groups, g.id); });
+  cs(act.controls, '');
+  gs(act.groups, '');
+  return m;
+}
+
+// Ids present anywhere in the new act are never withdrawn or kept in their old place.
+interface Ctx { prev: Map<string, Control | Group>; next: Map<string, Control | Group> }
+
+function withdraw(c: Control, ctx: Ctx): Control {
+  return { id: c.id, status: 'withdrawn', controls: c.controls.filter((x) => !ctx.next.has(x.id)).map((x) => withdraw(x, ctx)) };
 }
 
 // Keeps every previous sibling that vanished, placed right after the sibling that preceded it.
-function mergeList<T extends { id: string }>(prev: T[], next: T[], keep: (p: T) => T): T[] {
-  const nextIds = new Set(next.map((n) => n.id));
+function mergeList<T extends { id: string }>(prev: T[], next: T[], ctx: Ctx, keep: (p: T) => T): T[] {
   const out = [...next];
   prev.forEach((p, i) => {
-    if (nextIds.has(p.id)) return;
+    if (ctx.next.has(p.id)) return;
     let at = 0;
     for (let j = i - 1; j >= 0; j--) {
       const k = out.findIndex((o) => o.id === prev[j].id);
@@ -94,34 +105,36 @@ function mergeList<T extends { id: string }>(prev: T[], next: T[], keep: (p: T) 
   return out;
 }
 
-function mergeControls(prev: Control[], next: Control[]): Control[] {
-  const merged = mergeList(prev, next, withdraw);
-  const prevById = new Map(prev.map((p) => [p.id, p]));
+function mergeControls(prev: Control[], next: Control[], ctx: Ctx): Control[] {
+  const merged = mergeList(prev, next, ctx, (c) => withdraw(c, ctx));
   return merged.map((c) => {
-    const p = prevById.get(c.id);
+    const p = ctx.prev.get(c.id);
     const n = next.find((x) => x.id === c.id);
-    return p && n ? { ...n, controls: mergeControls(p.controls, n.controls) } : c;
+    return p && n && isControl(p) ? { ...n, controls: mergeControls(p.controls, n.controls, ctx) } : c;
   });
 }
 
-function mergeGroups(prev: Group[], next: Group[]): Group[] {
-  const merged = mergeList(prev, next, (g) => ({ ...g, groups: mergeGroups(g.groups, []), controls: mergeControls(g.controls, []) }));
-  const prevById = new Map(prev.map((p) => [p.id, p]));
+function mergeGroups(prev: Group[], next: Group[], ctx: Ctx): Group[] {
+  const merged = mergeList(prev, next, ctx, (g) => ({ ...g, groups: mergeGroups(g.groups, [], ctx), controls: mergeControls(g.controls, [], ctx) }));
   return merged.map((g) => {
-    const p = prevById.get(g.id);
+    const p = ctx.prev.get(g.id);
     const n = next.find((x) => x.id === g.id);
-    return p && n ? { ...n, groups: mergeGroups(p.groups, n.groups), controls: mergeControls(p.controls, n.controls) } : g;
+    return p && n && !isControl(p) ? { ...n, groups: mergeGroups(p.groups, n.groups, ctx), controls: mergeControls(p.controls, n.controls, ctx) } : g;
   });
 }
 
 export function mergeReimport(previous: ParsedAct, next: ParsedAct): { act: ParsedAct; report: ChangeReport } {
   const prevIdx = index(previous);
   const nextIdx = index(next);
-  const report: ChangeReport = { added: [], removed: [], textChanged: [], newlyWithdrawn: [] };
+  const prevParent = parents(previous);
+  const nextParent = parents(next);
+  const ctx: Ctx = { prev: prevIdx, next: nextIdx };
+  const report: ChangeReport = { added: [], removed: [], textChanged: [], newlyWithdrawn: [], moved: [] };
 
   for (const [id, n] of nextIdx) {
     const p = prevIdx.get(id);
     if (!p) { report.added.push(id); continue; }
+    if (prevParent.get(id) !== nextParent.get(id)) report.moved.push(id);
     const changed = isControl(n) && isControl(p)
       ? n.title !== p.title || n.text !== p.text
       : !isControl(n) && !isControl(p) && n.title !== p.title;
@@ -134,8 +147,8 @@ export function mergeReimport(previous: ParsedAct, next: ParsedAct): { act: Pars
 
   const act: ParsedAct = {
     meta: next.meta,
-    groups: mergeGroups(previous.groups, next.groups),
-    controls: mergeControls(previous.controls, next.controls),
+    groups: mergeGroups(previous.groups, next.groups, ctx),
+    controls: mergeControls(previous.controls, next.controls, ctx),
   };
   return { act, report };
 }
