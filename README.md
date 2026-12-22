@@ -41,7 +41,7 @@ npm run import:fedlex -- all && npm run import:finma && npm run import:ikt && np
 npm test
 ```
 
-The imports merge new versions into `sources/` and report added, removed and changed articles or margin numbers. `npm run import:finma -- --hyphens` and `npm run import:ikt -- --hyphens` lists every resolved line-end hyphenation.
+The imports merge new versions into `sources/` and report added, removed and changed articles or margin numbers. `npm run import:finma -- --hyphens` and `npm run import:ikt -- --hyphens` list every resolved line-end hyphenation.
 
 ## Legal
 
