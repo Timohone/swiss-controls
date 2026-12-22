@@ -52,6 +52,8 @@ export function parseIkt(raw: RawPdf, meta: ActMeta, onJoin?: (where: string, le
         if (mode !== 'tasks' || cat!.group.id) fail(l, 'unexpected task caption');
         const bad = cat!.tasks.find((t) => !t.id.startsWith(`${id}-`));
         if (bad) fail(l, `task ${bad.id} does not belong to`);
+        const ids = cat!.tasks.map((t) => t.id);
+        if (ids.some((x, i) => x !== `${id}-${i + 1}`)) fail(l, `tasks of ${id} are not numbered 1..n: ${ids.join(', ')}`);
         cat!.group.id = id!;
         const fnId = id!.slice(0, 2);
         if (fn!.id && fn!.id !== fnId) fail(l, `category ${id} in function ${fn!.id}`);

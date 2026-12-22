@@ -96,3 +96,11 @@ test('no headers, captions or functions as text', () => {
   // suspended hyphens like "Sicherheits- und" are original text
   expect(all).not.toMatch(/[a-zäöü]- (?!(und|oder|bzw\.|sowie|bis) )[a-zäöü]/);
 });
+
+test('rejects a task table that is not numbered 1..n', async () => {
+  const buf = readFileSync(new URL('../fixtures/ikt/ikt-minimalstandard-2023-de.pdf', import.meta.url));
+  const raw = await extractPdf(new Uint8Array(buf));
+  const rename = (t: string): string => t.replace('PR.AC-3', 'PR.AC-4');
+  const lines = raw.lines.map((l) => (l.text.startsWith('PR.AC-3') ? { ...l, text: rename(l.text), items: l.items.map((i) => ({ ...i, text: rename(i.text) })) } : l));
+  expect(() => parseIkt({ ...raw, lines }, META)).toThrow(/tasks of PR\.AC are not numbered 1\.\.n/);
+});
