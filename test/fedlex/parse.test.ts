@@ -63,4 +63,12 @@ describe('parseAkn', () => {
     expect(countArticles(dsg)).toBe(77);
     expect(flatten(dsv).every((c) => !c.text || (c.text === c.text.trim() && !/\s{2,}|\u00a0/.test(c.text)))).toBe(true);
   });
+
+  test('adjacent paragraphs are separated by a space', () => {
+    expect(find(dsg, 'art-74.abs-2').text).toBe('Der Bundesrat bestimmt das Inkrafttreten. Inkrafttreten: 1. September 2023');
+    for (const act of [dsg, dsv]) {
+      const glued = flatten(act).filter((c) => /[a-zäöü]\.[A-ZÄÖÜ]/.test(`${c.title ?? ''} ${c.text ?? ''}`));
+      expect(glued.map((c) => c.id)).toEqual([]);
+    }
+  });
 });

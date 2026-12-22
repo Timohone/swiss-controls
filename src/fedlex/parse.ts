@@ -13,10 +13,13 @@ const SKIP = new Set(['authorialNote', 'num', 'heading', 'blockList', 'paragraph
 function rawText(node: Node): string {
   if (node.nodeType === 3) return node.nodeValue ?? '';
   if (node.nodeType !== 1) return '';
-  if ((node as Element).localName === 'br') return ' ';
-  return Array.from(node.childNodes)
+  const name = (node as Element).localName;
+  if (name === 'br') return ' ';
+  const inner = Array.from(node.childNodes)
     .map((c) => (c.nodeType === 1 && SKIP.has((c as Element).localName) ? '' : rawText(c)))
     .join('');
+  // Adjacent block elements must not run together; clean() collapses the extra space.
+  return name === 'p' ? ` ${inner} ` : inner;
 }
 const textOf = (el: Element): string => clean(rawText(el));
 
